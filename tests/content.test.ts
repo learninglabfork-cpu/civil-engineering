@@ -39,9 +39,12 @@ function sectionWords(body: string, heading: string): number {
 }
 
 describe('knowledge articles', () => {
-  it('has 8 articles in each of the three areas', () => {
+  it('has at least 8 articles in each of the three areas, ordered 1…n without gaps', () => {
     for (const area of ['design', 'construction', 'digital']) {
-      expect(articles.filter((a) => a.id.startsWith(`${area}/`))).toHaveLength(8);
+      const inArea = articles.filter((a) => a.id.startsWith(`${area}/`));
+      expect(inArea.length).toBeGreaterThanOrEqual(8);
+      const orders = inArea.map((a) => a.fm.order as number).sort((x, y) => x - y);
+      expect(orders, area).toEqual(inArea.map((_, i) => i + 1));
     }
   });
 

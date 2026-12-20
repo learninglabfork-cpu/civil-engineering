@@ -3,7 +3,7 @@
 A static website with two sections:
 
 - **News.** UK civil engineering, planning and infrastructure policy, imported daily from official open sources and sorted by sub-sector, content type and nation.
-- **Foundational Knowledge.** 24 original articles across Design, Construction, and IFC & digital, with worked examples, a glossary and example IFC/IDS files.
+- **Foundational Knowledge.** 25 original articles across Design, Construction, and IFC & digital, with worked examples, a glossary and example IFC/IDS files.
 
 It is built with Astro, TypeScript and Tailwind CSS, searched with Pagefind, and deployed to GitHub Pages by GitHub Actions. There is no database, no server, no paid API and no secret.
 
@@ -140,7 +140,7 @@ npm run fetch-news -- --offline
 
 ## Adding or changing a Knowledge article
 
-Articles are MDX files in `src/content/knowledge/<area>/<slug>.mdx`. The areas are `design`, `construction` and `digital`. Each area has exactly eight articles, ordered 1–8; the tests enforce this.
+Articles are MDX files in `src/content/knowledge/<area>/<slug>.mdx`. The areas are `design`, `construction` and `digital`. Each area has at least eight articles, and `order` must run 1, 2, 3… within the area without gaps; the tests enforce this.
 
 ### Frontmatter
 
@@ -152,7 +152,7 @@ This excerpt is from `design/limit-state-design.mdx`, shortened:
 ---
 title: Limit state design
 area: design
-order: 1                          # 1–8, unique within the area
+order: 1                          # 1, 2, 3… within the area, no gaps
 definition: One sentence.         # exactly one sentence
 whyItMatters: Why a practising UK engineer needs this.
 status: draft                     # change to "reviewed" only after an engineer has reviewed it
@@ -276,7 +276,7 @@ scripts/fetch-news.ts       news pipeline entry point
 scripts/verify-calcs.ts     worked-example verification
 scripts/validate-ifc.py     IFC and IDS validation
 scripts/check-links.ts      external link checker
-src/content/knowledge/      24 MDX articles
+src/content/knowledge/      25 MDX articles
 src/content/glossary/       glossary terms
 src/data/news/              processed news (current, archive, per-source status)
 src/data/sources.ts         source register for the Sources page

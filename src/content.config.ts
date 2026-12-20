@@ -13,7 +13,7 @@ const knowledge = defineCollection({
     .object({
       title: z.string().min(3),
       area: z.enum(AREA_IDS),
-      order: z.number().int().min(1).max(8),
+      order: z.number().int().min(1),
       /** One-sentence definition. */
       definition: z
         .string()

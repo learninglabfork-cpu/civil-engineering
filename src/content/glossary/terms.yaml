@@ -16,6 +16,12 @@ terms:
 - term: Asset information model
   definition: The structured information needed to operate and maintain an asset, kept by the asset owner and updated over the asset's life.
   article: digital/iso-19650-and-the-cde
+- term: Asset information requirements
+  definition: The appointing party's statement of the information it needs to operate, maintain and manage an asset, which shapes what is delivered into the asset information model.
+  article: digital/cobie
+  seeAlso:
+  - Asset information model
+  - Exchange information requirements
 - term: Attenuation
   definition: Temporary storage of surface water so that it can be released at a controlled rate, reducing downstream flood peaks.
   article: design/drainage-and-suds
@@ -70,6 +76,23 @@ terms:
 - term: Clothoid
   definition: A transition curve whose curvature changes linearly with length, used between straights and circular curves on roads and railways.
   article: digital/ifc-for-infrastructure
+- term: COBie
+  definition: Construction Operations Building information exchange, a structured, non-graphical format, usually a spreadsheet of linked worksheets, for handing over the information needed to operate and maintain an asset.
+  article: digital/cobie
+  seeAlso:
+  - COBie Type
+  - COBie Component
+  - Asset information requirements
+- term: COBie Component
+  definition: A row on the COBie Component sheet for one installed item, naming its type and the space where it is located, with its serial number, tag and installation date.
+  article: digital/cobie
+  seeAlso:
+  - COBie Type
+- term: COBie Type
+  definition: A row on the COBie Type sheet holding information shared by every item of one product, such as manufacturer, model, warranty and expected life.
+  article: digital/cobie
+  seeAlso:
+  - COBie Component
 - term: Combination factor
   definition: A factor ψ that reduces an accompanying variable action when it is combined with other actions.
   article: design/loads-and-load-combinations
