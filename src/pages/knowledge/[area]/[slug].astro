@@ -1,0 +1,154 @@
+---
+import type { GetStaticPaths } from 'astro';
+import { getCollection, getEntries, render, type CollectionEntry } from 'astro:content';
+import Base from '../../../layouts/Base.astro';
+import { areaLabel } from '../../../lib/knowledge.ts';
+import { href } from '../../../lib/paths.ts';
+
+export const getStaticPaths = (async () => {
+  const all = await getCollection('knowledge');
+  return all.map((entry) => ({
+    params: { area: entry.data.area, slug: entry.id.split('/').pop()! },
+    props: { entry },
+  }));
+}) satisfies GetStaticPaths;
+
+interface Props {
+  entry: CollectionEntry<'knowledge'>;
+}
+const { entry } = Astro.props;
+const { Content, headings } = await render(entry);
+const d = entry.data;
+const related = await getEntries(d.related);
+const siblings = (await getCollection('knowledge', (e) => e.data.area === d.area)).sort((a, b) => a.data.order - b.data.order);
+const idx = siblings.findIndex((s) => s.id === entry.id);
+const prev = siblings[idx - 1];
+const next = siblings[idx + 1];
+const slugOf = (e: CollectionEntry<'knowledge'>) => `/knowledge/${e.data.area}/${e.id.split('/').pop()}/`;
+const reviewed = new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'long', year: 'numeric' }).format(d.lastReviewed);
+const statusLabel: Record<string, string> = {
+  current: 'Current',
+  'revision-in-progress': 'Revision in progress',
+  superseded: 'Superseded',
+  withdrawn: 'Withdrawn',
+};
+const toc = headings.filter((h) => h.depth === 2);
+---
+
+<Base title={d.title} description={d.definition} section="knowledge">
+  <nav aria-label="Breadcrumb" class="label normal-case tracking-normal">
+    <a href={href('/knowledge/')}>Knowledge</a> / <a href={href(`/knowledge/${d.area}/`)}>{areaLabel[d.area]}</a>
+  </nav>
+  <div class="mt-2 grid gap-8 lg:grid-cols-[minmax(0,1fr)_16rem]">
+    <article class="min-w-0">
+      <header>
+        <h1 class="text-3xl sm:text-4xl font-bold tracking-tight leading-tight">{d.title}</h1>
+        {
+          d.status === 'draft' && (
+            <p class="mt-3 inline-flex items-center gap-2 px-3 py-1.5 border border-[var(--color-draft)] bg-[var(--color-draft-bg)] text-[var(--color-draft)] font-semibold text-sm" data-status="draft">
+              Draft: awaiting engineer review
+            </p>
+          )
+        }
+        <p class="label mt-3 normal-case tracking-normal">Last reviewed <time datetime={d.lastReviewed.toISOString().slice(0, 10)}>{reviewed}</time></p>
+        <dl class="sheet mt-5 p-4 border-l-4 !border-l-[var(--color-accent)]">
+          <dt class="label">Definition</dt>
+          <dd class="mt-1 text-lg font-medium">{d.definition}</dd>
+          <dt class="label mt-4">Why it matters</dt>
+          <dd class="mt-1">{d.whyItMatters}</dd>
+        </dl>
+      </header>
+
+      <div class="prose prose-eng max-w-none mt-8">
+        <Content />
+      </div>
+
+      <section aria-labelledby="related-terms" class="mt-10">
+        <h2 id="related-terms" class="section-title text-xl">Related terms</h2>
+        <ul class="mt-3 flex flex-wrap gap-1.5">
+          {d.relatedTerms.map((t) => <li><a class="chip !text-sm" href={href(`/glossary/#${t.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`)}>{t}</a></li>)}
+        </ul>
+        {
+          related.length > 0 && (
+            <ul class="mt-4 space-y-1">
+              {related.map((r) => (
+                <li>
+                  <a href={href(slugOf(r))}>{r.data.title}</a>
+                </li>
+              ))}
+            </ul>
+          )
+        }
+      </section>
+
+      {
+        d.standards.length > 0 && (
+          <section aria-labelledby="standards-h" class="mt-10">
+            <h2 id="standards-h" class="section-title text-xl">Standards and regulations referred to</h2>
+            <p class="mt-2 text-sm">
+              Status was checked when this page was last reviewed. Always check the publisher’s page for the current edition
+              and any amendments.
+            </p>
+            <div class="mt-3 overflow-x-auto">
+              <table class="w-full text-sm border-collapse">
+                <thead>
+                  <tr class="text-left border-b border-[var(--color-ink)]">
+                    <th scope="col" class="py-2 pr-3">Document</th>
+                    <th scope="col" class="py-2 pr-3">Status</th>
+                    <th scope="col" class="py-2">Notes</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {d.standards.map((s) => (
+                    <tr class="border-b border-[var(--color-rule)] align-top">
+                      <th scope="row" class="py-2 pr-3 text-left font-normal">
+                        <a href={s.url} class="font-semibold">
+                          {s.id}
+                        </a>
+                        <span class="block">{s.title}</span>
+                      </th>
+                      <td class="py-2 pr-3 whitespace-nowrap">
+                        <span class:list={['chip', s.status !== 'current' && '!border-[var(--color-accent)]']}>{statusLabel[s.status]}</span>
+                      </td>
+                      <td class="py-2">{s.note}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </section>
+        )
+      }
+
+      <section aria-labelledby="refs-h" class="mt-10">
+        <h2 id="refs-h" class="section-title text-xl">References</h2>
+        <ol class="mt-3 list-decimal pl-5 space-y-2">
+          {
+            d.references.map((r) => (
+              <li>
+                <a href={r.url}>{r.title}</a>, {r.publisher}.{r.note && <span> {r.note}</span>}
+              </li>
+            ))
+          }
+        </ol>
+      </section>
+
+      <nav aria-label="Article navigation" class="mt-10 grid gap-3 sm:grid-cols-2" data-pagefind-ignore>
+        {prev ? <a class="sheet p-3 block" href={href(slugOf(prev))} rel="prev"><span class="label block">Previous</span>{prev.data.title}</a> : <span />}
+        {next && <a class="sheet p-3 block sm:text-right" href={href(slugOf(next))} rel="next"><span class="label block">Next</span>{next.data.title}</a>}
+      </nav>
+    </article>
+
+    <aside class="hidden lg:block" data-pagefind-ignore>
+      <nav aria-label="On this page" class="sticky top-4 sheet p-4 text-sm">
+        <h2 class="label mb-2">On this page</h2>
+        <ul class="space-y-1.5">
+          {toc.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}
+          <li><a href="#related-terms">Related terms</a></li>
+          {d.standards.length > 0 && <li><a href="#standards-h">Standards</a></li>}
+          <li><a href="#refs-h">References</a></li>
+        </ul>
+      </nav>
+    </aside>
+  </div>
+</Base>

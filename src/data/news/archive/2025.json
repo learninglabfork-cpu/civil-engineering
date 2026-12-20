@@ -1,0 +1,31 @@
+{
+  "generatedAt": "2026-12-20T10:05:15.239Z",
+  "items": [
+    {
+      "id": "068090f6082b32e9",
+      "title": "Seamless streaming for festive journeys with South Western Railway's super wifi trial",
+      "summary": "Cutting-edge wifi added to South Western Railway journeys between London Waterloo, Portsmouth Harbour and Weymouth.",
+      "summaryOrigin": "publisher-description",
+      "sourceId": "govuk",
+      "sourceName": "Department for Transport",
+      "url": "https://www.gov.uk/government/news/seamless-streaming-for-festive-journeys-with-south-western-railways-super-wifi-trial",
+      "published": "2025-12-20T00:01:04.000Z",
+      "updated": "2026-11-26T18:27:55.000Z",
+      "sectors": [
+        "rail"
+      ],
+      "contentType": "project",
+      "nations": [
+        "uk-wide"
+      ],
+      "licence": "OGL-3.0",
+      "classification": {
+        "sectorRules": [
+          "rail: railway"
+        ],
+        "typeRule": "project-default",
+        "basis": "rule"
+      }
+    }
+  ]
+}

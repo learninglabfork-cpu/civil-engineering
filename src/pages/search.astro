@@ -1,0 +1,65 @@
+---
+import Base from '../layouts/Base.astro';
+import { href } from '../lib/paths.ts';
+---
+
+<Base title="Search" description="Search the hub's knowledge articles, glossary and news pages." section="search" indexed={false}>
+  <link slot="head" rel="stylesheet" href={href('/pagefind/pagefind-ui.css')} />
+  <h1 class="text-3xl font-bold tracking-tight">Search</h1>
+  <p class="mt-2 max-w-3xl">
+    Search knowledge articles, the glossary and news pages. To search news by keyword together with sub-sector, type and
+    nation, use the <a href={href('/news/')}>news filters</a>.
+  </p>
+  <div id="search" class="mt-6 sheet p-4" data-bundle={href('/pagefind/')}>
+    <noscript><p>Search needs JavaScript. Browse the <a href={href('/knowledge/')}>knowledge index</a> or <a href={href('/glossary/')}>glossary</a> instead.</p></noscript>
+  </div>
+</Base>
+
+<script>
+  const el = document.getElementById('search');
+  const bundle = el?.dataset.bundle ?? '/pagefind/';
+  const start = async () => {
+    // Pagefind's UI is generated at build time; load it at runtime from the bundle path.
+    const url = `${bundle}pagefind-ui.js`;
+    await import(/* @vite-ignore */ url);
+    const PagefindUI = (window as unknown as { PagefindUI: new (o: Record<string, unknown>) => unknown }).PagefindUI;
+    new PagefindUI({
+      element: '#search',
+      bundlePath: bundle,
+      showSubResults: true,
+      showImages: false,
+      resetStyles: false,
+      translations: { placeholder: 'Search articles, glossary and news pages' },
+    });
+    const q = new URLSearchParams(location.search).get('q');
+    const input = el?.querySelector<HTMLInputElement>('input');
+    if (input) {
+      input.setAttribute('aria-label', 'Search the site');
+      if (q) {
+        input.value = q;
+        input.dispatchEvent(new Event('input', { bubbles: true }));
+      }
+      input.focus();
+    }
+  };
+  start().catch(() => {
+    if (el) el.textContent = 'Search is not available in this build. Run npm run build to generate the index.';
+  });
+</script>
+
+<style is:global>
+  #search {
+    --pagefind-ui-primary: var(--color-link);
+    --pagefind-ui-text: var(--color-ink);
+    --pagefind-ui-background: var(--color-sheet);
+    --pagefind-ui-border: var(--color-muted);
+    --pagefind-ui-tag: var(--color-chip);
+    --pagefind-ui-border-width: 1px;
+    --pagefind-ui-border-radius: 2px;
+    --pagefind-ui-font: var(--font-sans);
+  }
+  #search mark {
+    background: var(--color-draft-bg);
+    color: var(--color-ink);
+  }
+</style>

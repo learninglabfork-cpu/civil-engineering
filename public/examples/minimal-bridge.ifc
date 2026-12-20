@@ -1,0 +1,35 @@
+ISO-10303-21;
+HEADER;
+FILE_DESCRIPTION(('Teaching example: semantic structure only, no geometry'),'2;1');
+FILE_NAME('minimal-bridge.ifc','2026-12-20T00:00:00',('UK Civil Engineering Hub'),(''),'hand-written','','');
+FILE_SCHEMA(('IFC4X3_ADD2'));
+ENDSEC;
+DATA;
+/* Units: metres, square metres, cubic metres */
+#1=IFCSIUNIT(*,.LENGTHUNIT.,$,.METRE.);
+#2=IFCSIUNIT(*,.AREAUNIT.,$,.SQUARE_METRE.);
+#3=IFCSIUNIT(*,.VOLUMEUNIT.,$,.CUBIC_METRE.);
+#4=IFCUNITASSIGNMENT((#1,#2,#3));
+/* Spatial structure: project > site > bridge > deck */
+#10=IFCPROJECT('2zra3x1cSQqHo0CN_ZiNcT',$,'River Crossing',$,$,$,$,$,#4);
+#11=IFCSITE('0ZkC7fEIHMtZwnEv16Q59N',$,'Site',$,$,$,$,$,.ELEMENT.,$,$,$,$,$);
+#12=IFCBRIDGE('2zd6QphJmjRHez7wUyYM2f',$,'Bridge 1',$,$,$,$,$,.ELEMENT.,.GIRDER.);
+#13=IFCBRIDGEPART('2NAeHf5a6VWekT93JaPU5G',$,'Deck',$,$,$,$,$,.ELEMENT.,.LONGITUDINAL.,.DECK.);
+#20=IFCRELAGGREGATES('0N$6bQ1w3ARWWYwFDi0n6P',$,$,$,#10,(#11));
+#21=IFCRELAGGREGATES('2Q7UP4WLxsqJkFgXWt_AYB',$,$,$,#11,(#12));
+#22=IFCRELAGGREGATES('2tJG_nCkS6AO_jmQO6om_p',$,$,$,#12,(#13));
+/* A physical element, contained in the deck */
+#30=IFCBEAM('1hPQQaYu58zhEA28ocNjE9',$,'Main girder G1',$,$,$,$,'G1',.BEAM.);
+#31=IFCRELCONTAINEDINSPATIALSTRUCTURE('17Du6GbjeTh7B$NIeuRilW',$,$,$,(#30),#13);
+/* Properties: a standard property set */
+#40=IFCPROPERTYSINGLEVALUE('LoadBearing',$,IFCBOOLEAN(.T.),$);
+#41=IFCPROPERTYSINGLEVALUE('Span',$,IFCPOSITIVELENGTHMEASURE(24.),$);
+#42=IFCPROPERTYSET('32GJCB0Qdd7zwATqlFDjMB',$,'Pset_BeamCommon',$,(#40,#41));
+#43=IFCRELDEFINESBYPROPERTIES('1iC7KHihb3UYZVRiJEIYkz',$,$,$,(#30),#42);
+/* Quantities: a standard quantity set */
+#50=IFCQUANTITYLENGTH('Length',$,$,24.6,$);
+#51=IFCQUANTITYVOLUME('NetVolume',$,$,14.2,$);
+#52=IFCELEMENTQUANTITY('0t7irx9ys1C4SYaubN6gXs',$,'Qto_BeamBaseQuantities',$,$,(#50,#51));
+#53=IFCRELDEFINESBYPROPERTIES('0QAdFjLYiFUSDqMUxr2_fZ',$,$,$,(#30),#52);
+ENDSEC;
+END-ISO-10303-21;

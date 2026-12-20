@@ -1,0 +1,32 @@
+---
+import { href } from '../lib/paths.ts';
+---
+
+<footer class="mt-12 border-t border-[var(--color-ink)] bg-[var(--color-sheet)] text-sm" data-pagefind-ignore="all">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 py-8 grid gap-6 md:grid-cols-3">
+    <section aria-labelledby="disclaimer-h" class="md:col-span-2">
+      <h2 id="disclaimer-h" class="label mb-2">Disclaimer</h2>
+      <p>
+        This site is for general information only. It is not a substitute for professional engineering judgement or
+        for the current published standards, regulations and guidance, which you should always consult directly.
+      </p>
+      <p class="mt-3">
+        Not affiliated with, or endorsed by, any of the organisations whose publications are listed. News items link to
+        the original publisher; summaries marked “Publisher’s summary” reproduce the publisher’s own description.
+      </p>
+      <p class="mt-3">
+        Contains public sector information licensed under the
+        <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>.
+      </p>
+    </section>
+    <nav aria-label="Footer">
+      <h2 class="label mb-2">About this site</h2>
+      <ul class="space-y-1">
+        <li><a href={href('/sources/')}>Sources and licences</a></li>
+        <li><a href={href('/about/')}>About, review status and accessibility</a></li>
+        <li><a href={href('/news/archive/')}>News archive</a></li>
+        <li><a href="https://github.com/learninglabfork-cpu/civil-engineering">Source code</a></li>
+      </ul>
+    </nav>
+  </div>
+</footer>

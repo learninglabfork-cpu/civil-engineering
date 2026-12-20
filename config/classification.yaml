@@ -1,0 +1,431 @@
+# Classification rules for the news pipeline.
+#
+# How matching works (see scripts/lib/classify.ts):
+# - Every keyword is matched case-insensitively on word boundaries against the
+#   item title and the publisher description. A keyword wrapped in slashes is a
+#   regular expression, e.g. "/\bstorm overflows?\b/". Prefix a keyword or
+#   regular expression with "=" to make it case-sensitive (for acronyms and
+#   words such as Act, Bill or Order).
+# - A title match scores `titleWeight`, a description match scores `descriptionWeight`.
+# - An item gets every sector whose score reaches `minSectorScore` (max `maxSectors`,
+#   highest first). If none reach it, the organisation's default sector is used;
+#   failing that, the item goes to Cross-sector.
+# - Content type: the first rule in `contentTypes` that matches wins. A rule can match
+#   on document type (docTypes), on keywords, or both (either is enough).
+# - Relevance: items from organisations listed under `broadOrganisations` are dropped
+#   unless they reach `minSectorScore` in a real sector or match `infrastructureTerms`.
+#   Items matching any `exclude` keyword are always dropped.
+#
+# Edit freely, then run `npm run fetch-news -- --offline` to re-classify stored items
+# without fetching anything.
+
+titleWeight: 2
+descriptionWeight: 1
+minSectorScore: 2
+maxSectors: 3
+
+sectors:
+  highways:
+    - highway
+    - highways
+    - motorway
+    - trunk road
+    - road scheme
+    - roads
+    - dualling
+    - junction
+    - bypass
+    - roadworks
+    - carriageway
+    - smart motorway
+    - National Highways
+    - local roads
+    - pothole
+    - potholes
+    # Road numbers such as A9, M25, A1(M); not permit references (EPR/…/A001) or postcodes (M1 1AA).
+    - "=/(?<![\\/\\w])[AM]\\d{1,4}(?:\\([MT]\\))?\\b(?!\\s\\d[A-Z]{2}\\b)/"
+    - roadworker
+    - roadworkers
+    - Lower Thames Crossing
+    - active travel
+    - cycle route
+  rail:
+    - rail
+    - railway
+    - railways
+    - Network Rail
+    - '=HS2'
+    - High Speed 2
+    - railway station
+    - railway stations
+    - rail station
+    - new station
+    - station upgrade
+    - station redevelopment
+    - electrification
+    - signalling
+    - East West Rail
+    - Northern Powerhouse Rail
+    - '=TransPennine Route Upgrade'
+    - light rail
+    - tram
+    - tramway
+    - Great British Railways
+    - level crossing
+    - Crossrail
+  bridges-structures:
+    - bridge
+    - bridges
+    - viaduct
+    - overbridge
+    - underbridge
+    - footbridge
+    - structural engineering
+    - structural safety
+    - structural integrity
+    - retaining wall
+    - concrete
+    - steelwork
+    - '=RAAC'
+    - transfer slab
+  tunnels-geotechnical:
+    - tunnel
+    - tunnels
+    - tunnelling
+    - '=TBM'
+    - boring machine
+    - geotechnical
+    - ground investigation
+    - earthworks
+    - embankment
+    - landslip
+    - landslide
+    - piling
+    - mining
+    - coal tip
+    - coal tips
+    - sinkhole
+    - ground conditions
+  water:
+    - water company
+    - water companies
+    - water industry
+    - wastewater
+    - sewage
+    - sewer
+    - sewers
+    - storm overflow
+    - storm overflows
+    - reservoir
+    - reservoirs
+    - drinking water
+    - water supply
+    - water resources
+    - Ofwat
+    - Thames Tideway
+    - water infrastructure
+    - desalination
+    - "/\\bwater (?:bill|sector|regulator|regulation|reform)\\b/"
+  flood-coastal:
+    - flood
+    - floods
+    - flooding
+    - flood defence
+    - flood defences
+    - flood risk
+    - coastal
+    - coastal erosion
+    - sea defence
+    - shoreline
+    - Thames Barrier
+    - drainage
+    - '=SuDS'
+    - sustainable drainage
+    - river restoration
+    - internal drainage board
+    - water level management
+    - water management board
+  energy-nuclear:
+    - nuclear
+    - Sizewell
+    - Hinkley
+    - small modular reactor
+    - '=SMR'
+    - '=SMRs'
+    - fusion
+    - wind farm
+    - offshore wind
+    - onshore wind
+    - solar farm
+    - grid
+    - electricity network
+    - electricity transmission
+    - transmission network
+    - pylons
+    - substation
+    - interconnector
+    - carbon capture
+    - '=CCUS'
+    - hydrogen
+    - gas pipeline
+    - CO2 pipeline
+    - energy infrastructure
+    - pumped storage
+    - Great British Energy
+    - battery storage
+    - power station
+    - Clean Power 2030
+  ports-airports:
+    - port
+    - ports
+    - harbour
+    - harbours
+    - airport
+    - airports
+    - runway
+    - Heathrow
+    - Gatwick
+    - freeport
+    - freeports
+    - ferry terminal
+    - pier
+    - quay
+    - docks
+  buildings-safety:
+    - building safety
+    - Building Safety Regulator
+    - building regulations
+    - building control
+    - Approved Document
+    - higher-risk building
+    - higher-risk buildings
+    - high-rise
+    - cladding
+    - remediation
+    - fire safety
+    - Grenfell
+    - gateway 2
+    - gateway 3
+    - building control approval
+    - new homes
+    - housebuilding
+    - Future Homes Standard
+    - construction products
+    - "=/\\bPart [A-S]\\b/"
+    - "=/\\bBuilding \\(/"
+  cross-sector:
+    - infrastructure
+    - construction industry
+    - construction sector
+    - civil engineering
+    - Infrastructure Pipeline
+    - 10 Year Infrastructure Strategy
+    - National Policy Statement
+    - nationally significant infrastructure
+    - Planning Act 2008
+    - development consent
+    - '=CDM'
+
+# Terms that make an item relevant even if no specific sector reaches the threshold.
+infrastructureTerms:
+  - infrastructure
+  - development consent
+  - nationally significant infrastructure
+  - '=NSIP'
+  - construction
+  - civil engineering
+  - planning application
+  - National Policy Statement
+
+# Items containing any of these are always dropped.
+exclude:
+  - vehicle licensing statistics
+  - driving test
+  - driving licence
+  - '=MOT'
+  - blue badge
+  - Statistics release calendar
+  - "/\\bstatistics: (?:january|february|march|april|may|june|july|august|september|october|november|december)\\b/"
+  - bovine TB
+  - avian influenza
+  - bird flu
+  - animal health
+  - farming
+  - fisheries
+  - fishing
+  - pesticides
+  - council tax
+  - homelessness
+  - local government finance
+  - Pride Month
+  - honours
+  - award winners
+  - Cooling Prize
+  - Fleming Award
+  - call for abstracts
+  - abstract submission
+  - webinar
+  - annual dinner
+  - job vacancy
+  - festive getaways
+  - plan ahead and check before they travel
+  - check before you travel
+  - environmental permit
+  - "=/\\bEPR\\//"
+  - waste exemption
+  - Section 62A Planning Application
+  - model notification letter
+  - Chair Appointments
+  - free rail travel
+  - free bus travel
+  - railcard
+  - UK REACH
+  - Microsoft outage
+  - IT outage
+  - system issues
+  - passenger assistance
+  - stranded rail passengers
+  - Import Information Notes
+  - rail fares
+  # Environment Agency waste exemption codes, e.g. "T5: screening and blending waste"
+  - "=/^[A-Z]\\d{1,2}:\\s/"
+
+# Organisations whose output is mostly not infrastructure: items must pass the relevance test.
+# The test is skipped when a specialist body (an organisation under `organisations`
+# that is not listed here) is attached to the item.
+broadOrganisations:
+  - department-for-transport
+  - ministry-of-housing-communities-local-government
+  - department-for-energy-security-and-net-zero
+  - department-for-environment-food-rural-affairs
+  - environment-agency
+  - health-and-safety-executive
+  - ofgem
+  - the-water-services-regulation-authority
+  - welsh-government
+  - dfi-ni
+  - legislation
+  - parliament-bills
+  - transport-scotland
+  - network-rail
+  - bga
+  - office-of-rail-and-road
+
+# Defaults by organisation key: used when no sector reaches the threshold, and for nations.
+organisations:
+  department-for-transport: { nations: [uk-wide] }
+  ministry-of-housing-communities-local-government: { sector: cross-sector, nations: [england] }
+  department-for-energy-security-and-net-zero: { sector: energy-nuclear, nations: [uk-wide] }
+  department-for-environment-food-rural-affairs: { nations: [england] }
+  environment-agency: { sector: flood-coastal, nations: [england] }
+  national-highways: { sector: highways, nations: [england] }
+  national-infrastructure-and-service-transformation-authority: { sector: cross-sector, nations: [uk-wide] }
+  planning-inspectorate: { sector: cross-sector, nations: [england] }
+  building-safety-regulator: { sector: buildings-safety, nations: [england] }
+  high-speed-two-limited: { sector: rail, nations: [england] }
+  health-and-safety-executive: { nations: [england, scotland, wales] }
+  office-of-rail-and-road: { sector: rail, nations: [england, scotland, wales] }
+  the-water-services-regulation-authority: { sector: water, nations: [england, wales] }
+  ofgem: { sector: energy-nuclear, nations: [england, scotland, wales] }
+  network-rail: { sector: rail, nations: [england, scotland, wales] }
+  welsh-government: { nations: [wales] }
+  dfi-ni: { nations: [northern-ireland] }
+  transport-scotland: { nations: [scotland] }
+  bga: { sector: tunnels-geotechnical, nations: [uk-wide] }
+  parliament-bills: { nations: [uk-wide] }
+  legislation: { nations: [uk-wide] }
+
+# Nation keywords: any match adds that nation and removes the "uk-wide" default.
+nationKeywords:
+  england: [England, English]
+  scotland: [Scotland, Scottish, Glasgow, Edinburgh, Aberdeen, Inverness, Dundee]
+  wales: [Wales, Welsh, Cardiff, Swansea, Newport]
+  northern-ireland: [Northern Ireland, Belfast, Derry, Londonderry]
+
+# Content type rules, first match wins.
+contentTypes:
+  - id: planning
+    name: planning-decisions-and-consents
+    docTypes: [decision, planning_application]
+    keywords:
+      - development consent
+      - '=DCO'
+      - planning permission
+      - planning application
+      - consent decision
+      - examination
+      - Transport and Works Act
+      - Harbour Revision Order
+      - Harbour Empowerment Order
+      - compulsory purchase
+      - Planning Inspectorate
+      - nationally significant infrastructure
+      - planning decision
+      - call-in
+  - id: funding
+    name: funding-and-pipeline
+    keywords:
+      - funding
+      - funded
+      - investment
+      - invest
+      - "£"
+      - pipeline
+      - Spending Review
+      - budget
+      - grant
+      - contract awarded
+      - contracts awarded
+      - delivery framework
+      - procurement
+      - contractors appointed
+  - id: standards
+    name: standards-and-guidance
+    docTypes: [guidance, statutory_guidance, detailed_guide, manual, technical_guidance]
+    keywords:
+      - guidance
+      - standard
+      - standards
+      - code of practice
+      - Approved Document
+      - technical
+      - specification
+      - Design Manual for Roads and Bridges
+      - '=DMRB'
+  - id: policy
+    name: policy-and-regulation
+    docTypes:
+      [
+        policy_paper,
+        consultation,
+        open_consultation,
+        closed_consultation,
+        consultation_outcome,
+        written_statement,
+        oral_statement,
+        impact_assessment,
+        regulation,
+        legislation,
+        bill,
+        independent_report,
+      ]
+    keywords:
+      - consultation
+      - regulation
+      - regulations
+      - regulator
+      - legislation
+      - '=Bill'
+      - '=Act'
+      - '=Order'
+      - strategy
+      - policy
+      - reform
+      - statement
+      - review
+      - enforcement
+      - licence
+  - id: project
+    name: project-default
+    keywords: []
+    default: true

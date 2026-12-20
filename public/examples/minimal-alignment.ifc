@@ -1,0 +1,31 @@
+ISO-10303-21;
+HEADER;
+FILE_DESCRIPTION(('Teaching example: semantic alignment only, no geometry'),'2;1');
+FILE_NAME('minimal-alignment.ifc','2026-12-20T00:00:00',('UK Civil Engineering Hub'),(''),'hand-written','','');
+FILE_SCHEMA(('IFC4X3_ADD2'));
+ENDSEC;
+DATA;
+#1=IFCSIUNIT(*,.LENGTHUNIT.,$,.METRE.);
+#2=IFCSIUNIT(*,.PLANEANGLEUNIT.,$,.RADIAN.);
+#3=IFCUNITASSIGNMENT((#1,#2));
+#10=IFCPROJECT('2zra3x1cSQqHo0CN_ZiNcT',$,'Bypass scheme',$,$,$,$,$,#3);
+/* The alignment needs a placement; here it sits at the project origin */
+#11=IFCCARTESIANPOINT((0.,0.,0.));
+#12=IFCAXIS2PLACEMENT3D(#11,$,$);
+#13=IFCLOCALPLACEMENT($,#12);
+/* The alignment and its horizontal layout */
+#20=IFCALIGNMENT('0ZkC7fEIHMtZwnEv16Q59N',$,'Mainline',$,$,#13,$,$);
+#21=IFCALIGNMENTHORIZONTAL('2zd6QphJmjRHez7wUyYM2f',$,$,$,$,$,$);
+#22=IFCRELAGGREGATES('2NAeHf5a6VWekT93JaPU5G',$,$,$,#10,(#20));
+#23=IFCRELNESTS('0N$6bQ1w3ARWWYwFDi0n6P',$,$,$,#20,(#21));
+/* Segment 1: 150 m straight heading due east (0 rad) */
+#30=IFCCARTESIANPOINT((0.,0.));
+#31=IFCALIGNMENTHORIZONTALSEGMENT($,$,#30,0.,0.,0.,150.,$,.LINE.);
+#32=IFCALIGNMENTSEGMENT('2Q7UP4WLxsqJkFgXWt_AYB',$,'H1',$,$,$,$,#31);
+/* Segment 2: 120 m transition (clothoid) from straight to R = 600 m, curving left */
+#40=IFCCARTESIANPOINT((150.,0.));
+#41=IFCALIGNMENTHORIZONTALSEGMENT($,$,#40,0.,0.,600.,120.,$,.CLOTHOID.);
+#42=IFCALIGNMENTSEGMENT('2tJG_nCkS6AO_jmQO6om_p',$,'H2',$,$,$,$,#41);
+#50=IFCRELNESTS('1hPQQaYu58zhEA28ocNjE9',$,$,$,#21,(#32,#42));
+ENDSEC;
+END-ISO-10303-21;

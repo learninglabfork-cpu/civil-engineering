@@ -1,0 +1,37 @@
+---
+import type { GetStaticPaths } from 'astro';
+import { getCollection } from 'astro:content';
+import Base from '../../../layouts/Base.astro';
+import { AREAS, type AreaId } from '../../../lib/knowledge.ts';
+import { href } from '../../../lib/paths.ts';
+
+export const getStaticPaths = (() => AREAS.map((a) => ({ params: { area: a.id }, props: { areaId: a.id } }))) satisfies GetStaticPaths;
+interface Props {
+  areaId: AreaId;
+}
+const { areaId } = Astro.props;
+const area = AREAS.find((a) => a.id === areaId)!;
+const articles = (await getCollection('knowledge', (e) => e.data.area === areaId)).sort((a, b) => a.data.order - b.data.order);
+---
+
+<Base title={`${area.label}: foundational knowledge`} description={area.blurb} section="knowledge">
+  <nav aria-label="Breadcrumb" class="label normal-case tracking-normal"><a href={href('/knowledge/')}>Knowledge</a></nav>
+  <h1 class="text-3xl font-bold tracking-tight mt-1">{area.label}</h1>
+  <p class="mt-2 max-w-3xl">{area.blurb}</p>
+  <ol class="mt-6 grid gap-4 md:grid-cols-2">
+    {
+      articles.map((a) => (
+        <li class="sheet p-4">
+          <p class="label">
+            {String(a.data.order).padStart(2, '0')}
+            {a.data.status === 'draft' && <span class="ml-2 text-[var(--color-draft)]">Draft: awaiting engineer review</span>}
+          </p>
+          <h2 class="mt-1 font-bold text-lg">
+            <a href={href(`/knowledge/${a.data.area}/${a.id.split('/').pop()}/`)}>{a.data.title}</a>
+          </h2>
+          <p class="mt-1 text-[0.95rem]">{a.data.definition}</p>
+        </li>
+      ))
+    }
+  </ol>
+</Base>

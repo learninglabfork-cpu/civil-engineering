@@ -1,0 +1,23 @@
+---
+import type { GetStaticPaths, Page } from 'astro';
+import Base from '../../../layouts/Base.astro';
+import NewsCard from '../../../components/NewsCard.astro';
+import Pagination from '../../../components/Pagination.astro';
+import { archive } from '../../../lib/news.ts';
+import type { NewsItem } from '../../../lib/schema.ts';
+
+export const getStaticPaths = (({ paginate }) => paginate(archive, { pageSize: 50 })) satisfies GetStaticPaths;
+interface Props {
+  page: Page<NewsItem>;
+}
+const { page } = Astro.props;
+---
+
+<Base title="News archive" description="Archived UK civil engineering news items older than 12 months." section="news">
+  <h1 class="text-3xl font-bold tracking-tight">News archive</h1>
+  <p class="mt-2 max-w-3xl">Items older than 12 months move here and are kept. The archive began on 20 December 2026, when the hub first imported news.</p>
+  <div class="sheet mt-6 px-4">
+    {page.data.length > 0 ? page.data.map((item) => <NewsCard item={item} headingLevel="h2" />) : <p class="py-6">No archived items yet.</p>}
+  </div>
+  <Pagination prev={page.url.prev} next={page.url.next} current={page.currentPage} last={page.lastPage} />
+</Base>

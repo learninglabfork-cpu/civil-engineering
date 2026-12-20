@@ -1,0 +1,66 @@
+---
+import type { NewsItem } from '../lib/schema.ts';
+import { contentTypeLabel, nationLabel, sectorLabel } from '../lib/taxonomy.ts';
+import { formatDate, href } from '../lib/paths.ts';
+
+interface Props {
+  item: NewsItem;
+  headingLevel?: 'h2' | 'h3';
+  compact?: boolean;
+}
+const { item, headingLevel = 'h3', compact = false } = Astro.props;
+const H = headingLevel;
+const why = `Sector rule: ${item.classification.sectorRules.join('; ') || 'n/a'}. Type rule: ${item.classification.typeRule}. Basis: ${item.classification.basis}.`;
+---
+
+<article class="py-4 border-b border-[var(--color-rule)] last:border-b-0" data-news-id={item.id}>
+  <p class="label flex flex-wrap gap-x-2 gap-y-1 mb-1 normal-case tracking-normal">
+    <span class="font-semibold text-[var(--color-ink)]">{item.sourceName}</span>
+    <span aria-hidden="true">·</span>
+    <time datetime={item.published}>{formatDate(item.published)}</time>
+    {
+      item.updated && (
+        <>
+          <span aria-hidden="true">·</span>
+          <span>
+            Updated <time datetime={item.updated}>{formatDate(item.updated)}</time>
+          </span>
+        </>
+      )
+    }
+  </p>
+  <H class:list={['font-semibold leading-snug', compact ? 'text-base' : 'text-lg']}>
+    <a href={item.url} rel="noopener" class="hover:underline">
+      {item.title}<span class="sr-only"> (opens {new URL(item.url).hostname})</span>
+    </a>
+  </H>
+  {
+    !compact && item.summary && (
+      <p class="mt-1.5 text-[0.95rem]">
+        <span class="label mr-1">Publisher’s summary:</span>
+        {item.summary}
+      </p>
+    )
+  }
+  {
+    !compact && (
+      <ul class="mt-2 flex flex-wrap gap-1.5" aria-label="Classification" title={why}>
+        {item.sectors.map((s) => (
+          <li>
+            <a class="chip" href={href(`/news/sector/${s}/`)}>
+              {sectorLabel[s]}
+            </a>
+          </li>
+        ))}
+        <li>
+          <span class="chip">{contentTypeLabel[item.contentType]}</span>
+        </li>
+        {item.nations.map((n) => (
+          <li>
+            <span class="chip">{nationLabel[n]}</span>
+          </li>
+        ))}
+      </ul>
+    )
+  }
+</article>
