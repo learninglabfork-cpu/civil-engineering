@@ -1,0 +1,128 @@
+---
+title: COBie
+area: digital
+order: 9
+definition: COBie (Construction Operations Building information exchange) is a structured, non-graphical format for handing over the information an owner needs to operate and maintain an asset, such as what equipment is installed, where it is, who made it and how to look after it.
+whyItMatters: UK clients may still ask for COBie at handover, and a COBie file that is late, incomplete or full of placeholder values is one of the most common reasons asset information fails to reach the people who maintain the asset.
+lastReviewed: 2026-12-20
+related:
+  - digital/iso-19650-and-the-cde
+  - digital/mvd-ids-and-bsdd
+  - digital/property-sets-and-quantities
+  - digital/what-is-ifc
+relatedTerms:
+  - COBie
+  - COBie Type
+  - COBie Component
+  - Asset information requirements
+  - Asset information model
+  - Exchange information requirements
+references:
+  - title: "BS 1192-4:2014 Fulfilling employer's information exchange requirements using COBie. Code of practice"
+    publisher: BSI
+    url: https://knowledge.bsigroup.com/products/collaborative-production-of-information-fulfilling-employer-s-information-exchange-requirements-using-cobie-code-of-practice
+    note: Product page. The page records the code as withdrawn and describes its scope.
+  - title: "BS EN ISO 19650-4:2022 Information management using BIM. Information exchange"
+    publisher: BSI
+    url: https://knowledge.bsigroup.com/products/organization-and-digitization-of-information-about-buildings-and-civil-engineering-works-including-building-information-modelling-bim-information-management-using-building-information-modelling-information-exchange-1
+  - title: "IfcFM COBie 2.4 configuration (cobie24.py)"
+    publisher: IfcOpenShell (GitHub)
+    url: https://github.com/IfcOpenShell/IfcOpenShell/blob/v0.9.0/src/ifcfm/ifcfm/cobie24.py
+    note: Open-source (LGPL) code that builds COBie 2.4 worksheets from IFC. Used here to confirm worksheet and column names.
+standards:
+  - id: BS 1192-4:2014
+    title: Fulfilling employer's information exchange requirements using COBie. Code of practice
+    url: https://knowledge.bsigroup.com/products/collaborative-production-of-information-fulfilling-employer-s-information-exchange-requirements-using-cobie-code-of-practice
+    status: withdrawn
+    note: BSI lists it as published 30 September 2014 and withdrawn 16 September 2022. Clients may still name it in their requirements; check which edition and which COBie version a contract refers to.
+  - id: BS EN ISO 19650-4:2022
+    title: Information management using BIM. Information exchange
+    url: https://knowledge.bsigroup.com/products/organization-and-digitization-of-information-about-buildings-and-civil-engineering-works-including-building-information-modelling-bim-information-management-using-building-information-modelling-information-exchange-1
+    status: current
+    note: BSI lists it as "Current", published 31 August 2023. It sets out the process and criteria for any information exchange; it does not define the COBie format.
+  - id: BS EN ISO 19650-3:2020
+    title: Operational phase of the assets
+    url: https://knowledge.bsigroup.com/products/organization-and-digitization-of-information-about-buildings-and-civil-engineering-works-including-building-information-modelling-bim-information-management-using-building-information-modelling-operational-phase-of-the-assets
+    status: revision-in-progress
+    note: BSI lists it as "Current, Under Review".
+---
+
+## Explanation
+
+At handover, an owner receives drawings, models and boxes of operation and maintenance (O&M) manuals. What the maintenance team actually needs is a list: every maintainable item, where it is, what type it is, who supplied it, its warranty, its spares and the jobs needed to keep it working. **COBie** is an agreed structure for that list, so that it can be loaded straight into an asset management or computer-aided facility management system instead of being retyped.
+
+COBie was developed in the United States and published through the US National BIM Standard (NBIMS-US). Version 2.4 is the one associated with UK practice. In the UK it was adopted through **BS 1192-4:2014**, a code of practice that described how employers should specify COBie and how suppliers should deliver it, for buildings and infrastructure. BSI withdrew BS 1192-4 in September 2022, and UK information management now follows the ISO 19650 series. COBie itself can still be required: a client may ask for it in its **exchange information requirements**, so check each appointment.
+
+### A spreadsheet that is really a database
+
+COBie is usually delivered as a spreadsheet, one worksheet per kind of information. The core worksheets in COBie 2.4 are:
+
+| Worksheet | Holds |
+|---|---|
+| Contact | People and companies, identified by email address |
+| Facility | The project, site and facility, with the units used |
+| Floor | Levels or vertical divisions of the facility |
+| Space | Rooms or locations where things are installed |
+| Zone | Groups of spaces, for example a fire zone |
+| **Type** | Product types: manufacturer, model, warranty, expected life |
+| **Component** | Individual installed items, each of one type, located in a space |
+| System | Groups of components that work together, such as a drainage system |
+| Spare, Resource, Job | Spare parts, tools and materials, and maintenance tasks, all linked to a type |
+| Document, Attribute | Documents and extra properties, linked to any row on any sheet |
+
+The important idea is that the sheets **refer to each other by name**. A Component row names its type in TypeName and its location in Space. Every row's CreatedBy is an email address that must appear on the Contact sheet, and so must a type's Manufacturer. A Document row says which sheet and which row it belongs to. This is why COBie behaves like a small relational database: one wrong name breaks a link, and the receiving system cannot tell which pump the manual belongs to.
+
+### Types and components
+
+The split between **types** and **components** saves a great deal of repetition. Information that is the same for every item of a product (manufacturer, model number, warranty, expected life, spares, maintenance jobs) is written once against the Type. Information about each installed item (its tag, serial number, installation date and location) is written against each Component. Twenty identical luminaires are one Type row and twenty Component rows.
+
+### Where COBie comes from
+
+COBie data is rarely typed in by hand from scratch. Most of it can be drawn from the design and construction models, then completed by the contractor with product data, serial numbers and dates as items are installed. Open-source tools such as IfcOpenShell's IfcFM build COBie worksheets from an IFC model: they take facilities from buildings, floors from storeys, spaces from IfcSpace, types from element types, and components from the elements that belong to those types.
+
+That mapping shows COBie's origins in buildings. For a bridge, a road or a pumping station, ideas such as Floor and Space need to be agreed in advance. A client might treat a bridge span, a chainage section or a chamber as a "floor" or "space". Some tools also look only for IfcBuilding when filling the Facility sheet, so an IFC 4.3 model that uses IfcBridge or IfcRoad may need extra configuration.
+
+### Specifying COBie well
+
+COBie on its own says what the columns are, not which items matter. The client's **asset information requirements** must say which assets are to be included (usually only maintainable or safety-critical items), which optional columns must be filled, which classification to use, and at which stages COBie drops are due. ISO 19650 provides the process: the requirements are stated by the appointing party, the information is delivered through the common data environment and checked before acceptance into the **asset information model**.
+
+## Practical example
+
+A highway drainage scheme includes a small pumping station with two identical submersible pumps, one duty and one standby. The client's requirements ask for COBie for all pumps, valves and control panels. The rows below show how the two pumps appear. The data is illustrative; real files hold many more columns, and email addresses here use the reserved example.com domain.
+
+**Contact** (two of the rows)
+
+| Email | Company | Category |
+|---|---|---|
+| `info@pump-maker.example.com` | Pump Maker Ltd | Manufacturer |
+| `im@contractor.example.com` | Main Contractor Ltd | Contractor |
+
+**Type** (one row for the product)
+
+| Name | CreatedBy | Manufacturer | ModelNumber | WarrantyDurationParts | WarrantyDurationUnit | ExpectedLife | DurationUnit |
+|---|---|---|---|---|---|---|---|
+| Submersible pump SP-150 | `im@contractor.example.com` | `info@pump-maker.example.com` | SP-150 | 2 | year | 20 | year |
+
+**Component** (one row per installed pump)
+
+| Name | TypeName | Space | SerialNumber | InstallationDate | TagNumber |
+|---|---|---|---|---|---|
+| PS01-P1 | Submersible pump SP-150 | PS01 wet well | 21-00417 | 2026-09-14 | P1 |
+| PS01-P2 | Submersible pump SP-150 | PS01 wet well | 21-00418 | 2026-09-14 | P2 |
+
+**Job** and **Document** then hang off the type and the components:
+
+- a Job row "Annual pump inspection" with TypeName "Submersible pump SP-150", a frequency of 1 and a frequency unit of year;
+- a Document row for the O&M manual with SheetName "Type" and RowName "Submersible pump SP-150", so it applies to both pumps.
+
+Check the links before issue: both CreatedBy and Manufacturer values appear on the Contact sheet, "PS01 wet well" exists on the Space sheet, and both components name a type that exists. A checker can do this automatically; a reviewer reading a spreadsheet will usually miss it.
+
+## Common mistakes
+
+- **Including everything.** Walls, kerbs and pipe fittings swamp the file. Agree which asset types are in scope, usually those that are maintained, inspected or replaced.
+- **Placeholder values** such as "TBC", "n/a" or "0" left in fields the client requires. They pass a column count but give the operator nothing.
+- **Broken references**: a component whose type name has a typo, or a manufacturer email that is not on the Contact sheet.
+- **One type per component**, which repeats the manufacturer data and loses the main benefit of COBie.
+- **Leaving it all to handover.** Product data, serial numbers and installation dates are easiest to capture when items are installed, not months later.
+- **Not agreeing how infrastructure maps** onto Facility, Floor and Space before the first drop.
+- **Citing BS 1192-4 without checking** whether the client still requires it, and which COBie version and worksheets they expect.

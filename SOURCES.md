@@ -80,6 +80,8 @@ These are cited and linked, never copied. Paid standards (BSI, ISO, CEN) are des
 | buildingSMART IFC 4.3 documentation | https://ifc43-docs.standards.buildingsmart.org/ | The primary IFC source. robots.txt allows search use but declares `ai-train=no, use=reference` and blocks AI crawlers. The site was unreachable from the sandbox, so links will be checked manually |
 | buildingSMART IFC4.3.x-development (GitHub) | https://github.com/buildingSMART/IFC4.3.x-development | The official source repository behind the documentation above. ✅ Readable via raw.githubusercontent.com. © buildingSMART International; formal releases are CC BY-ND 4.0. Used to verify entity names and attributes; descriptions are paraphrased, not reproduced |
 | buildingSMART IDS (GitHub) | https://github.com/buildingSMART/IDS | ✅ Readable |
+| IfcOpenShell IfcFM (GitHub) | https://github.com/IfcOpenShell/IfcOpenShell/tree/v0.9.0/src/ifcfm | ✅ Readable. LGPL open-source code that builds COBie 2.4 from IFC. Used to confirm COBie worksheet and column names; cited, not copied |
+| COBie references (NBIMS-US, WBDG) | https://www.nibs.org/ , https://www.wbdg.org/ | Not reachable from the sandbox. The COBie article relies on BSI product pages and IfcFM instead |
 | bSDD | https://www.buildingsmart.org/users/services/buildingsmart-data-dictionary/ | Link only |
 | legislation.gov.uk | CDM 2015 (SI 2015/51), Building Safety Act 2022, Building Regulations | OGL. Official text, used to confirm citations |
 | GOV.UK / HSE guidance | e.g. HSE L153 (CDM guidance) | OGL |

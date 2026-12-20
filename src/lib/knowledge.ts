@@ -14,7 +14,7 @@ export const AREAS = [
   {
     id: 'digital',
     label: 'IFC & digital',
-    blurb: 'BIM, ISO 19650, the CDE, IFC 4.3 schema, spatial structure, property sets, alignment, MVD, IDS and bSDD.',
+    blurb: 'BIM, ISO 19650, the CDE, IFC 4.3 schema, spatial structure, property sets, alignment, MVD, IDS, bSDD and COBie.',
     icon: `<svg viewBox="0 0 120 40" role="img" aria-label="Tree of linked data nodes"><rect x="50" y="2" width="20" height="10" fill="none" stroke="currentColor" stroke-width="2"/><rect x="14" y="28" width="20" height="10" fill="none" stroke="currentColor" stroke-width="2"/><rect x="50" y="28" width="20" height="10" fill="none" stroke="currentColor" stroke-width="2"/><rect x="86" y="28" width="20" height="10" fill="var(--color-accent)" stroke="var(--color-accent)" stroke-width="2"/><path d="M60 12 V20 M24 20 H96 M24 20 V28 M60 20 V28 M96 20 V28" stroke="currentColor" stroke-width="2" fill="none"/></svg>`,
   },
 ] as const;

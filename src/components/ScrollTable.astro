@@ -1,0 +1,17 @@
+---
+/**
+ * Replaces <table> in Knowledge articles (via the MDX components map). Wide tables scroll
+ * inside this box on small screens instead of widening the page. The box is focusable so
+ * keyboard users can scroll it, and it is labelled from the table's header cells so that
+ * each region on a page has a distinct accessible name.
+ */
+const html = await Astro.slots.render('default');
+const headers = [...html.matchAll(/<th\b[^>]*>([\s\S]*?)<\/th>/g)]
+  .map((m) => m[1]!.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim())
+  .filter(Boolean);
+const label = headers.length === 0 ? 'Table' : `Table: ${headers.slice(0, 3).join(', ')}${headers.length > 3 ? '…' : ''}`;
+---
+
+<div class="table-scroll" tabindex="0" role="region" aria-label={label}>
+  <table {...Astro.props}><Fragment set:html={html} /></table>
+</div>

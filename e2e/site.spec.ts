@@ -115,6 +115,29 @@ test('a knowledge article shows its draft status, references and glossary links'
   await shot(page, 'article', info.project.name);
 });
 
+test('wide article tables scroll inside a focusable region, not the page', async ({ page }, info) => {
+  await page.goto('knowledge/digital/cobie/');
+  const region = page.getByRole('region', { name: /^Table: Name, CreatedBy, Manufacturer/ });
+  await expect(region).toBeVisible();
+  await region.focus();
+  await expect(region).toBeFocused();
+  await noHorizontalScroll(page);
+  await shot(page, 'cobie', info.project.name);
+});
+
+test('no knowledge article scrolls sideways', async ({ page }) => {
+  await page.goto('knowledge/');
+  const hrefs = await page.locator('main a[href*="/knowledge/"]').evaluateAll((as) =>
+    [...new Set(as.map((a) => (a as HTMLAnchorElement).href).filter((h) => /\/knowledge\/[a-z]+\/[a-z0-9-]+\/$/.test(h)))],
+  );
+  expect(hrefs.length).toBeGreaterThanOrEqual(25);
+  for (const href of hrefs) {
+    await page.goto(href);
+    const overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
+    expect(overflow, href).toBeLessThanOrEqual(1);
+  }
+});
+
 test('glossary lists terms A–Z with links to articles', async ({ page }, info) => {
   await page.goto('glossary/');
   await expect(page.getByRole('heading', { level: 1, name: /glossary/i })).toBeVisible();
