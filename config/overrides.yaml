@@ -1,0 +1,19 @@
+# Manual overrides, applied after automatic classification.
+# Match on the item's canonical URL (as shown in src/data/news/items.json).
+#
+# Fields (all optional except url):
+#   exclude: true            drop the item entirely
+#   sectors: [rail, ...]     replace the sectors
+#   contentType: policy      replace the content type
+#   nations: [scotland]      replace the nations
+#   title: "..."             correct a malformed title (keep the publisher's wording)
+#   note: "..."              why the override exists (for reviewers)
+#
+# Example:
+# overrides:
+#   - url: https://www.gov.uk/government/news/example
+#     sectors: [bridges-structures]
+#     contentType: standards
+#     note: Guidance on transfer slabs, not a building-safety policy change.
+
+overrides: []

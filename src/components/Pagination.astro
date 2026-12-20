@@ -1,0 +1,33 @@
+---
+interface Props {
+  prev: string | undefined;
+  next: string | undefined;
+  current: number;
+  last: number;
+}
+const { prev, next, current, last } = Astro.props;
+---
+
+{
+  last > 1 && (
+    <nav aria-label="Pagination" class="mt-6 flex items-center justify-between gap-3">
+      {prev ? (
+        <a class="btn" href={prev} rel="prev">
+          ← Newer
+        </a>
+      ) : (
+        <span />
+      )}
+      <p class="label">
+        Page {current} of {last}
+      </p>
+      {next ? (
+        <a class="btn" href={next} rel="next">
+          Older →
+        </a>
+      ) : (
+        <span />
+      )}
+    </nav>
+  )
+}

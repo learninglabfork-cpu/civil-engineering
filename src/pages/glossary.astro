@@ -1,0 +1,98 @@
+---
+import { getCollection, getEntry } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import { termAnchor } from '../lib/knowledge.ts';
+import { href } from '../lib/paths.ts';
+
+const files = await getCollection('glossary');
+const terms = files.flatMap((f) => f.data.terms);
+const known = new Set(terms.map((t) => t.term));
+
+const articleTitles = new Map<string, { title: string; url: string }>();
+for (const t of terms) {
+  if (t.article && !articleTitles.has(t.article.id)) {
+    const entry = await getEntry(t.article);
+    if (entry) {
+      articleTitles.set(t.article.id, {
+        title: entry.data.title,
+        url: `/knowledge/${entry.data.area}/${entry.id.split('/').pop()}/`,
+      });
+    }
+  }
+}
+
+const letterOf = (term: string) => {
+  const c = term.replace(/^[^A-Za-z0-9]+/, '').charAt(0).toUpperCase();
+  return /[A-Z]/.test(c) ? c : '#';
+};
+const sorted = [...terms].sort((a, b) => a.term.localeCompare(b.term, 'en-GB', { sensitivity: 'base' }));
+const groups = new Map<string, typeof sorted>();
+for (const t of sorted) {
+  const l = letterOf(t.term);
+  groups.set(l, [...(groups.get(l) ?? []), t]);
+}
+const alphabet = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('');
+---
+
+<Base title="A–Z glossary" description="Plain-English definitions of civil engineering, construction and IFC/BIM terms, linked to the knowledge articles that explain them." section="glossary">
+  <h1 class="text-3xl font-bold tracking-tight">A–Z glossary</h1>
+  <p class="mt-2 max-w-3xl">
+    {terms.length} terms used in the knowledge articles. Each definition is a short summary written for this site; follow the link
+    to the article for the full explanation and references.
+  </p>
+
+  <nav aria-label="Glossary letters" class="mt-6 sheet p-3 sticky top-0 z-10">
+    <ul class="flex flex-wrap gap-1">
+      {
+        alphabet.map((l) =>
+          groups.has(l) ? (
+            <li>
+              <a class="chip !min-w-[2.75rem] justify-center" href={`#letter-${l}`}>{l}</a>
+            </li>
+          ) : (
+            <li>
+              <span class="chip !min-w-[2.75rem] justify-center opacity-40" aria-hidden="true">{l}</span>
+            </li>
+          ),
+        )
+      }
+    </ul>
+  </nav>
+
+  <div class="mt-6 space-y-10">
+    {
+      [...groups.entries()].map(([letter, list]) => (
+        <section aria-labelledby={`letter-${letter}`}>
+          <h2 id={`letter-${letter}`} class="section-title text-2xl scroll-mt-24">{letter}</h2>
+          <dl class="mt-3 grid gap-4 md:grid-cols-2">
+            {list.map((t) => {
+              const art = t.article ? articleTitles.get(t.article.id) : undefined;
+              return (
+                <div id={termAnchor(t.term)} class="sheet p-4 scroll-mt-24 target:outline target:outline-2 target:outline-[var(--color-accent)]">
+                  <dt class="font-bold text-lg">{t.term}</dt>
+                  <dd class="mt-1">{t.definition}</dd>
+                  {art && (
+                    <dd class="mt-2 text-sm">
+                      Explained in <a href={href(art.url)}>{art.title}</a>
+                    </dd>
+                  )}
+                  {t.seeAlso.length > 0 && (
+                    <dd class="mt-1 text-sm">
+                      See also:{' '}
+                      {t.seeAlso.map((s, i) => (
+                        <>
+                          {i > 0 && ', '}
+                          {known.has(s) ? <a href={`#${termAnchor(s)}`}>{s}</a> : <span>{s}</span>}
+                        </>
+                      ))}
+                    </dd>
+                  )}
+                </div>
+              );
+            })}
+          </dl>
+        </section>
+      ))
+    }
+  </div>
+</Base>

@@ -1,0 +1,48 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import { AREAS } from '../../lib/knowledge.ts';
+import { href } from '../../lib/paths.ts';
+
+const all = await getCollection('knowledge');
+---
+
+<Base
+  title="Foundational knowledge"
+  description="Plain-English explanations of core civil engineering concepts in design, construction and IFC/BIM, with worked examples and references."
+  section="knowledge"
+>
+  <h1 class="text-3xl font-bold tracking-tight">Foundational knowledge</h1>
+  <p class="mt-2 max-w-3xl">
+    {all.length} short articles on the concepts that come up every day in UK civil engineering. Each one gives a one-sentence
+    definition, a plain-English explanation, a worked or practical example, common mistakes and authoritative references.
+    These articles explain the ideas. They do not replace the standards, which you should always read in full.
+  </p>
+  <p class="mt-3 sheet p-3 text-sm max-w-3xl">
+    <strong>Review status:</strong> every article is a draft awaiting review by a chartered engineer. Treat the content as a
+    starting point, not as design guidance.
+  </p>
+  <div class="mt-8 grid gap-8 lg:grid-cols-3">
+    {
+      AREAS.map((area) => {
+        const list = all.filter((a) => a.data.area === area.id).sort((a, b) => a.data.order - b.data.order);
+        return (
+          <section aria-labelledby={`a-${area.id}`} class="sheet p-4">
+            <span class="diagram block mb-2" set:html={area.icon} />
+            <h2 id={`a-${area.id}`} class="text-xl font-bold">
+              <a href={href(`/knowledge/${area.id}/`)}>{area.label}</a>
+            </h2>
+            <p class="mt-1 text-sm">{area.blurb}</p>
+            <ol class="mt-3 space-y-1.5 list-decimal pl-5">
+              {list.map((a) => (
+                <li>
+                  <a href={href(`/knowledge/${area.id}/${a.id.split('/').pop()}/`)}>{a.data.title}</a>
+                </li>
+              ))}
+            </ol>
+          </section>
+        );
+      })
+    }
+  </div>
+</Base>

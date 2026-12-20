@@ -1,0 +1,61 @@
+---
+import '../styles/global.css';
+import { href } from '../lib/paths.ts';
+import SiteHeader from '../components/SiteHeader.astro';
+import SiteFooter from '../components/SiteFooter.astro';
+
+interface Props {
+  title: string;
+  description: string;
+  /** Section key for the active navigation state. */
+  section?: 'home' | 'news' | 'policy' | 'knowledge' | 'glossary' | 'search' | 'sources' | 'about';
+  /** Set false on pages Pagefind should not index. */
+  indexed?: boolean;
+}
+
+const { title, description, section = 'home', indexed = true } = Astro.props;
+const siteName = 'UK Civil Engineering Hub';
+const fullTitle = title === siteName ? title : `${title} | ${siteName}`;
+const canonical = new URL(Astro.url.pathname, Astro.site);
+---
+
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <link rel="icon" href={href('/favicon.svg')} type="image/svg+xml" />
+    <link rel="sitemap" href={href('/sitemap-index.xml')} />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:locale" content="en_GB" />
+    <meta name="theme-color" content="#f6f5f0" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0c1520" media="(prefers-color-scheme: dark)" />
+    <script is:inline>
+      // Apply the saved or preferred theme before first paint to avoid a flash.
+      (() => {
+        const saved = localStorage.getItem('theme');
+        const dark = saved ? saved === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+        document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+      })();
+    </script>
+    <slot name="head" />
+  </head>
+  <body class="min-h-screen flex flex-col">
+    <a
+      href="#main"
+      class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:z-50 btn"
+      >Skip to main content</a
+    >
+    <SiteHeader section={section} />
+    <main id="main" tabindex="-1" class="flex-1 w-full max-w-6xl mx-auto px-4 sm:px-6 py-6 sm:py-10" data-pagefind-body={indexed ? '' : undefined}>
+      <slot />
+    </main>
+    <SiteFooter />
+  </body>
+</html>

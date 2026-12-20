@@ -1,0 +1,47 @@
+---
+import Base from '../layouts/Base.astro';
+import { href } from '../lib/paths.ts';
+---
+
+<Base
+  title="About"
+  description="What the UK Civil Engineering Hub is for, how content is reviewed, and its accessibility statement."
+  section="about"
+>
+  <div class="max-w-3xl">
+    <h1 class="text-3xl font-bold tracking-tight">About this site</h1>
+    <p class="mt-3">
+      The UK Civil Engineering Hub brings together two things for civil engineers, graduates and students. The first is a daily
+      digest of infrastructure news, planning decisions and policy, taken directly from official and professional sources. The
+      second is a set of plain-English articles on the fundamentals of design, construction and digital information management.
+    </p>
+
+    <h2 class="section-title text-xl mt-10">Review status</h2>
+    <p class="mt-3">
+      Every knowledge article is marked <strong>Draft: awaiting engineer review</strong> until a qualified engineer has checked
+      it. Worked examples are illustrative. Their arithmetic is checked by an automated script, but the method and the
+      assumptions still need professional review. Where a standard is being revised, for example the second-generation
+      Eurocodes, the article says so. Always work from the current published edition and its UK National Annex.
+    </p>
+
+    <h2 class="section-title text-xl mt-10">Independence</h2>
+    <p class="mt-3">
+      This is an independent project. It is not affiliated with, or endorsed by, any government department, regulator,
+      professional institution or standards body. No official logos are used. See <a href={href('/sources/')}>Sources and licences</a>.
+    </p>
+
+    <h2 class="section-title text-xl mt-10" id="accessibility">Accessibility</h2>
+    <p class="mt-3">
+      The site aims to meet WCAG 2.2 level AA. It works with a keyboard alone, and every page has a skip link and visible focus
+      indicators. Colours meet AA contrast in both light and dark themes, controls are at least 44 by 44 pixels, and diagrams
+      have text alternatives. If something does not work for you, please open an issue on the
+      <a href="https://github.com/learninglabfork-cpu/civil-engineering/issues">project’s GitHub page</a>.
+    </p>
+
+    <h2 class="section-title text-xl mt-10">Disclaimer</h2>
+    <p class="mt-3">
+      This site is for general information only. It is not a substitute for professional engineering judgement or for the
+      current published standards, regulations and guidance.
+    </p>
+  </div>
+</Base>

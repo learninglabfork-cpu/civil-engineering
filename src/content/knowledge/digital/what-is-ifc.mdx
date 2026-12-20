@@ -1,0 +1,121 @@
+---
+title: What IFC is
+area: digital
+order: 3
+definition: Industry Foundation Classes (IFC) is the open, vendor-neutral data schema maintained by buildingSMART International and published as ISO 16739-1 for exchanging and archiving information about built assets and their components.
+whyItMatters: IFC lets clients receive, check and keep asset information independently of any single software vendor, and it is the usual open deliverable format in UK BIM contracts.
+lastReviewed: 2026-12-20
+related:
+  - digital/ifc-schema-structure
+  - digital/ifc-spatial-hierarchy
+  - digital/what-is-bim
+relatedTerms:
+  - Industry Foundation Classes
+  - buildingSMART International
+  - STEP physical file
+  - EXPRESS
+  - GlobalId
+  - IFC 4.3
+references:
+  - title: IFC 4.3 ADD2 documentation
+    publisher: buildingSMART International
+    url: https://ifc43-docs.standards.buildingsmart.org/
+    note: Official schema documentation. The site blocks automated checks, so it is on the manual-check list.
+  - title: IFC4.3.x-development repository
+    publisher: buildingSMART International (GitHub)
+    url: https://github.com/buildingSMART/IFC4.3.x-development
+    note: Source of the IFC 4.3 documentation and schema.
+  - title: "BS EN ISO 16739-1:2024 Industry Foundation Classes (IFC) for data sharing in the construction and facility management industries. Data schema"
+    publisher: BSI
+    url: https://knowledge.bsigroup.com/products/industry-foundation-classes-ifc-for-data-sharing-in-the-construction-and-facility-management-industries-data-schema-1
+standards:
+  - id: BS EN ISO 16739-1:2024
+    title: Industry Foundation Classes (IFC). Data schema
+    url: https://knowledge.bsigroup.com/products/industry-foundation-classes-ifc-for-data-sharing-in-the-construction-and-facility-management-industries-data-schema-1
+    status: current
+    note: Published by BSI on 30 April 2024; corresponds to IFC 4.3 ADD2.
+  - id: BS EN ISO 16739-1:2020
+    title: Industry Foundation Classes (IFC). Data schema (IFC4 ADD2 TC1)
+    url: https://knowledge.bsigroup.com/products/industry-foundation-classes-ifc-for-data-sharing-in-the-construction-and-facility-management-industries-data-schema
+    status: withdrawn
+    note: BSI lists it as withdrawn on 23 April 2024, superseded by the 2024 edition. IFC4 files remain common in practice.
+---
+
+## Explanation
+
+**Industry Foundation Classes (IFC)** is a data schema: a formal description of the kinds of things that make up a built asset, their attributes and how they relate. It covers physical elements (walls, beams, piles, pipes, kerbs, rails), spaces and facilities (sites, buildings, bridges, roads, railways), processes, resources, actors, costs and more.
+
+IFC is developed by **buildingSMART International**, a not-for-profit standards body, and published by ISO as **ISO 16739-1**. In the UK, BSI publishes it as BS EN ISO 16739-1.
+
+### Versions in use
+
+The current version is **IFC 4.3** (formally IFC 4.3 ADD2), published as ISO 16739-1:2024. Its main addition is support for infrastructure: alignments, linear placement, roads, railways, bridges, ports and waterways, earthworks and geotechnics.
+
+Older versions are still very common:
+
+- **IFC2x3** is the older version supported by almost every BIM tool. Many building workflows and client requirements still specify it.
+- **IFC4** (IFC4 ADD2 TC1, earlier published as ISO 16739-1:2018) improved geometry, properties and many details, and is widely supported for buildings.
+
+Software support for IFC 4.3 is growing, but it varies between tools and between the import and export functions of the same tool. Before you specify a version in a contract, test that the team's software can write and read it properly for the intended use.
+
+### What an IFC file is
+
+IFC data is usually exchanged as a **STEP physical file** (extension `.ifc`), a plain-text format defined by ISO 10303-21. The schema itself is written in the **EXPRESS** data-modelling language (ISO 10303-11). An XML and other serialisations also exist, but the STEP format is the most common.
+
+A STEP file has two sections:
+
+- a **HEADER**, giving the file description, author, originating software and, most importantly, the **schema identifier** (for example `IFC4X3_ADD2`, `IFC4` or `IFC2X3`);
+- a **DATA** section, listing instances. Each instance has a number such as `#12`, an entity name, and attribute values in a fixed order.
+
+Instances refer to each other by number. For example, a relationship instance lists the numbers of the objects it connects. Attributes are positional, so `$` means "not set" and `*` means "derived". Enumeration values are written between dots, such as `.GIRDER.`.
+
+Every object derived from `IfcRoot` has a **GlobalId**, a 22-character identifier that should stay the same across exports, so that changes to an object can be tracked from one issue to the next.
+
+### What IFC is not
+
+IFC is not a drawing format and not a native authoring format. It is designed for **exchange, coordination, checking and archiving**. Round-tripping, which means editing an IFC model in one tool and continuing work in another without losing information, is possible only for some workflows. Most teams keep authoring in native tools and export IFC for each exchange.
+
+IFC is also not a single fixed "view". A complete IFC schema is very large, so practical exchanges agree a subset of it: which entities, properties and geometry are required for a given purpose. That is the role of model view definitions and, increasingly, Information Delivery Specifications (IDS).
+
+### Why clients want it
+
+- **Vendor neutrality**: the information can be opened in many tools, now and in decades' time.
+- **Checkability**: open, documented data can be validated automatically against requirements.
+- **Long-term archiving**: assets last far longer than software versions.
+- **Procurement fairness**: suppliers are not forced to use one vendor's software.
+
+## Practical example
+
+Here is the start of a small, hand-written IFC 4.3 file used on this site to teach the format. The [full file](../../../examples/minimal-bridge.ifc) has been validated against the IFC4X3_ADD2 schema with IfcOpenShell, including the schema's EXPRESS rules.
+
+```text
+ISO-10303-21;
+HEADER;
+FILE_DESCRIPTION(('Teaching example: semantic structure only, no geometry'),'2;1');
+FILE_NAME('minimal-bridge.ifc','2026-12-20T00:00:00',('UK Civil Engineering Hub'),(''),'hand-written','','');
+FILE_SCHEMA(('IFC4X3_ADD2'));
+ENDSEC;
+DATA;
+#1=IFCSIUNIT(*,.LENGTHUNIT.,$,.METRE.);
+#2=IFCSIUNIT(*,.AREAUNIT.,$,.SQUARE_METRE.);
+#3=IFCSIUNIT(*,.VOLUMEUNIT.,$,.CUBIC_METRE.);
+#4=IFCUNITASSIGNMENT((#1,#2,#3));
+#10=IFCPROJECT('2zra3x1cSQqHo0CN_ZiNcT',$,'River Crossing',$,$,$,$,$,#4);
+```
+
+Reading it line by line:
+
+- `FILE_SCHEMA(('IFC4X3_ADD2'))` declares the schema. A tool that only understands IFC4 should refuse or warn on this file.
+- `#1` to `#3` define SI units for length, area and volume. The `*` in the first attribute is a derived dimension set, and `$` means there is no prefix (so metres, not millimetres).
+- `#4` gathers the units into a unit assignment.
+- `#10` is the **IfcProject**. Its first attribute is the GlobalId. Its second, `$`, is OwnerHistory, which is optional in IFC4 and later. `'River Crossing'` is its Name, and the final attribute, `#4`, links the project to its units.
+
+Every IFC file has exactly one IfcProject. It sets the context, units and coordinate system for everything else.
+
+## Common mistakes
+
+- **Specifying "IFC" without a version**, or a version the team's software cannot export reliably.
+- **Changing GlobalIds on every export**, which breaks change tracking and issue management.
+- **Exporting in the wrong units or coordinates**, so models do not federate.
+- **Assuming export settings are right by default.** Mapping of native objects to IFC classes and properties needs to be configured and checked.
+- **Using IFC as a replacement for native files** in workflows where design editing must continue in the authoring tool.

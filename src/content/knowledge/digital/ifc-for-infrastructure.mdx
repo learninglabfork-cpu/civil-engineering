@@ -1,0 +1,137 @@
+---
+title: IFC for infrastructure
+area: digital
+order: 7
+definition: IFC 4.3 extends IFC from buildings to infrastructure by adding alignments, linear placement and specific classes for roads, railways, bridges, ports and waterways, earthworks and geotechnics.
+whyItMatters: Highways, rail and bridge clients can now ask for open, standard models of their linear assets, positioned by chainage and alignment, instead of forcing them into building classes or proprietary formats.
+lastReviewed: 2026-12-20
+related:
+  - digital/ifc-spatial-hierarchy
+  - digital/what-is-ifc
+  - construction/earthworks
+relatedTerms:
+  - Alignment
+  - IfcAlignment
+  - Linear placement
+  - Chainage
+  - Clothoid
+  - IfcReferent
+  - Cant
+references:
+  - title: IFC 4.3 ADD2 documentation
+    publisher: buildingSMART International
+    url: https://ifc43-docs.standards.buildingsmart.org/
+  - title: IFC4.3.x-development repository
+    publisher: buildingSMART International (GitHub)
+    url: https://github.com/buildingSMART/IFC4.3.x-development
+  - title: "BS EN ISO 16739-1:2024 Industry Foundation Classes (IFC). Data schema"
+    publisher: BSI
+    url: https://knowledge.bsigroup.com/products/industry-foundation-classes-ifc-for-data-sharing-in-the-construction-and-facility-management-industries-data-schema-1
+standards:
+  - id: BS EN ISO 16739-1:2024
+    title: Industry Foundation Classes (IFC). Data schema (IFC 4.3 ADD2)
+    url: https://knowledge.bsigroup.com/products/industry-foundation-classes-ifc-for-data-sharing-in-the-construction-and-facility-management-industries-data-schema-1
+    status: current
+    note: Software support for the infrastructure parts of IFC 4.3 varies; test exports and imports for each intended use.
+---
+
+## Explanation
+
+Infrastructure is different from buildings in ways that matter for data. A road or railway is long and thin, it is designed and located along an **alignment**, and its position is described by **chainage** (distance along the alignment) and offsets, not by grid lines and storeys. Earthworks, pavements, track and geotechnical information dominate the data. Bridges must be modelled in relation to the road or railway they carry. IFC 4.3 adds the concepts needed for all of this.
+
+### Alignment
+
+An **IfcAlignment** represents a reference line for positioning. It is a positioning element (IfcRoot › … › IfcProduct › IfcPositioningElement › IfcLinearPositioningElement › IfcAlignment). It has up to three layouts, each nested under it with **IfcRelNests**:
+
+- **IfcAlignmentHorizontal**: the plan geometry;
+- **IfcAlignmentVertical**: the vertical profile against distance along the horizontal alignment;
+- **IfcAlignmentCant**: superelevation of rail track (cant).
+
+Each layout is made of **IfcAlignmentSegment** objects, which are also nested in order. Each segment carries **design parameters** that describe it the way an engineer would:
+
+- horizontal segments (IfcAlignmentHorizontalSegment), with a start point, start direction, start and end radius of curvature, length and type. Types include LINE, CIRCULARARC, CLOTHOID, CUBIC and several other transition curves;
+- vertical segments (IfcAlignmentVerticalSegment), with types CONSTANTGRADIENT, CIRCULARARC, PARABOLICARC and CLOTHOID;
+- cant segments (IfcAlignmentCantSegment), with types such as CONSTANTCANT and LINEARTRANSITION.
+
+IFC 4.3 separates these **semantic** design parameters (sometimes called the "business logic") from the **geometric representation** of the alignment, which uses curves such as IfcCompositeCurve, IfcGradientCurve and IfcSegmentedReferenceCurve. A receiving tool can use either: the parameters to rebuild the design intent, or the geometry to draw and position objects. The two should agree.
+
+### Linear placement and referents
+
+**IfcLinearPlacement** lets a product be placed by distance along an alignment, with lateral and vertical offsets, which is how highway and rail engineers think. **IfcReferent** marks a position along an alignment, for example a chainage marker, a kilometre post or a point where stationing changes.
+
+### Facilities and elements
+
+IFC 4.3 adds spatial classes **IfcRoad**, **IfcRailway**, **IfcBridge** and **IfcMarineFacility**, with facility parts that describe their logical structure (see the spatial hierarchy article). It also adds physical elements, including:
+
+- **roads**: IfcCourse (a pavement layer), IfcPavement and IfcKerb;
+- **rail**: IfcTrackElement and IfcRail;
+- **bridges**: IfcBearing, plus extended predefined types for beams and other elements;
+- **earthworks**: IfcEarthworksCut and IfcEarthworksFill;
+- **geotechnics**: IfcGeotechnicalStratum and IfcBorehole.
+
+Existing classes such as IfcPile and IfcFooting carry over from earlier versions. In IFC 4.3 they sit under IfcBuiltElement, with IfcPile in a deep-foundation branch. New property sets support the new classes too.
+
+### Georeferencing
+
+Infrastructure models must be correctly georeferenced. In the UK, this usually means a projected coordinate reference system such as British National Grid, with a local engineering grid and a scale factor. IFC4 and later can store the map conversion from the project's engineering coordinates to a coordinate reference system. Agree the approach early: errors in coordinates and scale factors are among the most common problems when models are federated with GIS and survey data.
+
+### What still uses older versions
+
+Before IFC 4.3, IFC2x3 and IFC4 had no native classes for alignments, roads, railways or bridges. Many existing infrastructure models were exported as buildings, proxies or with geometry only. Software support for IFC 4.3 is improving, but it still varies, especially for alignment design parameters, linear placement and cant. Before you require IFC 4.3, run exchange tests on representative data with the actual tools the team and the client will use.
+
+<figure class="diagram">
+<svg viewBox="0 0 560 170" role="img" aria-labelledby="al-t al-d">
+<title id="al-t">Horizontal alignment made of a line and a clothoid</title>
+<desc id="al-d">Plan view of an alignment: a straight segment of 150 metres heading east, followed by a 120 metre clothoid transition whose curvature increases until it reaches a 600 metre radius, curving to the left.</desc>
+<g fill="none" stroke-width="2">
+<path d="M20 130 H320" stroke="currentColor"/>
+<path d="M320 130 C390 130 450 118 520 80" stroke="var(--color-accent)"/>
+<path d="M20 122 V138 M320 122 V138 M520 72 V88" stroke="currentColor" stroke-width="1"/>
+</g>
+<g font-size="12" fill="currentColor">
+<text x="110" y="155">H1: LINE, 150 m</text><text x="340" y="155">H2: CLOTHOID, 120 m</text>
+<text x="20" y="112">0 m</text><text x="300" y="112">150 m</text><text x="470" y="62">270 m, R = 600 m</text>
+</g>
+</svg>
+<figcaption>The two horizontal segments in the example file: a straight, then a transition curving left to a 600 m radius (schematic, not to scale).</figcaption>
+</figure>
+
+## Practical example
+
+This is the data section of a small, hand-written IFC 4.3 alignment used on this site, the [full file](../../../examples/minimal-alignment.ifc). It has been validated against IFC4X3_ADD2 with IfcOpenShell, including the schema's rules:
+
+```text
+#1=IFCSIUNIT(*,.LENGTHUNIT.,$,.METRE.);
+#2=IFCSIUNIT(*,.PLANEANGLEUNIT.,$,.RADIAN.);
+#3=IFCUNITASSIGNMENT((#1,#2));
+#10=IFCPROJECT('2zra3x1cSQqHo0CN_ZiNcT',$,'Bypass scheme',$,$,$,$,$,#3);
+#11=IFCCARTESIANPOINT((0.,0.,0.));
+#12=IFCAXIS2PLACEMENT3D(#11,$,$);
+#13=IFCLOCALPLACEMENT($,#12);
+#20=IFCALIGNMENT('0ZkC7fEIHMtZwnEv16Q59N',$,'Mainline',$,$,#13,$,$);
+#21=IFCALIGNMENTHORIZONTAL('2zd6QphJmjRHez7wUyYM2f',$,$,$,$,$,$);
+#22=IFCRELAGGREGATES('2NAeHf5a6VWekT93JaPU5G',$,$,$,#10,(#20));
+#23=IFCRELNESTS('0N$6bQ1w3ARWWYwFDi0n6P',$,$,$,#20,(#21));
+#30=IFCCARTESIANPOINT((0.,0.));
+#31=IFCALIGNMENTHORIZONTALSEGMENT($,$,#30,0.,0.,0.,150.,$,.LINE.);
+#32=IFCALIGNMENTSEGMENT('2Q7UP4WLxsqJkFgXWt_AYB',$,'H1',$,$,$,$,#31);
+#40=IFCCARTESIANPOINT((150.,0.));
+#41=IFCALIGNMENTHORIZONTALSEGMENT($,$,#40,0.,0.,600.,120.,$,.CLOTHOID.);
+#42=IFCALIGNMENTSEGMENT('2tJG_nCkS6AO_jmQO6om_p',$,'H2',$,$,$,$,#41);
+#50=IFCRELNESTS('1hPQQaYu58zhEA28ocNjE9',$,$,$,#21,(#32,#42));
+```
+
+- `#20` is the alignment. The schema requires it to have a placement, here `#13` at the project origin.
+- `#23` nests the horizontal layout `#21` under the alignment, and `#50` nests the two segments in order.
+- `#31` describes segment H1. Its attributes are StartTag, EndTag, StartPoint (0, 0), StartDirection (0 rad, due east), StartRadiusOfCurvature (0), EndRadiusOfCurvature (0), SegmentLength (150 m), GravityCenterLineHeight (only for rail, not set) and PredefinedType (LINE). A radius of 0 means a straight.
+- `#41` is H2, a 120 m **clothoid** that starts straight (radius 0) and ends at a 600 m radius. Under the IFC 4.3 documentation's sign convention, a **positive** radius curves counter-clockwise, so this transition turns **left**.
+
+This file holds semantic design parameters only. A production file would also contain the geometric representation of the alignment and a vertical layout.
+
+## Common mistakes
+
+- **Exporting infrastructure as IfcBuilding and IfcBuildingStorey** when IFC 4.3 facility classes are available and supported.
+- **Getting the radius sign wrong**, so curves turn the wrong way in the receiving tool.
+- **Providing alignment geometry without design parameters**, or parameters that do not match the geometry.
+- **Ignoring georeferencing and scale factors**, so models do not line up with survey and GIS data.
+- **Assuming all tools support IFC 4.3 alignment and linear placement fully** without running exchange tests.

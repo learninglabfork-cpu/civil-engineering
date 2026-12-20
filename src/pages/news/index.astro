@@ -1,0 +1,77 @@
+---
+import Base from '../../layouts/Base.astro';
+import NewsCard from '../../components/NewsCard.astro';
+import LastUpdated from '../../components/LastUpdated.astro';
+import { news } from '../../lib/news.ts';
+import { CONTENT_TYPES, NATIONS, SECTORS } from '../../lib/taxonomy.ts';
+import { href } from '../../lib/paths.ts';
+
+const initial = news.slice(0, 30);
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+---
+
+<Base
+  title="News"
+  description="UK civil engineering news, planning and policy from official and professional sources, filterable by sub-sector, content type and nation."
+  section="news"
+  indexed={false}
+>
+  <div data-news-filter data-base={base}>
+    <h1 class="text-3xl font-bold tracking-tight">News</h1>
+    <p class="mt-2 max-w-3xl">
+      Developments, planning decisions and policy from government, regulators and professional bodies. Every item links to the
+      publisher’s page. <a href={href('/sources/')}>How items are chosen and classified</a>.
+    </p>
+    <div class="mt-2"><LastUpdated /></div>
+
+    <form class="sheet mt-6 p-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-[1fr_1fr_1fr_1.4fr_auto] items-end" role="search" aria-label="Filter news" action={href('/news/')} method="get">
+      <div>
+        <label for="f-sector" class="label block mb-1">Sub-sector</label>
+        <select id="f-sector" name="sector" class="field">
+          <option value="">All sub-sectors</option>
+          {SECTORS.map((s) => <option value={s.id}>{s.label}</option>)}
+        </select>
+      </div>
+      <div>
+        <label for="f-type" class="label block mb-1">Content type</label>
+        <select id="f-type" name="type" class="field">
+          <option value="">All types</option>
+          {CONTENT_TYPES.map((s) => <option value={s.id}>{s.label}</option>)}
+        </select>
+      </div>
+      <div>
+        <label for="f-nation" class="label block mb-1">Nation</label>
+        <select id="f-nation" name="nation" class="field">
+          <option value="">All nations</option>
+          {NATIONS.map((s) => <option value={s.id}>{s.label}</option>)}
+        </select>
+      </div>
+      <div>
+        <label for="f-q" class="label block mb-1">Keywords</label>
+        <input id="f-q" name="q" type="search" class="field" autocomplete="off" />
+      </div>
+      <div class="flex gap-2">
+        <button type="submit" class="btn">Apply</button>
+        <button type="button" class="btn" data-clear>Clear</button>
+      </div>
+    </form>
+    <noscript>
+      <p class="mt-3 sheet p-3">
+        Filtering needs JavaScript. Without it you can browse by sub-sector:
+        {SECTORS.map((s, i) => <>{i > 0 && ', '}<a href={href(`/news/sector/${s.id}/`)}>{s.label}</a></>)}.
+      </p>
+    </noscript>
+
+    <p class="mt-6 font-semibold" data-status role="status" aria-live="polite" tabindex="-1">
+      Showing the latest {initial.length} of {news.length} items.
+    </p>
+    <div class="sheet mt-2 px-4" data-results>
+      {initial.map((item) => <NewsCard item={item} headingLevel="h2" />)}
+    </div>
+    <div class="mt-6 flex items-center justify-between gap-3" data-pager></div>
+  </div>
+</Base>
+
+<script>
+  import '../../scripts/news-filter.ts';
+</script>

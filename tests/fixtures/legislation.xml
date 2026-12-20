@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:ukm="http://www.legislation.gov.uk/namespaces/metadata">
+  <id>http://www.legislation.gov.uk/all/data.feed</id>
+  <title>Search Results</title>
+  <entry>
+    <id>http://www.legislation.gov.uk/id/uksi/2026/9999</id>
+    <title>The Test Airport Development Consent Order 2026</title>
+    <link rel="self" href="http://www.legislation.gov.uk/id/uksi/2026/9999"/>
+    <link href="http://www.legislation.gov.uk/uksi/2026/9999/made"/>
+    <updated>2026-12-05T00:10:00Z</updated>
+    <published>2026-12-04T16:12:37.982197Z</published>
+    <category term="INFRASTRUCTURE PLANNING"/>
+    <summary>This Order grants development consent under the Planning Act 2008.</summary>
+  </entry>
+  <entry>
+    <id>http://www.legislation.gov.uk/id/wsi/2026/9998</id>
+    <title type="xhtml"><div xmlns="http://www.w3.org/1999/xhtml"><span xml:lang="en">The Test Building (Wales) Regulations 2026</span> / <span xml:lang="cy">Rheoliadau Prawf (Cymru) 2026</span></div></title>
+    <link href="http://www.legislation.gov.uk/wsi/2026/9998/made"/>
+    <published>2026-12-03T10:00:00Z</published>
+    <category term="BUILDING AND BUILDINGS, WALES"/>
+  </entry>
+  <entry>
+    <id>http://www.legislation.gov.uk/id/uksi/2026/9997</id>
+    <title>The Test Pensions Regulations 2026</title>
+    <link href="http://www.legislation.gov.uk/uksi/2026/9997/made"/>
+    <published>2026-12-02T10:00:00Z</published>
+    <category term="PENSIONS"/>
+  </entry>
+</feed>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>Test feed</title>
+    <item>
+      <title><![CDATA[New bridge &amp; viaduct works start]]></title>
+      <link>https://www.example-source.test/news/bridge-works?utm_source=rss&amp;utm_medium=feed</link>
+      <description><![CDATA[<p>Work starts on a <strong>replacement bridge</strong>.</p>]]></description>
+      <pubDate>Fri, 18 Dec 2026 15:52:00 Z</pubDate>
+      <category>Roads</category>
+    </item>
+    <item>
+      <title>Old item</title>
+      <link>https://www.example-source.test/news/old</link>
+      <description>Old</description>
+      <pubDate>Tue, 10 Dec 2024 10:10:01 +0000</pubDate>
+    </item>
+  </channel>
+</rss>

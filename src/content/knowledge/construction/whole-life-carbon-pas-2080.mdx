@@ -1,0 +1,108 @@
+---
+title: Whole-life carbon and PAS 2080
+area: construction
+order: 8
+definition: Whole-life carbon is the total greenhouse gas emissions associated with an asset across its life, and PAS 2080 is the BSI specification for managing and reducing that carbon across the buildings and infrastructure value chain.
+whyItMatters: The UK has a legally binding net zero target and infrastructure clients increasingly require carbon management plans, so engineers are expected to measure, challenge and reduce carbon from the earliest decisions.
+lastReviewed: 2026-12-20
+related:
+  - construction/riba-plan-of-work
+  - design/drainage-and-suds
+  - design/reinforced-and-prestressed-concrete
+relatedTerms:
+  - Whole-life carbon
+  - Embodied carbon
+  - Operational carbon
+  - Carbon reduction hierarchy
+  - Carbon baseline
+  - PAS 2080
+references:
+  - title: "PAS 2080:2023 Carbon management in buildings and infrastructure"
+    publisher: BSI
+    url: https://knowledge.bsigroup.com/products/carbon-management-in-buildings-and-infrastructure
+  - title: Creating a carbon management plan for a transport project
+    publisher: GOV.UK (Department for Transport)
+    url: https://www.gov.uk/government/publications/creating-a-carbon-management-plan-for-a-transport-project
+  - title: Whole Life Carbon Management
+    publisher: GOV.UK (National Infrastructure and Service Transformation Authority)
+    note: Best practice guidance for programmes in infrastructure and the built environment, first published 5 March 2026.
+    url: https://www.gov.uk/government/publications/whole-life-carbon-management
+standards:
+  - id: PAS 2080:2023
+    title: Carbon management in buildings and infrastructure
+    url: https://knowledge.bsigroup.com/products/carbon-management-in-buildings-and-infrastructure
+    status: current
+    note: Published 30 April 2023. It replaced the 2016 edition, which covered infrastructure only.
+---
+
+## Explanation
+
+Every asset causes greenhouse gas emissions over its life, usually expressed as carbon dioxide equivalent (CO₂e). **Whole-life carbon** brings all of these together:
+
+- **Embodied carbon (capital)**: emissions from extracting, manufacturing and transporting materials, and from construction itself. Cement, steel and asphalt are typically the largest sources in civil engineering.
+- **Operational carbon**: emissions from energy and water used to operate the asset, such as lighting, pumping, ventilation and treatment.
+- **User carbon**: emissions from people using the asset, such as vehicles on a road. These are not controlled by the asset owner, but can be strongly influenced by design decisions.
+- **Maintenance, repair, replacement and end of life**: emissions from future interventions, demolition and disposal.
+
+The life cycle stages used in carbon assessment are labelled consistently across European standards, for example product stage, construction process stage, use stage and end-of-life stage. This makes it possible to compare and add up results.
+
+### PAS 2080
+
+PAS 2080 is a BSI Publicly Available Specification. The first edition, in 2016, covered infrastructure. PAS 2080:2023 extends it to buildings as well. It is a **management** specification. It does not give carbon factors or targets. Instead, it requires the organisations involved in delivering an asset to manage carbon through leadership, governance, quantification, target setting, monitoring and reporting.
+
+Key ideas include:
+
+- **Whole value chain.** Asset owners, designers, contractors and product suppliers all have defined roles. Each must collaborate and share information.
+- **Leadership.** Senior leaders must set the direction and remove barriers to carbon reduction.
+- **The carbon reduction hierarchy**: **avoid** (build nothing or less, for example by using existing assets or demand management), **switch** (use lower-carbon technologies and materials), **improve** (use fewer resources through efficient design and construction) and, as a last step, **offset**, which PAS 2080 does not count as reduction. The earlier in a project the hierarchy is applied, the larger the savings.
+- **Baselines and targets.** A carbon baseline is set for the asset or programme. Reduction targets are set against it. Progress is monitored at each decision point.
+- **Systems thinking.** Assets interact with wider systems (energy, transport, water), so a decision that reduces carbon in one place should not just move it elsewhere.
+
+Some UK clients require their supply chain to show how it meets PAS 2080.
+
+### Carbon management plans
+
+UK infrastructure clients increasingly require a **carbon management plan**. For example, the Department for Transport requires a carbon management plan for DfT-funded transport infrastructure projects that go through its business case assurance process. Its guidance on creating one, with a template, sets out best practice in whole-life carbon management, and DfT states that both documents align with PAS 2080:2023. NISTA has also published best practice guidance on whole life carbon management for infrastructure and built environment programmes.
+
+### Calculating carbon
+
+A carbon assessment multiplies quantities (for example m³ of concrete, tonnes of steel, litres of fuel) by **carbon factors** (kgCO₂e per unit). The factors come from environmental product declarations (EPDs), recognised databases or client-specified sources. Results are only as good as the quantities and factors used. State clearly the life cycle stages included, the source of each factor and any assumptions. Early estimates rely on generic factors. They should be refined as the design and the supply chain become known.
+
+In civil engineering, the biggest wins are usually decisions made early: re-using an existing structure, optimising the alignment to cut earthworks, choosing a lighter structural form, or specifying cement replacements and recycled aggregates.
+
+## Worked example
+
+Two options are being compared for a reinforced concrete retaining wall. The carbon factors below are **illustrative values for this example only**. Use factors from EPDs or your client's specified source in real work.
+
+| Item | Option A quantity | Option B quantity | Illustrative factor |
+| --- | --- | --- | --- |
+| Concrete, standard mix | 150 m³ | none | 300 kgCO₂e/m³ |
+| Concrete, high cement replacement | none | 120 m³ | 240 kgCO₂e/m³ |
+| Reinforcement | 9 t | 6 t | 1500 kgCO₂e/t |
+
+Option B uses a slimmer, optimised section and a concrete mix with a higher proportion of cement replacement.
+
+```text
+Option A
+  Concrete:      150 m³ × 300 kgCO₂e/m³ = 45 000 kgCO₂e = 45.0 tCO₂e
+  Reinforcement:   9 t  × 1500 kgCO₂e/t  = 13 500 kgCO₂e = 13.5 tCO₂e
+  Total                                                  = 58.5 tCO₂e
+
+Option B
+  Concrete:      120 m³ × 240 kgCO₂e/m³ = 28 800 kgCO₂e = 28.8 tCO₂e
+  Reinforcement:   6 t  × 1500 kgCO₂e/t  =  9 000 kgCO₂e =  9.0 tCO₂e
+  Total                                                  = 37.8 tCO₂e
+
+Reduction
+  (58.5 − 37.8) / 58.5 = 35.4%
+```
+
+This compares only the product stage of two materials. A full assessment would also include transport, construction activities, durability and maintenance, because a mix with high cement replacement may need longer curing or have different durability performance. A bigger saving might come from going higher up the hierarchy: is the wall needed at all, or could the slope be regraded?
+
+## Common mistakes
+
+- **Starting carbon assessment after the design is fixed**, when only small "improve" savings remain.
+- **Quoting results without stating boundaries**: which life cycle stages, which elements and which factor sources were used.
+- **Counting offsets as reductions**, which PAS 2080 does not allow.
+- **Comparing options on different bases**, for example different design lives or different scopes.
+- **Ignoring durability and maintenance**, so a low embodied carbon option causes more carbon over the asset's life.

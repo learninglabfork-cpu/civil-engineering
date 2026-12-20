@@ -1,0 +1,121 @@
+---
+title: Quality assurance and testing
+area: construction
+order: 7
+definition: Quality assurance is the planned system of procedures, inspections and records that gives confidence the works meet their specification, and testing provides the measured evidence that materials and workmanship conform.
+whyItMatters: Defects found late are expensive and can be dangerous, and clients, regulators and future owners increasingly need a reliable "golden thread" of evidence that what was built matches what was designed.
+lastReviewed: 2026-12-20
+related:
+  - construction/earthworks
+  - design/reinforced-and-prestressed-concrete
+  - construction/nec-contracts
+relatedTerms:
+  - Quality assurance
+  - Inspection and test plan
+  - Hold point
+  - Non-conformance report
+  - Golden thread
+  - Maximum dry density
+  - Conformity
+references:
+  - title: "BS EN 13670:2009 Execution of concrete structures"
+    publisher: BSI
+    url: https://knowledge.bsigroup.com/products/execution-of-concrete-structures
+  - title: "BS EN 206-1:2026 Concrete. Specification, performance, production and conformity. Performance, requirements, factory production control and assessment criteria for individual values"
+    publisher: BSI
+    url: https://knowledge.bsigroup.com/products/concrete-specification-performance-production-and-conformity-performance-requirements-factory-production-control-and-assessment-criteria-for-individual-values
+  - title: Manual of Contract Documents for Highway Works (MCHW)
+    publisher: National Highways (Standards for Highways)
+    url: https://www.standardsforhighways.co.uk/mchw
+  - title: Building Safety Act 2022
+    publisher: legislation.gov.uk
+    url: https://www.legislation.gov.uk/ukpga/2022/30/contents
+standards:
+  - id: BS EN 13670:2009
+    title: Execution of concrete structures
+    url: https://knowledge.bsigroup.com/products/execution-of-concrete-structures
+    status: revision-in-progress
+    note: BSI lists it as "Current, Under Review".
+  - id: BS EN 206-1:2026
+    title: Concrete. Specification, performance, production and conformity. Part 1
+    url: https://knowledge.bsigroup.com/products/concrete-specification-performance-production-and-conformity-performance-requirements-factory-production-control-and-assessment-criteria-for-individual-values
+    status: current
+    note: Published 31 March 2026. With BS EN 206-2:2026, it replaces BS EN 206:2013+A2:2021, which BSI lists as withdrawn on 11 March 2026.
+  - id: BS EN 206-2:2026
+    title: Concrete. Specification, performance, production and conformity. Conformity assessment and certification
+    url: https://knowledge.bsigroup.com/products/concrete-specification-performance-production-and-conformity-conformity-assessment-and-certification
+    status: current
+    note: Published 31 March 2026.
+---
+
+## Explanation
+
+**Quality** in construction means delivering works that meet the agreed requirements: the drawings, the specification, the contract and the relevant standards. It is not the same as "high specification". A cheap, simple product can be high quality if it does exactly what was asked.
+
+It helps to separate three ideas:
+
+- **Quality management** is the overall system an organisation uses to plan, control and improve quality. Many contractors and consultants run a quality management system certified to ISO 9001.
+- **Quality assurance (QA)** is the set of planned, systematic activities that provide confidence in advance that requirements will be met. Examples are procedures, competence checks, method statements and audits.
+- **Quality control (QC)** is the inspection and testing that checks the work actually done.
+
+### Inspection and test plans
+
+The main tool on site is the **inspection and test plan (ITP)**. For each activity, such as excavation formation, reinforcement fixing, a concrete pour or waterproofing, an ITP lists:
+
+- the requirement and the document it comes from;
+- what is to be inspected or tested, how, and how often;
+- the acceptance criteria;
+- who carries out the check, and who must witness or approve it;
+- the record to be produced.
+
+ITPs identify **hold points** and **witness points**. At a hold point, work must not continue until a named person (for example the Supervisor under an NEC contract, or the client's engineer) has inspected and released it. Examples include formation before blinding, reinforcement before a pour, and a drainage run before backfilling. At a witness point the client's representative is given notice and may attend, but work can continue if they do not.
+
+### Testing
+
+Testing confirms that materials and workmanship conform. Typical civil engineering tests include:
+
+- **Concrete**: slump or flow on delivery, cubes or cylinders for compressive strength, and, where needed, durability-related tests. Conformity of the concrete supply is assessed under the European concrete standards (now BS EN 206-1:2026 and BS EN 206-2:2026) together with UK complementary standards. The execution of concrete works, including tolerances and curing, is covered by BS EN 13670.
+- **Earthworks**: moisture content, grading and plasticity for acceptability, and in-place density or stiffness for compaction.
+- **Steel**: mill certificates for material, plus inspection and testing of welds and bolt tightening.
+- **Piles**: integrity tests and load tests.
+- **Drainage**: air or water tests on pipelines and CCTV surveys before adoption.
+- **Pavements**: material and layer tests, thickness and surface regularity.
+
+The Specification for Highway Works, in the Manual of Contract Documents for Highway Works, sets out testing frequencies and acceptance criteria for many of these activities. It is widely used on UK highways and beyond.
+
+Tests are only useful if the laboratory is competent. Many specifications require testing by a laboratory accredited for the specific test method.
+
+### Non-conformance
+
+When work or material does not meet the requirement, a **non-conformance report (NCR)** records what was found, its cause, the proposed action (accept as is, repair, or remove and replace) and who approved that action. The designer must be involved if the non-conformance could affect performance. Trends in NCRs show where processes need to improve.
+
+### The golden thread
+
+For higher-risk buildings in England, the Building Safety Act 2022 introduced a requirement for a "golden thread" of accurate, up-to-date building information. That makes quality records part of the legal record of the building, not just paperwork for the contract. Similar expectations are spreading to infrastructure through asset information requirements. The ITP records, test certificates and as-built information are the evidence that the asset was built as designed.
+
+## Worked example
+
+An embankment specification requires the in-place dry density of each layer to be at least 95% of the material's laboratory **maximum dry density (MDD)**. The laboratory test gave an MDD of 2.00 Mg/m³. A field test on a compacted layer measures a bulk (wet) density of 2.10 Mg/m³ and a moisture content of 9%.
+
+```text
+Field dry density
+  ρd = ρbulk / (1 + w)
+     = 2.10 / (1 + 0.09)
+     = 2.10 / 1.09
+     = 1.927 Mg/m³
+
+Relative compaction
+  ρd / MDD = 1.927 / 2.00 = 96.3%
+
+Requirement: ≥ 95%  →  layer conforms
+```
+
+The test result, its location, the layer number, the material class and the person who carried out the test should all be recorded against the ITP. If the result had been below 95%, an NCR would be raised and the layer re-compacted and retested.
+
+## Common mistakes
+
+- **ITPs that copy the specification** without saying who checks what, when, and how it is recorded.
+- **Working through hold points**, especially before concrete pours or backfilling, when the defect can no longer be seen.
+- **Testing at the wrong frequency**, or in convenient locations instead of representative ones.
+- **Closing NCRs without the designer's agreement** when the defect affects structural or durability performance.
+- **Losing records**, so it is impossible to show later that the works conform.

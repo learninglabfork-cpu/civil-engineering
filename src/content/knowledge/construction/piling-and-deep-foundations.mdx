@@ -1,0 +1,126 @@
+---
+title: Piling and deep foundations
+area: construction
+order: 5
+definition: Piling installs long structural elements into the ground so that loads are carried down to deeper, stronger strata by shaft friction along the pile and end bearing at its toe.
+whyItMatters: Piles support most major UK bridges, tall buildings, rail structures and heavy plant on poor ground, and piling is a high-risk, high-cost activity where design assumptions must match what is built.
+lastReviewed: 2026-12-20
+related:
+  - design/foundation-types
+  - design/soil-mechanics-and-bearing-capacity
+  - construction/quality-assurance-and-testing
+relatedTerms:
+  - Shaft friction
+  - End bearing
+  - Bored pile
+  - Driven pile
+  - Continuous flight auger pile
+  - Pile load test
+  - Working platform
+references:
+  - title: "BS EN 1997-1:2004+A1:2013 Eurocode 7. Geotechnical design. General rules"
+    publisher: BSI
+    url: https://knowledge.bsigroup.com/products/eurocode-7-geotechnical-design-general-rules
+  - title: "BS EN 1997-3:2025 Eurocode 7. Geotechnical design. Geotechnical structures"
+    publisher: BSI
+    url: https://knowledge.bsigroup.com/products/eurocode-7-geotechnical-design-geotechnical-structures
+  - title: "BS EN 12699:2015 Execution of special geotechnical works. Displacement piles"
+    publisher: BSI
+    url: https://knowledge.bsigroup.com/products/execution-of-special-geotechnical-works-displacement-piles
+  - title: "BS 8004:2015+A1:2020 Code of practice for foundations"
+    publisher: BSI
+    url: https://knowledge.bsigroup.com/products/code-of-practice-for-foundations-2
+standards:
+  - id: BS EN 1997-1:2004+A1:2013
+    title: Eurocode 7. Geotechnical design. General rules
+    url: https://knowledge.bsigroup.com/products/eurocode-7-geotechnical-design-general-rules
+    status: revision-in-progress
+    note: First generation; second-generation BS EN 1997-1:2024 and BS EN 1997-3:2025 have been published.
+  - id: BS EN 1997-3:2025
+    title: Eurocode 7. Geotechnical design. Geotechnical structures
+    url: https://knowledge.bsigroup.com/products/eurocode-7-geotechnical-design-geotechnical-structures
+    status: current
+  - id: BS EN 12699:2015
+    title: Execution of special geotechnical works. Displacement piles
+    url: https://knowledge.bsigroup.com/products/execution-of-special-geotechnical-works-displacement-piles
+    status: revision-in-progress
+    note: BSI lists it as "Current, Under Review".
+---
+
+## Explanation
+
+A pile is a column in the ground. It carries load by two mechanisms:
+
+- **shaft friction** (or shaft resistance): shear stress between the pile surface and the surrounding soil, acting along the embedded length;
+- **end bearing** (or base resistance): pressure at the pile toe, where it bears on a stronger layer.
+
+In stiff clays, most of the capacity often comes from the shaft. In dense sands and gravels or on rock, end bearing may dominate. The two mechanisms mobilise at different movements. Shaft friction develops after a few millimetres of settlement, while full end bearing needs much larger movement. That affects both the settlement behaviour and the choice of safety margins.
+
+### Main pile types
+
+**Displacement piles** push soil aside as they are installed.
+
+- **Driven precast concrete** and **steel** piles (H-sections, tubes, sheet piles) are hammered or vibrated into the ground. Driving records give useful evidence of capacity. Driving is fast, but it is noisy and causes vibration, which may rule it out next to sensitive neighbours.
+- **Driven cast-in-place** piles drive a temporary casing, then fill it with concrete.
+
+BS EN 12699 covers the execution of displacement piles.
+
+**Replacement (non-displacement) piles** remove soil and replace it with concrete.
+
+- **Bored piles** are drilled with an auger or bucket, often with temporary casing or support fluid in unstable ground. They are then reinforced and concreted. Large diameters are possible, and an under-ream can enlarge the base in clay.
+- **Continuous flight auger (CFA)** piles are drilled with a hollow-stem auger. Concrete is pumped through the stem as the auger is withdrawn, and the reinforcement cage is pushed in afterwards. CFA is quiet, fast and common in the UK.
+
+There are other systems too, such as screw piles, mini-piles for restricted access and underpinning, and jet-grouted columns.
+
+### Design
+
+Pile design in the UK follows Eurocode 7 and its UK National Annex. The **characteristic resistance** of a pile can be derived from:
+
+- **static load tests** on preliminary or working piles;
+- **ground test results** using calculation methods, such as the α-method for shaft friction in clay (shaft friction = α × *c*<sub>u</sub>) and bearing capacity factors for the base;
+- **dynamic tests** or driving formulae, calibrated against static tests.
+
+Eurocode 7 applies **partial factors** and, for calculation methods, a **model factor**. The UK National Annex sets factors that depend on whether load tests are carried out. Testing more piles can justify lower factors and a more economical design. Settlement, group effects, negative skin friction (downdrag) from consolidating soft soils, lateral loads and pile structural capacity must also be checked.
+
+### Construction risks
+
+Piling is a high-risk activity for people and for quality.
+
+- **Working platforms** must be designed to carry the rig without overturning, because rig instability has caused serious incidents. The platform needs a design, a certificate and ongoing maintenance.
+- **Bore stability** in water-bearing sands and soft soils needs casing or support fluid; otherwise the pile may neck or soften at the base.
+- **Concrete supply** must be continuous for CFA and tremie-placed bored piles, and the concrete must have the right workability.
+- **Obstructions**, such as old foundations, boulders or buried services, must be found before piling starts.
+- **Vibration and noise** need to be predicted and monitored near sensitive receptors.
+
+### Testing
+
+Integrity testing (for example low-strain sonic tests) screens for defects in cast-in-place piles. Static load tests confirm capacity. Dynamic tests measure the response to a hammer blow to estimate capacity. The test regime should be set out before work begins.
+
+## Worked example
+
+Estimate the unfactored capacity of a 600 mm diameter bored pile, 15 m long in stiff clay. The average undrained shear strength along the shaft is 80 kPa and *c*<sub>u</sub> = 120 kPa at the base. Use an adhesion factor α = 0.5 and *N*<sub>c</sub> = 9 for the base. These values are typical of textbook examples and for illustration only.
+
+```text
+Shaft friction
+  Qs = α × cu × π × D × L
+     = 0.5 × 80 × π × 0.6 × 15
+     = 1131.0 kN
+
+End bearing
+  Qb = Nc × cu,base × π D² / 4
+     = 9 × 120 × π × 0.3²
+     = 305.4 kN
+
+Total ultimate (characteristic, before partial factors) capacity
+  Qult = 1131.0 + 305.4 = 1436.3 kN
+```
+
+Under Eurocode 7, this calculated resistance would be divided by a model factor and the partial resistance factors set in the UK National Annex. Those factors depend on whether load tests are carried out. Most of the capacity here comes from the shaft, so the pile will mobilise most of its resistance at small settlement.
+
+## Common mistakes
+
+- **Designing piles on too little ground information**, especially at the toe level.
+- **Ignoring negative skin friction** where soft soils or new fill will consolidate around the pile.
+- **Treating the working platform as an afterthought**, rather than as designed temporary works.
+- **Assuming capacity without testing**, or failing to update the design when tests show lower resistance.
+- **Poor records**, such as missing concrete volumes, depths or obstructions, which make it hard to prove the piles match the design.

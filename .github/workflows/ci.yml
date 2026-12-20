@@ -1,0 +1,38 @@
+# Checks every pull request and push to a working branch.
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches-ignore: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run check
+      - run: npm run verify-calcs
+      - run: npm run build
+      - name: Validate IFC and IDS teaching files
+        run: |
+          python3 -m pip install --quiet ifcopenshell ifctester pytest
+          python3 scripts/validate-ifc.py
+      - name: End-to-end tests (375 px and 1440 px)
+        run: |
+          npx playwright install --with-deps chromium
+          npm run e2e
+      - if: always()
+        uses: actions/upload-artifact@v5
+        with:
+          name: screenshots
+          path: test-results/screenshots
+          if-no-files-found: ignore

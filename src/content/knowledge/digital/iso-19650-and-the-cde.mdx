@@ -1,0 +1,131 @@
+---
+title: ISO 19650 and the common data environment
+area: digital
+order: 2
+definition: The BS EN ISO 19650 series sets out how information about a built asset is specified, produced, shared and managed using BIM, and the common data environment (CDE) is the agreed single source of information where that happens.
+whyItMatters: Most UK public-sector and many private clients write ISO 19650 into appointments, so engineers need to understand the information requirements, plans and approval states that govern what they issue and when.
+lastReviewed: 2026-12-20
+related:
+  - digital/what-is-bim
+  - digital/mvd-ids-and-bsdd
+  - construction/riba-plan-of-work
+relatedTerms:
+  - Common data environment
+  - Exchange information requirements
+  - BIM execution plan
+  - Master information delivery plan
+  - Asset information model
+  - Project information model
+  - Information container
+references:
+  - title: "BS EN ISO 19650-1:2018 Information management using BIM. Concepts and principles"
+    publisher: BSI
+    url: https://knowledge.bsigroup.com/products/organization-and-digitization-of-information-about-buildings-and-civil-engineering-works-including-building-information-modelling-bim-information-management-using-building-information-modelling-concepts-and-principles
+  - title: "BS EN ISO 19650-2:2018 Information management using BIM. Delivery phase of the assets (with UK National Annex)"
+    publisher: BSI
+    url: https://knowledge.bsigroup.com/products/organization-and-digitization-of-information-about-buildings-and-civil-engineering-works-including-building-information-modelling-bim-information-management-using-building-information-modelling-delivery-phase-of-the-assets
+  - title: "BS EN ISO 19650-3:2020 Information management using BIM. Operational phase of the assets"
+    publisher: BSI
+    url: https://knowledge.bsigroup.com/products/organization-and-digitization-of-information-about-buildings-and-civil-engineering-works-including-building-information-modelling-bim-information-management-using-building-information-modelling-operational-phase-of-the-assets
+standards:
+  - id: BS EN ISO 19650-1:2018
+    title: Concepts and principles
+    url: https://knowledge.bsigroup.com/products/organization-and-digitization-of-information-about-buildings-and-civil-engineering-works-including-building-information-modelling-bim-information-management-using-building-information-modelling-concepts-and-principles
+    status: revision-in-progress
+    note: BSI lists it as "Current, Under Review".
+  - id: BS EN ISO 19650-2:2018
+    title: Delivery phase of the assets
+    url: https://knowledge.bsigroup.com/products/organization-and-digitization-of-information-about-buildings-and-civil-engineering-works-including-building-information-modelling-bim-information-management-using-building-information-modelling-delivery-phase-of-the-assets
+    status: revision-in-progress
+    note: BSI lists the version with the revised UK National Annex (2021) as "Current, Under Review".
+  - id: BS EN ISO 19650-3:2020
+    title: Operational phase of the assets
+    url: https://knowledge.bsigroup.com/products/organization-and-digitization-of-information-about-buildings-and-civil-engineering-works-including-building-information-modelling-bim-information-management-using-building-information-modelling-operational-phase-of-the-assets
+    status: revision-in-progress
+    note: BSI lists it as "Current, Under Review".
+---
+
+## Explanation
+
+The **ISO 19650 series** is the international framework for managing information over the life of a built asset using BIM. It grew out of earlier UK standards and publicly available specifications. In the UK it is published by BSI as BS EN ISO 19650, and UK National Annexes add guidance for UK use, such as naming conventions.
+
+The main parts are:
+
+- **Part 1**, concepts and principles: the vocabulary and the overall approach;
+- **Part 2**, the delivery phase: how information is specified and delivered during design and construction;
+- **Part 3**, the operational phase: how information is managed while the asset is in use;
+- **Part 4**, information exchange; and **Part 5**, a security-minded approach to information management.
+
+BSI currently lists Parts 1, 2 and 3 as "Current, Under Review", so watch for revisions.
+
+### Who asks for what
+
+ISO 19650 separates the **appointing party** (usually the client), the **lead appointed party** (for example, the lead designer or main contractor) and **appointed parties** (subconsultants and subcontractors). Together, the lead appointed party and its appointed parties form a **delivery team**.
+
+Information requirements cascade from the organisation down to each exchange:
+
+- **Organisational information requirements (OIR)**: what the organisation needs to know for its business, such as asset management, regulatory reporting and strategic planning.
+- **Asset information requirements (AIR)**: what information about an asset is needed to operate and maintain it.
+- **Project information requirements (PIR)**: what information the client needs at key decision points on a project.
+- **Exchange information requirements (EIR)**: what each appointed party must deliver, when, in what format and to what level of information need.
+
+### How the delivery team responds
+
+The delivery team responds with:
+
+- a **BIM execution plan (BEP)**, explaining how it will meet the EIR: its strategy, standards, methods, software and responsibilities;
+- a **responsibility matrix**, showing who produces which information;
+- **task information delivery plans (TIDPs)** for each task team, listing information containers and their due dates;
+- a **master information delivery plan (MIDP)**, combining all TIDPs into one schedule.
+
+The information produced during delivery forms the **project information model (PIM)**. At handover, the relevant parts are passed to the client's **asset information model (AIM)**, which supports operation and future works.
+
+### The common data environment
+
+The **common data environment (CDE)** is both a **solution** (usually a cloud platform) and a **workflow**. Every piece of information, whether a model file, a drawing, a schedule or a report, is an **information container** with a unique ID and metadata: status, revision and classification. ISO 19650 describes four states:
+
+1. **Work in progress**: being developed by a task team, not visible to others.
+2. **Shared**: checked and released to the wider team for coordination; not yet approved for use.
+3. **Published**: authorised for use, for example for construction or as a contract deliverable.
+4. **Archived**: superseded or historical information kept as a record.
+
+Information moves between states only after the checks the workflow requires: a review, an approval and an authorisation. This prevents people building from unapproved information, and it keeps a full audit trail.
+
+<figure class="diagram">
+<svg viewBox="0 0 560 150" role="img" aria-labelledby="cde-t cde-d">
+<title id="cde-t">Common data environment states</title>
+<desc id="cde-d">Four boxes, Work in progress, Shared, Published and Archived, joined by arrows labelled check, review and approve, and authorise. Arrows from Shared and Published lead down to Archived.</desc>
+<g fill="none" stroke="currentColor" stroke-width="1.5">
+<rect x="10" y="30" width="120" height="44"/><rect x="200" y="30" width="120" height="44"/><rect x="390" y="30" width="120" height="44" stroke="var(--color-accent)"/><rect x="200" y="100" width="310" height="40"/>
+<path d="M130 52 H195 M188 46 l7 6 -7 6 M320 52 H385 M378 46 l7 6 -7 6 M260 74 V96 M450 74 V96"/>
+</g>
+<g font-size="12" fill="currentColor" text-anchor="middle">
+<text x="70" y="56">Work in progress</text><text x="260" y="56">Shared</text><text x="450" y="56">Published</text><text x="355" y="125">Archived</text>
+<text x="162" y="22" font-size="10">check</text><text x="352" y="22" font-size="10">review, authorise</text>
+</g>
+</svg>
+<figcaption>Information containers move from work in progress to shared, published and archived (schematic).</figcaption>
+</figure>
+
+### Level of information need
+
+Rather than modelling everything in detail, ISO 19650 asks the client to define the **level of information need**: the geometry, alphanumeric information and documentation required for each purpose at each stage. This keeps effort proportionate.
+
+## Practical example
+
+A water company appoints a consultant to design a new pumping station.
+
+1. The company's AIR asks for a set of attributes for every pump, valve and kiosk, including asset tag, manufacturer, model, duty and maintenance interval. Its EIR asks for federated models at the end of outline and detailed design, and for an IFC asset information model at handover.
+2. The consultant's pre-appointment BEP proposes the software, the coordinate system, the naming convention (following the UK National Annex) and the CDE workflow.
+3. Each task team prepares a TIDP. The consultant combines them into the MIDP and agrees dates with the client.
+4. A structural engineer finishes a model of the wet well and checks it. The model moves from **work in progress** to **shared**, so the mechanical engineer can coordinate pipework.
+5. After design review and approval, the client authorises the drawings, which move to **published** with the status "for construction".
+6. When the design changes, the earlier revision moves to **archived**, so nobody builds from it.
+
+## Common mistakes
+
+- **Vague or copied EIRs** that ask for "BIM Level 2" or "LOD 400" without saying what information is needed and why.
+- **Using the CDE as a file store**, without status, revision and approval workflows.
+- **Inconsistent naming and metadata**, which make containers impossible to find or filter.
+- **Writing the BEP once and never updating it** as the project changes.
+- **Leaving the AIR until handover**, so the PIM lacks the attributes the operator needs.

@@ -1,0 +1,101 @@
+---
+title: What BIM is
+area: digital
+order: 1
+definition: Building information modelling (BIM) is the use of a shared digital representation of a built asset, made of structured information and models, to support design, construction and operation decisions across the asset's life.
+whyItMatters: UK public clients expect information to be managed digitally to recognised standards, and BIM done well cuts coordination errors, rework and handover problems, while BIM done badly produces expensive models nobody uses.
+lastReviewed: 2026-12-20
+related:
+  - digital/iso-19650-and-the-cde
+  - digital/what-is-ifc
+  - construction/riba-plan-of-work
+relatedTerms:
+  - Building information modelling
+  - Federated model
+  - Clash detection
+  - Information model
+  - Common data environment
+  - Asset information model
+references:
+  - title: "BS EN ISO 19650-1:2018 Organization and digitization of information about buildings and civil engineering works, including BIM. Concepts and principles"
+    publisher: BSI
+    url: https://knowledge.bsigroup.com/products/organization-and-digitization-of-information-about-buildings-and-civil-engineering-works-including-building-information-modelling-bim-information-management-using-building-information-modelling-concepts-and-principles
+  - title: The Construction Playbook
+    publisher: GOV.UK (Cabinet Office)
+    url: https://www.gov.uk/government/publications/the-construction-playbook
+  - title: "BS EN ISO 16739-1:2024 Industry Foundation Classes (IFC) for data sharing in the construction and facility management industries. Data schema"
+    publisher: BSI
+    url: https://knowledge.bsigroup.com/products/industry-foundation-classes-ifc-for-data-sharing-in-the-construction-and-facility-management-industries-data-schema-1
+standards:
+  - id: BS EN ISO 19650-1:2018
+    title: Information management using building information modelling. Concepts and principles
+    url: https://knowledge.bsigroup.com/products/organization-and-digitization-of-information-about-buildings-and-civil-engineering-works-including-building-information-modelling-bim-information-management-using-building-information-modelling-concepts-and-principles
+    status: revision-in-progress
+    note: BSI lists it as "Current, Under Review". Check for any revision before relying on its terminology.
+---
+
+## Explanation
+
+**BIM** is often explained as "3D modelling", but the important word is *information*. A BIM process creates, shares and maintains structured information about an asset. That information includes geometry, but also properties (materials, performance, manufacturer, maintenance needs), relationships (what is in which space, what connects to what) and documents (drawings, specifications, certificates).
+
+### What a model contains
+
+In a BIM workflow, each discipline (architecture, structures, building services, civil, geotechnical) usually authors its own **model** in its own software. Each model is made of **objects**, such as walls, beams, pipes or kerbs, rather than lines on a drawing. Each object has a type, a location and attributes. Drawings and schedules are then *generated* from the model, so that a change in one place updates every view.
+
+The discipline models are combined into a **federated model** for coordination. Combining them, rather than merging them into one file, keeps each discipline responsible for its own information. Coordination tools can then run **clash detection**, finding where a duct passes through a beam or a drainage run crosses a foundation. They can also check that information is complete.
+
+### Uses of BIM
+
+Common uses through the life of an asset include:
+
+- **Design coordination**: spatial coordination between disciplines, clash detection and design review.
+- **Visualisation**: helping clients, stakeholders and the public understand proposals.
+- **Quantities and cost**: extracting quantities for cost estimates and carbon assessments.
+- **Construction planning**: linking the model to the programme (sometimes called 4D) to plan sequencing, logistics and temporary works.
+- **Fabrication**: producing information for steelwork, precast concrete and reinforcement directly from the model.
+- **Handover and operation**: delivering an **asset information model** that operators can use for maintenance, inspections and future works.
+
+Not every project needs every use. A good BIM strategy starts by asking what decisions the client needs to make, and what information it needs to make them.
+
+### Information management
+
+Without good **information management**, BIM produces large models that nobody trusts. In the UK, information management on projects follows the BS EN ISO 19650 series. It sets out how the client defines what information it needs, how the delivery team plans and produces it, and how information is shared and approved in a **common data environment (CDE)**. ISO 19650 is not tied to any one software product or file format.
+
+UK government policy for public projects has long encouraged BIM and digital information management. The Construction Playbook sets the government's expectations for how public works projects and programmes are assessed, procured and delivered, including the use of digital technologies and information management standards.
+
+### Open standards
+
+Different software tools use different native formats. **Open standards** let information move between them and remain usable over the long life of an asset. The most important open standard for BIM data is **Industry Foundation Classes (IFC)**, developed by buildingSMART International and published as ISO 16739-1. Other open standards cover information requirements (IDS), data dictionaries (bSDD) and issue management (BCF). Clients often require deliverables in IFC as well as native formats, so that the information is not locked into one vendor.
+
+### BIM for infrastructure
+
+BIM began in buildings but is now widely used for roads, railways, bridges, tunnels, water and energy. Infrastructure brings extra challenges: very long linear assets, positioning by alignment and chainage, large terrain and geotechnical datasets, and integration with geographic information systems (GIS). The latest version of IFC, IFC 4.3, was developed specifically to add infrastructure support.
+
+### Benefits and limits
+
+Well-planned BIM can reduce clashes and rework, improve cost certainty, support offsite manufacture and give the owner better asset information. But the benefits depend on:
+
+- clear, proportionate information requirements from the client;
+- consistent standards and naming across the team;
+- competent people and suitable software;
+- discipline in keeping models up to date as the design changes.
+
+A model that is not maintained, or that holds information nobody asked for, adds cost without value.
+
+## Practical example
+
+A contractor is building a new highway junction with a bridge and drainage.
+
+1. The client's exchange information requirements ask for coordinated models at each design stage. They also ask for an asset information model at handover, with specific attributes for drainage assets and structures.
+2. The designers produce separate highway, drainage, structures and utilities models. These are federated weekly in the CDE.
+3. Clash detection shows a proposed drainage carrier pipe passing through a bridge abutment pile cap. The drainage designer re-routes the pipe before the design is issued for construction, avoiding a site problem.
+4. Quantities from the models feed the cost plan and the carbon assessment.
+5. At handover, attributes such as asset tag, material, installation date and inspection regime are checked against the client's requirements and delivered in IFC and the client's asset system format.
+
+## Common mistakes
+
+- **Treating BIM as a software purchase** rather than a change in how information is planned and managed.
+- **Modelling everything to the highest detail**, instead of to the level of information needed for each purpose.
+- **Federating models with inconsistent coordinates** or units, so they do not line up.
+- **Ignoring the operations team** until handover, so the asset information does not match what they need.
+- **Relying only on native formats**, which can lock information into one vendor's software.

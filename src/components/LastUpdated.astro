@@ -1,0 +1,17 @@
+---
+import { meta } from '../lib/news.ts';
+import { formatDateTime, href } from '../lib/paths.ts';
+const failing = Object.entries(meta.sources).filter(([, s]) => s.lastError);
+---
+
+<p class="label normal-case tracking-normal">
+  News last updated <time datetime={meta.lastUpdated} class="font-semibold text-[var(--color-ink)]">{formatDateTime(meta.lastUpdated)}</time>
+  {
+    failing.length > 0 && (
+      <>
+        {' '}
+        · <a href={href('/sources/#status')}>{failing.length} source{failing.length > 1 ? 's' : ''} unavailable at last check</a>
+      </>
+    )
+  }
+</p>

@@ -1,0 +1,77 @@
+{
+  "lastUpdated": "2026-12-20T11:06:04.036Z",
+  "sources": {
+    "welsh-government": {
+      "name": "Welsh Government",
+      "lastAttempt": "2026-12-20T10:03:51.914Z",
+      "lastSuccess": "2026-12-20T10:03:51.914Z",
+      "lastError": null,
+      "fetched": 100,
+      "kept": 5
+    },
+    "dfi-ni": {
+      "name": "Department for Infrastructure (NI)",
+      "lastAttempt": "2026-12-20T10:03:51.914Z",
+      "lastSuccess": "2026-12-20T10:03:51.914Z",
+      "lastError": null,
+      "fetched": 8,
+      "kept": 6
+    },
+    "office-of-rail-and-road": {
+      "name": "Office of Rail and Road",
+      "lastAttempt": "2026-12-20T10:03:51.914Z",
+      "lastSuccess": "2026-12-20T10:03:51.914Z",
+      "lastError": null,
+      "fetched": 10,
+      "kept": 6
+    },
+    "network-rail": {
+      "name": "Network Rail",
+      "lastAttempt": "2026-12-20T10:03:51.914Z",
+      "lastSuccess": "2026-12-20T10:03:51.914Z",
+      "lastError": null,
+      "fetched": 10,
+      "kept": 3
+    },
+    "bga": {
+      "name": "British Geotechnical Association",
+      "lastAttempt": "2026-12-20T10:03:51.914Z",
+      "lastSuccess": "2026-12-20T10:03:51.914Z",
+      "lastError": null,
+      "fetched": 10,
+      "kept": 1
+    },
+    "govuk": {
+      "name": "GOV.UK",
+      "lastAttempt": "2026-12-20T11:06:04.036Z",
+      "lastSuccess": "2026-12-20T11:06:04.036Z",
+      "lastError": null,
+      "fetched": 252,
+      "kept": 874
+    },
+    "legislation": {
+      "name": "legislation.gov.uk",
+      "lastAttempt": "2026-12-20T11:06:04.036Z",
+      "lastSuccess": "2026-12-20T11:06:04.036Z",
+      "lastError": null,
+      "fetched": 2,
+      "kept": 54
+    },
+    "parliament-bills": {
+      "name": "UK Parliament Bills",
+      "lastAttempt": "2026-12-20T11:06:04.036Z",
+      "lastSuccess": "2026-12-20T11:06:04.036Z",
+      "lastError": null,
+      "fetched": 35,
+      "kept": 36
+    },
+    "transport-scotland": {
+      "name": "Transport Scotland",
+      "lastAttempt": "2026-12-20T11:06:04.036Z",
+      "lastSuccess": "2026-12-20T11:06:04.036Z",
+      "lastError": null,
+      "fetched": 3,
+      "kept": 25
+    }
+  }
+}

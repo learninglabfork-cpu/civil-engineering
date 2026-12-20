@@ -1,0 +1,33 @@
+---
+import type { GetStaticPaths, Page } from 'astro';
+import Base from '../../../layouts/Base.astro';
+import NewsCard from '../../../components/NewsCard.astro';
+import Pagination from '../../../components/Pagination.astro';
+import LastUpdated from '../../../components/LastUpdated.astro';
+import { policyItems } from '../../../lib/news.ts';
+import type { NewsItem } from '../../../lib/schema.ts';
+import { href } from '../../../lib/paths.ts';
+
+export const getStaticPaths = (({ paginate }) => paginate(policyItems(), { pageSize: 25 })) satisfies GetStaticPaths;
+interface Props {
+  page: Page<NewsItem>;
+}
+const { page } = Astro.props;
+---
+
+<Base
+  title={`Latest policy${page.currentPage > 1 ? ` (page ${page.currentPage})` : ''}`}
+  description="The latest UK policy, regulation, standards and guidance affecting civil engineering and infrastructure."
+  section="policy"
+>
+  <h1 class="text-3xl font-bold tracking-tight">Latest policy</h1>
+  <p class="mt-2 max-w-3xl">
+    Policy and regulation (consultations, strategies, bills and legislation) together with standards and guidance, across all
+    sub-sectors. <a href={href('/news/?type=policy')}>Filter policy only</a> or <a href={href('/news/?type=standards')}>standards and guidance only</a>.
+  </p>
+  <div class="mt-1"><LastUpdated /></div>
+  <div class="sheet mt-6 px-4">
+    {page.data.map((item) => <NewsCard item={item} headingLevel="h2" />)}
+  </div>
+  <Pagination prev={page.url.prev} next={page.url.next} current={page.currentPage} last={page.lastPage} />
+</Base>

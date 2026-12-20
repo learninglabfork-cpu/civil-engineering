@@ -1,0 +1,116 @@
+---
+title: IFC schema structure
+area: digital
+order: 4
+definition: The IFC schema is organised into layers of resource, core, shared and domain definitions, in which entities inherit attributes through a class hierarchy and are connected by objectified relationship entities.
+whyItMatters: Knowing how IFC is structured lets you read the documentation, choose the right classes, configure exports correctly and understand why a model passes or fails a check.
+lastReviewed: 2026-12-20
+related:
+  - digital/what-is-ifc
+  - digital/ifc-spatial-hierarchy
+  - digital/property-sets-and-quantities
+relatedTerms:
+  - IfcRoot
+  - Entity
+  - Inheritance
+  - Objectified relationship
+  - PredefinedType
+  - EXPRESS
+references:
+  - title: IFC 4.3 ADD2 documentation
+    publisher: buildingSMART International
+    url: https://ifc43-docs.standards.buildingsmart.org/
+  - title: IFC4.3.x-development repository
+    publisher: buildingSMART International (GitHub)
+    url: https://github.com/buildingSMART/IFC4.3.x-development
+  - title: "BS EN ISO 16739-1:2024 Industry Foundation Classes (IFC). Data schema"
+    publisher: BSI
+    url: https://knowledge.bsigroup.com/products/industry-foundation-classes-ifc-for-data-sharing-in-the-construction-and-facility-management-industries-data-schema-1
+standards:
+  - id: BS EN ISO 16739-1:2024
+    title: Industry Foundation Classes (IFC). Data schema
+    url: https://knowledge.bsigroup.com/products/industry-foundation-classes-ifc-for-data-sharing-in-the-construction-and-facility-management-industries-data-schema-1
+    status: current
+---
+
+## Explanation
+
+IFC is a large schema, with hundreds of entities and many more types, property sets and quantity sets. It stays manageable because it follows a few consistent patterns.
+
+### Layers
+
+The IFC 4.3 documentation groups definitions into four layers, and each layer may only refer to the layers below it.
+
+1. **Resource layer**: basic, reusable definitions that do not exist on their own, such as geometry (points, curves, solids), measures and units, materials, dates and times, actors and costs. Resource definitions do not have a GlobalId.
+2. **Core layer**: the kernel and its extensions, which define the most general concepts: objects, types, properties, relationships, products, processes and controls. `IfcRoot`, `IfcObject`, `IfcProduct` and `IfcRelationship` live here.
+3. **Shared layer** (interoperability): concepts shared between disciplines, such as shared building elements (walls, beams, columns, slabs), and shared facilities and management elements.
+4. **Domain layer**: specialised definitions for particular disciplines, such as structural analysis, building services, and, in IFC 4.3, rail, road, ports and waterways, and geotechnics.
+
+The buildingSMART documentation repository is organised in the same way, with folders for resource, core, shared and domain schemas.
+
+### Inheritance
+
+IFC entities form a class hierarchy. Each entity inherits the attributes of its supertypes. For example, in IFC 4.3:
+
+- **IfcBeam**: IfcRoot › IfcObjectDefinition › IfcObject › IfcProduct › IfcElement › IfcBuiltElement › IfcBeam
+- **IfcBridge**: IfcRoot › IfcObjectDefinition › IfcObject › IfcProduct › IfcSpatialElement › IfcSpatialStructureElement › IfcFacility › IfcBridge
+- **IfcAlignment**: IfcRoot › IfcObjectDefinition › IfcObject › IfcProduct › IfcPositioningElement › IfcLinearPositioningElement › IfcAlignment
+- **IfcPropertySet**: IfcRoot › IfcPropertyDefinition › IfcPropertySetDefinition › IfcPropertySet
+
+Everything under **IfcRoot** has four attributes: GlobalId, OwnerHistory, Name and Description. Everything under **IfcProduct** can have a placement (where it is) and a representation (its geometry). Everything under **IfcElement** is a physical or functional component that can be contained in a spatial structure.
+
+In IFC 4.3, `IfcBuiltElement` is the supertype for most constructed elements. Earlier versions used `IfcBuildingElement`, and the name changed because elements now include bridges, roads and railways.
+
+### Objects, types and properties
+
+IFC distinguishes:
+
+- **occurrences** (IfcObject subtypes): individual things, such as "girder G1";
+- **types** (IfcTypeObject subtypes such as IfcBeamType): shared definitions that many occurrences can use, such as "precast beam type Y7";
+- **property definitions** (property sets and quantity sets) that describe either.
+
+An occurrence can take properties from its type through **IfcRelDefinesByType**, and can add or override properties of its own.
+
+### Objectified relationships
+
+Most connections in IFC are not direct attributes but separate **relationship entities**, all subtypes of IfcRelationship. Each has its own GlobalId. The main families are:
+
+- **IfcRelAggregates** and **IfcRelNests**: decomposition into parts (for example, a bridge into its deck and substructure, or an alignment into its horizontal layout and segments);
+- **IfcRelContainedInSpatialStructure**: placing elements in a spatial structure (a beam in a bridge deck part);
+- **IfcRelDefinesByProperties** and **IfcRelDefinesByType**: attaching property sets and types;
+- **IfcRelAssociatesMaterial** and **IfcRelAssociatesClassification**: linking materials and classification references;
+- **IfcRelConnects** subtypes: physical and logical connections, such as ports and paths.
+
+Objectified relationships make IFC flexible. One relationship can link many objects, and the relationship itself can carry information.
+
+### PredefinedType
+
+Many entities have a **PredefinedType** attribute, an enumeration that refines the meaning. IfcBeam has values such as BEAM, JOIST and LINTEL. IfcBridge has values including ARCHED, CABLE_STAYED, CANTILEVER, CULVERT, FRAMEWORK, GIRDER, SUSPENSION and TRUSS. If no value fits, use USERDEFINED and give the meaning in ObjectType. Use NOTDEFINED only when the type is genuinely unknown. Choosing the most specific entity and predefined type is one of the best things you can do for data quality.
+
+### Rules
+
+The EXPRESS schema contains **WHERE rules** and **global rules** that valid data must satisfy. For example, an alignment must have an object placement, and a USERDEFINED predefined type requires ObjectType to be filled in. Validation tools check these rules as well as the basic structure.
+
+## Practical example
+
+This extract comes from the teaching file used on this site, which has been [validated](../../../examples/minimal-bridge.ifc) against IFC4X3_ADD2:
+
+```text
+#13=IFCBRIDGEPART('2NAeHf5a6VWekT93JaPU5G',$,'Deck',$,$,$,$,$,.ELEMENT.,.LONGITUDINAL.,.DECK.);
+#30=IFCBEAM('1hPQQaYu58zhEA28ocNjE9',$,'Main girder G1',$,$,$,$,'G1',.BEAM.);
+#31=IFCRELCONTAINEDINSPATIALSTRUCTURE('17Du6GbjeTh7B$NIeuRilW',$,$,$,(#30),#13);
+```
+
+**#30, the beam.** The IfcBeam attributes, in order, are: GlobalId, OwnerHistory (`$`), Name (`'Main girder G1'`), Description, ObjectType, ObjectPlacement and Representation. The first four are inherited from IfcRoot and the next three from IfcObject and IfcProduct. They are followed by Tag (`'G1'`, a mark or identifier from the authoring tool) and PredefinedType (`.BEAM.`). Placement and geometry are omitted (`$`) because this teaching file models meaning only.
+
+**#13, the deck.** IfcBridgePart adds LongName, CompositionType (`.ELEMENT.`), UsageType (`.LONGITUDINAL.`, from IfcFacilityUsageEnum) and PredefinedType (`.DECK.`).
+
+**#31, the relationship.** IfcRelContainedInSpatialStructure links the list of elements `(#30)` to the spatial structure `#13`. The beam does not point to the deck, and the deck does not list the beam. The relationship holds the connection.
+
+## Common mistakes
+
+- **Using IfcBuildingElementProxy** (or a generic class) when a specific entity exists, which hides meaning from every downstream tool.
+- **Leaving PredefinedType as NOTDEFINED** when a specific value applies, or using USERDEFINED without filling ObjectType.
+- **Expecting direct links between objects**, then missing the relationship entities that actually carry them.
+- **Assuming IFC2x3 names apply in IFC 4.3.** For example, IfcBuildingElement has become IfcBuiltElement.
+- **Ignoring WHERE rules**, so files pass a basic schema check but fail full validation.
