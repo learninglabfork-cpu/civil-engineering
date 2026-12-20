@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T10:05:15.239Z",
+  "generatedAt": "2026-12-20T11:06:04.036Z",
   "items": [
     {
       "id": "a581cc94090d20fa",
@@ -77,32 +77,6 @@
         ],
         "typeRule": "standards-and-guidance (document type detailed_guide)",
         "basis": "default"
-      }
-    },
-    {
-      "id": "9a6b246f91abd8c1",
-      "title": "Plant imports: authorised border control posts in the UK",
-      "summary": "A list of places where you can bring consignments of plants, seeds and produce into the UK, including ports and airports.",
-      "summaryOrigin": "publisher-description",
-      "sourceId": "govuk",
-      "sourceName": "Animal and Plant Health Agency",
-      "url": "https://www.gov.uk/government/publications/plant-imports-authorised-border-control-posts-in-the-uk",
-      "published": "2026-12-18T09:30:01.000Z",
-      "updated": null,
-      "sectors": [
-        "ports-airports"
-      ],
-      "contentType": "standards",
-      "nations": [
-        "england"
-      ],
-      "licence": "OGL-3.0",
-      "classification": {
-        "sectorRules": [
-          "ports-airports: ports, airports"
-        ],
-        "typeRule": "standards-and-guidance (document type guidance)",
-        "basis": "rule"
       }
     },
     {
@@ -1200,34 +1174,6 @@
           "buildings-safety: building safety"
         ],
         "typeRule": "policy-and-regulation (title keyword)",
-        "basis": "rule"
-      }
-    },
-    {
-      "id": "210c744096255da5",
-      "title": "Pet travel: approved air, sea and rail carriers and routes",
-      "summary": "Check the transport companies and routes you can use to bring your pet cat, dog or ferret to England, Scotland or Wales.",
-      "summaryOrigin": "publisher-description",
-      "sourceId": "govuk",
-      "sourceName": "Animal and Plant Health Agency",
-      "url": "https://www.gov.uk/government/publications/pet-travel-approved-air-sea-and-rail-carriers-and-routes",
-      "published": "2026-12-15T14:33:57.000Z",
-      "updated": null,
-      "sectors": [
-        "rail"
-      ],
-      "contentType": "standards",
-      "nations": [
-        "england",
-        "scotland",
-        "wales"
-      ],
-      "licence": "OGL-3.0",
-      "classification": {
-        "sectorRules": [
-          "rail: rail"
-        ],
-        "typeRule": "standards-and-guidance (document type guidance)",
         "basis": "rule"
       }
     },
@@ -11561,32 +11507,6 @@
           "water: storm overflow, storm overflows"
         ],
         "typeRule": "standards-and-guidance (document type guidance)",
-        "basis": "rule"
-      }
-    },
-    {
-      "id": "6a97fa415707d1b2",
-      "title": "Applying to set up a border control post at your port or airport",
-      "summary": "How to set up a border control post to receive animals, animal products, plants, plant products, wood and high risk foods not of animal origin.",
-      "summaryOrigin": "publisher-description",
-      "sourceId": "govuk",
-      "sourceName": "Department for Environment, Food & Rural Affairs",
-      "url": "https://www.gov.uk/guidance/applying-to-set-up-a-border-control-post-at-your-port-or-airport",
-      "published": "2026-08-17T11:50:05.000Z",
-      "updated": "2026-10-21T12:23:38.000Z",
-      "sectors": [
-        "ports-airports"
-      ],
-      "contentType": "standards",
-      "nations": [
-        "england"
-      ],
-      "licence": "OGL-3.0",
-      "classification": {
-        "sectorRules": [
-          "ports-airports: port, airport"
-        ],
-        "typeRule": "standards-and-guidance (document type detailed_guide)",
         "basis": "rule"
       }
     },

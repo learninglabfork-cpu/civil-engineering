@@ -1,0 +1,117 @@
+---
+title: IFC spatial hierarchy
+area: digital
+order: 5
+definition: The IFC spatial hierarchy is the tree of project, site, facility and facility parts that organises an IFC model, with physical elements assigned to one place in it through a containment relationship.
+whyItMatters: A correct spatial structure lets people filter, quantify, hand over and find information by location, and many automated checks and client requirements depend on it.
+lastReviewed: 2026-12-20
+related:
+  - digital/ifc-schema-structure
+  - digital/ifc-for-infrastructure
+  - digital/property-sets-and-quantities
+relatedTerms:
+  - Spatial structure
+  - IfcFacility
+  - IfcFacilityPart
+  - Aggregation
+  - Spatial containment
+  - IfcProject
+references:
+  - title: IFC 4.3 ADD2 documentation
+    publisher: buildingSMART International
+    url: https://ifc43-docs.standards.buildingsmart.org/
+  - title: IFC4.3.x-development repository
+    publisher: buildingSMART International (GitHub)
+    url: https://github.com/buildingSMART/IFC4.3.x-development
+  - title: "BS EN ISO 16739-1:2024 Industry Foundation Classes (IFC). Data schema"
+    publisher: BSI
+    url: https://knowledge.bsigroup.com/products/industry-foundation-classes-ifc-for-data-sharing-in-the-construction-and-facility-management-industries-data-schema-1
+standards:
+  - id: BS EN ISO 16739-1:2024
+    title: Industry Foundation Classes (IFC). Data schema
+    url: https://knowledge.bsigroup.com/products/industry-foundation-classes-ifc-for-data-sharing-in-the-construction-and-facility-management-industries-data-schema-1
+    status: current
+---
+
+## Explanation
+
+Every IFC model needs a way to say *where* things are in a logical sense, not just where they are in coordinates. The **spatial structure** does that. It is a tree of spatial elements, each of which can be broken down into smaller ones, ending in the places where physical elements live.
+
+### The levels
+
+At the top is a single **IfcProject**. It holds the units, the geometric representation contexts and the coordinate reference, and is the root of the tree. Below it:
+
+- **IfcSite**: an area of land. A project can have one or more sites, and a site can be broken into sub-sites.
+- **IfcFacility**: a constructed facility. In IFC 4.3, IfcFacility has five subtypes: **IfcBuilding**, **IfcBridge**, **IfcRoad**, **IfcRailway** and **IfcMarineFacility**.
+- **IfcFacilityPart**: a logical part of a facility. Its subtypes are **IfcBridgePart**, **IfcRoadPart**, **IfcRailwayPart**, **IfcMarinePart** and the general-purpose **IfcFacilityPartCommon**. Each facility part has a **UsageType** that says how it divides the facility: **LATERAL** (across), **LONGITUDINAL** (along), **REGION** (an area) or **VERTICAL** (in levels).
+- For buildings, **IfcBuildingStorey** remains the usual level below IfcBuilding. It is a separate spatial structure element, not a facility part.
+- **IfcSpace**: a bounded area or volume with a function, such as a room or a plant room.
+
+The facility part predefined types make the meaning explicit. For example, IfcBridgePartTypeEnum includes ABUTMENT, DECK, DECK_SEGMENT, FOUNDATION, PIER, PIER_SEGMENT, PYLON, SUBSTRUCTURE, SUPERSTRUCTURE and SURFACESTRUCTURE. IfcRoadPartTypeEnum includes CARRIAGEWAY, HARDSHOULDER, ROUNDABOUT and TRAFFICLANE, among others. IfcRailwayPartTypeEnum includes TRACK, TRACKPART, LINESIDE and TURNOUTTRACK.
+
+Before IFC 4.3, IFC2x3 and IFC4 supported only the building branch (IfcSite › IfcBuilding › IfcBuildingStorey › IfcSpace). Infrastructure projects had to force bridges or roads into buildings and storeys, or use proxies. Older models and tools may still do that.
+
+### Two kinds of relationship
+
+The tree is built from **IfcRelAggregates**. Each spatial element aggregates its children. The project aggregates the site, the site aggregates the bridge, and the bridge aggregates its deck and substructure parts.
+
+Physical elements are attached to the tree with **IfcRelContainedInSpatialStructure**. A rule worth remembering is that **each element may be contained in only one spatial structure element**. A beam belongs to one deck part, and a kerb belongs to one road part. If an element also needs to be associated with other spatial elements, for example a pier that spans several regions, use **IfcRelReferencedInSpatialStructure**, which allows many references.
+
+Elements can also be broken down into parts using IfcRelAggregates (for example, a precast beam assembled from segments). Only the whole is contained in the spatial structure.
+
+<figure class="diagram">
+<svg viewBox="0 0 560 234" role="img" aria-labelledby="sh-t sh-d">
+<title id="sh-t">IFC 4.3 spatial hierarchy for a bridge</title>
+<desc id="sh-d">IfcProject aggregates IfcSite, which aggregates IfcBridge, which aggregates IfcBridgePart Deck and IfcBridgePart Substructure. An IfcBeam is contained in the Deck by a containment relationship shown as a dashed line.</desc>
+<g fill="none" stroke="currentColor" stroke-width="1.5">
+<rect x="210" y="8" width="140" height="30"/><rect x="210" y="58" width="140" height="30"/><rect x="210" y="108" width="140" height="30"/>
+<rect x="60" y="160" width="200" height="30"/><rect x="290" y="160" width="250" height="30"/>
+<rect x="10" y="200" width="120" height="26" stroke="var(--color-accent)"/>
+<path d="M280 38 V58 M280 88 V108 M280 138 V150 H160 V160 M280 150 H415 V160"/>
+<path d="M130 210 Q150 200 160 190" stroke-dasharray="4 3" stroke="var(--color-accent)"/>
+</g>
+<g font-size="12" fill="currentColor" text-anchor="middle">
+<text x="280" y="28">IfcProject</text><text x="280" y="78">IfcSite</text><text x="280" y="128">IfcBridge (.GIRDER.)</text>
+<text x="160" y="180">IfcBridgePart (.DECK.)</text><text x="415" y="180">IfcBridgePart (.SUBSTRUCTURE.)</text>
+<text x="70" y="218">IfcBeam G1</text>
+</g>
+</svg>
+<figcaption>Solid lines are aggregation (IfcRelAggregates); the dashed line is spatial containment (IfcRelContainedInSpatialStructure).</figcaption>
+</figure>
+
+### Spatial structure is not geometry
+
+The hierarchy is logical. A bridge part does not need geometry of its own, although it can have some. Coordinates come from each product's **placement**, which can be relative to a parent placement or, in IFC 4.3, linear along an alignment. Keep the two ideas separate: *where it belongs* and *where it is*.
+
+### Designing a spatial structure
+
+Agree the spatial breakdown at the start of a project, in the BIM execution plan. It should reflect how the client will use the information (for asset management, handover and maintenance), not just how the authoring software groups objects. For linear assets, longitudinal parts (such as sections between chainages) and lateral parts (such as carriageway, verge and central reserve) are often combined.
+
+## Practical example
+
+This is the spatial part of the validated [teaching file](../../../examples/minimal-bridge.ifc) (IFC4X3_ADD2), checked with IfcOpenShell against the schema and its rules:
+
+```text
+#10=IFCPROJECT('2zra3x1cSQqHo0CN_ZiNcT',$,'River Crossing',$,$,$,$,$,#4);
+#11=IFCSITE('0ZkC7fEIHMtZwnEv16Q59N',$,'Site',$,$,$,$,$,.ELEMENT.,$,$,$,$,$);
+#12=IFCBRIDGE('2zd6QphJmjRHez7wUyYM2f',$,'Bridge 1',$,$,$,$,$,.ELEMENT.,.GIRDER.);
+#13=IFCBRIDGEPART('2NAeHf5a6VWekT93JaPU5G',$,'Deck',$,$,$,$,$,.ELEMENT.,.LONGITUDINAL.,.DECK.);
+#20=IFCRELAGGREGATES('0N$6bQ1w3ARWWYwFDi0n6P',$,$,$,#10,(#11));
+#21=IFCRELAGGREGATES('2Q7UP4WLxsqJkFgXWt_AYB',$,$,$,#11,(#12));
+#22=IFCRELAGGREGATES('2tJG_nCkS6AO_jmQO6om_p',$,$,$,#12,(#13));
+#30=IFCBEAM('1hPQQaYu58zhEA28ocNjE9',$,'Main girder G1',$,$,$,$,'G1',.BEAM.);
+#31=IFCRELCONTAINEDINSPATIALSTRUCTURE('17Du6GbjeTh7B$NIeuRilW',$,$,$,(#30),#13);
+```
+
+- `#20`, `#21` and `#22` build the tree: project › site › bridge › deck. In each IfcRelAggregates, the fifth attribute is the parent ("relating object") and the sixth is the list of children.
+- `.ELEMENT.` is the CompositionType: each item is a complete element, not a complex of several, nor a partial piece.
+- The bridge is a **GIRDER** bridge. The deck is a **LONGITUDINAL** facility part of type **DECK**.
+- `#31` places the girder in the deck. The beam has no direct attribute pointing to the deck.
+
+## Common mistakes
+
+- **Putting an element in two spatial containers**, which the schema does not allow. Use a reference relationship for the second link.
+- **Forcing bridges and roads into IfcBuilding and IfcBuildingStorey** when exporting to IFC 4.3, where the right facility classes exist.
+- **Creating a deep or inconsistent hierarchy** that differs between disciplines, so models do not federate cleanly.
+- **Confusing spatial structure with geometry**, for example expecting a facility part to have a shape.
+- **Leaving facility parts as NOTDEFINED**, instead of using their predefined and usage types.

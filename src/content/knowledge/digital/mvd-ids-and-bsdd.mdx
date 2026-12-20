@@ -1,0 +1,122 @@
+---
+title: MVD, IDS and bSDD
+area: digital
+order: 8
+definition: Model view definitions (MVDs) define subsets of IFC for particular exchanges, the Information Delivery Specification (IDS) is a computer-readable buildingSMART standard for stating and checking information requirements, and the buildingSMART Data Dictionary (bSDD) is an online service that hosts shared classifications and properties.
+whyItMatters: Together they turn vague requests such as "provide IFC" into precise, machine-checkable requirements, which saves time on both sides and gives clients evidence that deliverables are complete.
+lastReviewed: 2026-12-20
+related:
+  - digital/property-sets-and-quantities
+  - digital/iso-19650-and-the-cde
+  - digital/what-is-ifc
+relatedTerms:
+  - Model view definition
+  - Information Delivery Specification
+  - buildingSMART Data Dictionary
+  - Facet
+  - Exchange information requirements
+  - Property set
+references:
+  - title: Information Delivery Specification (IDS) repository
+    publisher: buildingSMART International (GitHub)
+    url: https://github.com/buildingSMART/IDS
+    note: Official repository for the IDS schema, user manual and examples.
+  - title: buildingSMART Data Dictionary (bSDD) repository
+    publisher: buildingSMART International (GitHub)
+    url: https://github.com/buildingSMART/bSDD
+  - title: bSDD search
+    publisher: buildingSMART International
+    url: https://search.bsdd.buildingsmart.org/
+  - title: IFC 4.3 ADD2 documentation
+    publisher: buildingSMART International
+    url: https://ifc43-docs.standards.buildingsmart.org/
+standards:
+  - id: IDS 1.0
+    title: Information Delivery Specification
+    url: https://github.com/buildingSMART/IDS
+    status: current
+    note: The schema namespace is http://standards.buildingsmart.org/IDS and the ifcVersion attribute accepts IFC2X3, IFC4 and IFC4X3_ADD2.
+---
+
+## Explanation
+
+The full IFC schema covers far more than any single exchange needs. Someone who receives an IFC file needs to know *which* parts should be there, with *which* properties, and whether they actually are. Three buildingSMART tools address this.
+
+### Model view definitions
+
+A **model view definition (MVD)** defines a subset of the IFC schema for a particular purpose, together with implementation rules for software. It says which entities, attributes, relationships, property sets and geometry types must be supported, and how. Software vendors certify their IFC import and export against MVDs.
+
+MVDs are mainly about **software capability**. They are well known for earlier versions:
+
+- for IFC2x3, the **Coordination View 2.0** was the most widely implemented view for design coordination;
+- for IFC4, the **Reference View** (for referencing and coordination, with simpler geometry) and the **Design Transfer View** (for more editable exchange) were defined.
+
+For IFC 4.3, buildingSMART has been developing the approach to views and certification alongside the infrastructure work. Check buildingSMART's technical pages for the current status before naming an IFC 4.3 view in a contract.
+
+An MVD does not say what a particular project needs. It cannot say that "every pile must have a load-bearing property and a design capacity". That is the job of IDS.
+
+### Information Delivery Specification
+
+The **Information Delivery Specification (IDS)** is a buildingSMART standard for writing information requirements in a form that computers can read and check. An IDS file is XML, validated against the official schema published in buildingSMART's IDS repository. Version 1.0 supports IFC2x3, IFC4 and IFC 4.3.
+
+An IDS file contains one or more **specifications**. Each specification has:
+
+- an **applicability** section: which objects the requirement applies to;
+- a **requirements** section: what those objects must have.
+
+Both sections are written with **facets**. IDS 1.0 has six facet types:
+
+1. **entity**: the IFC class and, optionally, predefined type;
+2. **attribute**: an IFC attribute such as Name or Tag;
+3. **classification**: a classification system and reference, such as Uniclass;
+4. **property**: a property in a named property set, with an optional data type and value;
+5. **material**: an associated material;
+6. **partOf**: a relationship to another object, such as being contained in a facility part or aggregated in an assembly.
+
+Values can be simple values or restrictions, such as patterns, ranges and lists, and each requirement can be required, optional or prohibited. Checking tools read the IDS and an IFC file and report which objects pass or fail.
+
+IDS fits naturally into ISO 19650. The client's exchange information requirements can include IDS files, the delivery team can check its models before each issue, and the client can check them on receipt in the common data environment.
+
+### buildingSMART Data Dictionary
+
+The **buildingSMART Data Dictionary (bSDD)** is an online service, run by buildingSMART, that hosts **data dictionaries**: classifications, their properties, allowed values, units and translations. Dictionaries are published by standards bodies, industry groups and organisations. Software can query bSDD through its APIs, and people can browse it on the bSDD search website. Because dictionaries in bSDD can be related to one another, a property defined by one organisation can be mapped to an IFC property or to another classification.
+
+bSDD helps in two ways. Authors of IDS files can refer to properties and classifications that are published and agreed, rather than inventing names. Software can offer users the right properties and allowed values while they model.
+
+## Practical example
+
+This IDS file is used on this site as a teaching example, the [full file](../../../examples/beams-loadbearing.ids). It requires every beam to declare whether it is load-bearing and to have a length quantity:
+
+```xml
+<ids:specification name="Beams declare load-bearing status and length" ifcVersion="IFC4X3_ADD2">
+  <ids:applicability minOccurs="1" maxOccurs="unbounded">
+    <ids:entity>
+      <ids:name><ids:simpleValue>IFCBEAM</ids:simpleValue></ids:name>
+    </ids:entity>
+  </ids:applicability>
+  <ids:requirements>
+    <ids:property dataType="IFCBOOLEAN">
+      <ids:propertySet><ids:simpleValue>Pset_BeamCommon</ids:simpleValue></ids:propertySet>
+      <ids:baseName><ids:simpleValue>LoadBearing</ids:simpleValue></ids:baseName>
+    </ids:property>
+    <ids:property dataType="IFCLENGTHMEASURE">
+      <ids:propertySet><ids:simpleValue>Qto_BeamBaseQuantities</ids:simpleValue></ids:propertySet>
+      <ids:baseName><ids:simpleValue>Length</ids:simpleValue></ids:baseName>
+    </ids:property>
+  </ids:requirements>
+</ids:specification>
+```
+
+- The **applicability** uses an entity facet: the rule applies to every IfcBeam. `minOccurs="1"` also means that the file must contain at least one beam.
+- The first **requirement** is a property facet. Each beam must have LoadBearing in Pset_BeamCommon, and it must be a boolean.
+- The second requires the Length quantity in Qto_BeamBaseQuantities, with a length measure type. Quantity sets are checked with the property facet too.
+
+When it is checked with IfcTester against the [teaching bridge file](../../../examples/minimal-bridge.ifc), the single beam passes both requirements. If the exporter had written LoadBearing as text, or left out the quantity set, the check would fail and name the beam.
+
+## Common mistakes
+
+- **Writing "provide IFC to the Reference View" as the whole requirement.** An MVD describes software capability, not the information the project needs.
+- **Writing requirements in a spreadsheet only**, so they cannot be checked automatically. Use IDS where possible, and keep a readable summary.
+- **Requiring properties with invented names** when standard IFC property sets or published bSDD dictionaries already define them.
+- **Forgetting the data type** in property requirements, so values pass a check but cannot be used.
+- **Not testing the IDS** on sample files before issuing it to the supply chain.

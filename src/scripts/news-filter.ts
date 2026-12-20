@@ -109,7 +109,7 @@ if (root) {
     return art;
   };
 
-  const render = (focusResults = false) => {
+  const render = (focusResults = false, initial = false) => {
     const s = read();
     syncForm(s);
     const terms = s.q.toLowerCase().split(/\s+/).filter(Boolean);
@@ -123,8 +123,13 @@ if (root) {
     const pages = Math.max(1, Math.ceil(matches.length / PAGE_SIZE));
     const page = Math.min(s.page, pages);
     const slice = matches.slice((page - 1) * PAGE_SIZE, page * PAGE_SIZE);
-    list.replaceChildren(...slice.map(card));
-    if (slice.length === 0) list.append(el('p', 'py-6', 'No items match these filters. Try removing one.'));
+    // With no filters, the server-rendered first page is already correct: keep it, so the
+    // page's largest paint is not replaced after the index loads.
+    const unfiltered = !s.sector && !s.type && !s.nation && terms.length === 0 && page === 1;
+    if (!(initial && unfiltered)) {
+      list.replaceChildren(...slice.map(card));
+      if (slice.length === 0) list.append(el('p', 'py-6', 'No items match these filters. Try removing one.'));
+    }
     status.textContent = `${matches.length} item${matches.length === 1 ? '' : 's'} found${pages > 1 ? `, page ${page} of ${pages}` : ''}.`;
 
     more.replaceChildren();
@@ -181,14 +186,21 @@ if (root) {
   });
   window.addEventListener('popstate', () => render());
 
-  fetch(`${base}/news/index.json`)
-    .then((r) => (r.ok ? r.json() : Promise.reject(new Error(String(r.status)))))
-    .then((json: Rec[]) => {
-      data = json;
-      root.dataset.ready = 'true';
-      render();
-    })
-    .catch(() => {
-      status.textContent = 'Filters could not be loaded. Showing the latest items; browse by sector below.';
-    });
+  const load = () =>
+    fetch(`${base}/news/index.json`)
+      .then((r) => (r.ok ? r.json() : Promise.reject(new Error(String(r.status)))))
+      .then((json: Rec[]) => {
+        data = json;
+        root.dataset.ready = 'true';
+        render(false, true);
+      })
+      .catch(() => {
+        status.textContent = 'Filters could not be loaded. Showing the latest items; browse by sector below.';
+      });
+  // The full index is only needed for filtering. Load it straight away if the URL already asks
+  // for a filter; otherwise wait until the page has finished loading so it does not delay first paint.
+  const p = new URLSearchParams(location.search);
+  const wanted = ['sector', 'type', 'nation', 'q', 'page'].some((k) => p.get(k));
+  if (wanted || document.readyState === 'complete') load();
+  else window.addEventListener('load', () => setTimeout(load, 0), { once: true });
 }

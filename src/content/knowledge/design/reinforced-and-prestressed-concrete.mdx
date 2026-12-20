@@ -1,0 +1,167 @@
+---
+title: Reinforced and prestressed concrete
+area: design
+order: 4
+definition: Reinforced concrete combines concrete, which is strong in compression, with steel bars that carry tension after the concrete cracks, while prestressed concrete applies a deliberate compressive force so that the section stays largely uncracked under service loads.
+whyItMatters: Concrete is used in almost every UK civil engineering asset, from foundations and retaining walls to bridge decks and water tanks, and understanding how reinforcement and prestress work is essential for safe, durable design.
+lastReviewed: 2026-12-20
+related:
+  - design/limit-state-design
+  - design/eurocodes-and-uk-national-annexes
+  - construction/quality-assurance-and-testing
+relatedTerms:
+  - Reinforced concrete
+  - Prestressed concrete
+  - Lever arm
+  - Concrete cover
+  - Exposure class
+  - Pre-tensioning
+  - Post-tensioning
+references:
+  - title: "BS EN 1992-1-1:2004+A1:2014 Eurocode 2. Design of concrete structures. General rules and rules for buildings"
+    publisher: BSI
+    url: https://knowledge.bsigroup.com/products/eurocode-2-design-of-concrete-structures-general-rules-and-rules-for-buildings
+  - title: "BS EN 1992-1-1:2023 Eurocode 2. Design of concrete structures. General rules and rules for buildings, bridges and civil engineering structures"
+    publisher: BSI
+    url: https://knowledge.bsigroup.com/products/eurocode-2-design-of-concrete-structures-general-rules-and-rules-for-buildings-bridges-and-civil-engineering-structures
+  - title: "BS 8500-1:2023 Concrete. Complementary British Standard to BS EN 206. Method of specifying and guidance for the specifier"
+    publisher: BSI
+    url: https://knowledge.bsigroup.com/products/concrete-complementary-british-standard-to-bs-en-206-method-of-specifying-and-guidance-for-the-specifier-1
+  - title: Resources
+    publisher: The Concrete Centre
+    url: https://www.concretecentre.com/Resources.aspx
+standards:
+  - id: BS EN 1992-1-1:2004+A1:2014
+    title: Eurocode 2. Design of concrete structures. General rules and rules for buildings
+    url: https://knowledge.bsigroup.com/products/eurocode-2-design-of-concrete-structures-general-rules-and-rules-for-buildings
+    status: revision-in-progress
+    note: First generation, still listed as current by BSI; the second-generation part has been published.
+  - id: BS EN 1992-1-1:2023
+    title: Eurocode 2. Design of concrete structures (second generation)
+    url: https://knowledge.bsigroup.com/products/eurocode-2-design-of-concrete-structures-general-rules-and-rules-for-buildings-bridges-and-civil-engineering-structures
+    status: current
+    note: Published 30 November 2023. Check its UK National Annex status before use.
+  - id: BS 8500-1:2023
+    title: Concrete. Complementary British Standard to BS EN 206. Method of specifying
+    url: https://knowledge.bsigroup.com/products/concrete-complementary-british-standard-to-bs-en-206-method-of-specifying-and-guidance-for-the-specifier-1
+    status: current
+    note: Written to complement BS EN 206:2013+A2:2021, which BSI now lists as withdrawn and replaced by BS EN 206-1:2026 and BS EN 206-2:2026. Check how BS 8500 is being aligned with the new parts.
+---
+
+## Explanation
+
+Concrete is strong in compression but weak and brittle in tension. Its tensile strength is roughly a tenth of its compressive strength, and it is unreliable because of shrinkage cracks and flaws. Structural concrete therefore needs a way to deal with tension.
+
+### Reinforced concrete
+
+In **reinforced concrete (RC)**, steel bars are cast into the concrete where tension will occur. Under load, the concrete in the tension zone cracks, and the reinforcement carries the tensile force across the cracks. The concrete in the compression zone and the steel in the tension zone act together as a couple.
+
+For a beam in bending at the ultimate limit state, the moment of resistance is the tensile force in the steel multiplied by the **lever arm** *z*, the distance between the centroid of the steel and the centroid of the compression block. Eurocode 2 lets designers represent the compressed concrete by a simplified rectangular stress block. This leads to the short design equations used in most UK design guides:
+
+- a normalised moment *K* = *M* / (*b d*² *f*<sub>ck</sub>), which tells you how hard the compression zone is working;
+- a lever arm *z* that falls as *K* rises, normally capped at 0.95*d*;
+- the tension steel area *A*<sub>s</sub> = *M* / (*f*<sub>yd</sub> *z*).
+
+If *K* exceeds a limit (often written *K*′), the section needs compression reinforcement or a larger depth. The limit depends on how much moment redistribution has been assumed.
+
+The concrete and steel strengths are reduced by partial factors from the UK National Annex: γ<sub>c</sub> for concrete and γ<sub>s</sub> for reinforcement.
+
+RC design does not stop at bending. Designers also check shear (with links where needed), deflection (often by span/effective-depth ratios), crack width, anchorage and lapping of bars, and the detailing that makes a structure robust.
+
+### Durability and cover
+
+The **cover** is the concrete between the surface and the nearest bar. It protects the steel from corrosion and fire, and it allows bond to develop. Required cover depends on the **exposure class** (for example, carbonation, chlorides from de-icing salts or seawater, freeze–thaw, chemical attack), the intended working life, and the concrete quality. In the UK, durability requirements and the specification of concrete are set out in BS 8500, which complements the European concrete standard. Specifiers must also allow a fixing tolerance on top of the minimum cover.
+
+### Prestressed concrete
+
+**Prestressed concrete** applies a compressive force to the concrete before it carries service loads. If the force is placed below the centroid of a beam, it creates a hogging moment that counteracts the sagging moment from loads. With the right force and eccentricity, the section can stay in compression, or within small tensile limits, across its depth in service. That means:
+
+- longer spans and shallower sections than RC for the same load;
+- little or no cracking, which helps watertightness and durability;
+- better control of deflection.
+
+There are two methods:
+
+- **Pre-tensioning.** Steel strands are tensioned between fixed abutments, concrete is cast around them, and the strands are released once the concrete is strong enough. The force transfers by bond. This method is typical of precast beams and floor units made in a factory.
+- **Post-tensioning.** Tendons in ducts are stressed after the concrete has hardened, then anchored at the ends. Ducts may be grouted (bonded) or the tendons may be greased and sheathed (unbonded). It suits in-situ bridges, flat slabs and tanks.
+
+Prestress is not constant. **Losses** reduce it over time through elastic shortening, creep and shrinkage of the concrete, relaxation of the steel, friction in ducts and anchorage draw-in. Designers check the stresses at **transfer**, when the prestress is highest and the concrete is youngest, and in **service**, after long-term losses, under the full load.
+
+<figure class="diagram">
+<svg viewBox="0 0 560 220" role="img" aria-labelledby="ps-t ps-d">
+<title id="ps-t">Stress distributions in a prestressed beam</title>
+<desc id="ps-d">Four stress diagrams across the depth of a rectangular section: uniform compression from P over A, a triangular distribution from the eccentric prestress, a triangular distribution from the applied moment, and their sum.</desc>
+<g fill="none" stroke="currentColor" stroke-width="1.5">
+<path d="M40 30 V190 M150 30 V190 M260 30 V190 M410 30 V190"/>
+<path d="M40 30 H80 V190 H40" />
+<path d="M150 30 L110 30 M150 190 L220 190 M110 30 L220 190"/>
+<path d="M260 30 L330 30 M260 190 L190 190 M330 30 L190 190" stroke="var(--color-accent)"/>
+<path d="M410 30 H460 L425 190 H410"/>
+</g>
+<g font-size="13" fill="currentColor" font-family="inherit">
+<text x="40" y="20">P/A</text><text x="110" y="20">Pe/Z</text><text x="230" y="20">M/Z</text><text x="410" y="20">Total</text>
+<text x="92" y="115">+</text><text x="170" y="115">±</text><text x="360" y="115">=</text>
+<text x="465" y="40">top</text><text x="432" y="205">bottom</text>
+</g>
+</svg>
+<figcaption>Superposition of stresses in a prestressed section (compression drawn to the right of each axis). The diagram is schematic, not to scale.</figcaption>
+</figure>
+
+## Worked example
+
+### Part A: reinforced concrete beam
+
+A rectangular beam is 300 mm wide (*b*) with an effective depth *d* = 500 mm. It must resist a design moment *M*<sub>Ed</sub> = 250 kNm. The concrete is C32/40 (*f*<sub>ck</sub> = 32 N/mm²) and the reinforcement has *f*<sub>yk</sub> = 500 N/mm². Using *f*<sub>yd</sub> = 0.87 *f*<sub>yk</sub> (γ<sub>s</sub> = 1.15):
+
+```text
+K = M / (b d² fck)
+  = 250 × 10⁶ / (300 × 500² × 32)
+  = 0.1042
+
+K is below the commonly used limit K' = 0.167 (no redistribution),
+so no compression steel is needed.
+
+z = d [0.5 + √(0.25 − K / 1.134)]
+  = 500 × [0.5 + √(0.25 − 0.1042 / 1.134)]
+  = 448.8 mm   (below the 0.95d cap of 475 mm, so use 448.8 mm)
+
+As = M / (0.87 fyk z)
+   = 250 × 10⁶ / (0.87 × 500 × 448.8)
+   = 1280 mm²
+
+Provide 3 H25 bars: 3 × 491 = 1473 mm² ≥ 1280 mm²
+```
+
+### Part B: prestressed section stresses
+
+A 400 mm wide by 1000 mm deep rectangular beam spans 20 m. It is prestressed with a force *P* = 3000 kN at an eccentricity *e* = 300 mm below the centroid. Losses are ignored for simplicity, and compression is positive.
+
+```text
+Section properties
+  A = 0.4 × 1.0 = 0.4 m²
+  Z = b h² / 6 = 0.4 × 1.0² / 6 = 0.0667 m³
+
+Prestress
+  P/A  = 3000 / 0.4              = 7500 kN/m² = 7.5 MPa
+  Pe/Z = 3000 × 0.3 / 0.0667     = 13.5 MPa
+
+At transfer (self-weight only, 10 kN/m)
+  M = 10 × 20² / 8 = 500 kNm;  M/Z = 7.5 MPa
+  top    = 7.5 − 13.5 + 7.5  = 1.5 MPa  (compression)
+  bottom = 7.5 + 13.5 − 7.5  = 13.5 MPa (compression)
+
+In service (total moment 1200 kNm)
+  M/Z = 1200 / 0.0667 = 18.0 MPa
+  top    = 7.5 − 13.5 + 18.0 = 12.0 MPa (compression)
+  bottom = 7.5 + 13.5 − 18.0 = 3.0 MPa  (compression)
+```
+
+The whole section stays in compression at both stages. In a real design the designer would allow for losses, check the stresses against the limits for the concrete strength at transfer and in service, and check the ultimate moment capacity separately.
+
+## Common mistakes
+
+- **Specifying cover without the fixing tolerance**, or without checking the exposure class for chlorides or freeze–thaw.
+- **Checking bending but not shear, anchorage or laps**, which often govern near supports and at construction joints.
+- **Ignoring prestress losses**, or checking only in service and not at transfer, when the concrete is weakest and the prestress highest.
+- **Using cube strength instead of cylinder strength.** In C32/40, *f*<sub>ck</sub> is the 32 N/mm² cylinder value.
+- **Forgetting construction sequence.** Propping, early striking and stressing order change the stresses in a section.

@@ -26,7 +26,7 @@ Display modes for imported items:
 | 6 | Office of Rail and Road | `https://www.orr.gov.uk/rss.xml` | Feed (RSS) | OGL v3.0 (site footer) | Rail, Highways (ORR monitors National Highways) | GB | ✅ 10 items | Title + summary |
 | 7 | Network Rail Media Centre | `https://www.networkrailmediacentre.co.uk/feed/rss` | Feed (RSS) | © Network Rail. Not OGL. Terms are hosted on networkrail.co.uk, which the sandbox could not reach. robots.txt allows all | Rail, Bridges & Structures | GB | ✅ 10 items with short descriptions | **Title only** until the terms are confirmed |
 | 8 | British Geotechnical Association | `https://www.britishgeotech.org/feed/` | Feed (RSS, WordPress) | © BGA. No reuse licence found | Tunnels & Geotechnical | UK | ✅ 10 items. Many are awards or events, so relevance rules filter them | **Title only** |
-| 9 | Transport Scotland news | `https://www.transport.gov.scot/news/` | ⚠️ No feed found. HTML list page only | OGL v3.0 ([terms](https://www.transport.gov.scot/terms-conditions/)). robots.txt allows `/news/` | Highways, Rail, Ports, Bridges | Scotland | ✅ Page fetched; links are server-rendered | **Proposed**: a small adapter for the list page that reads only the title, link and date. Otherwise link only. See "Decisions needed" |
+| 9 | Transport Scotland news | `https://www.transport.gov.scot/news/` | ⚠️ No feed found. HTML list page only | OGL v3.0 ([terms](https://www.transport.gov.scot/terms-conditions/)). robots.txt allows `/news/` | Highways, Rail, Ports, Bridges | Scotland | ✅ Page fetched; links are server-rendered | **In use** (approved 20 Dec 2026): `scripts/adapters/transport-scotland.ts` reads only the title, link and date from the list page |
 
 ### GOV.UK organisations queried (via #1)
 
@@ -89,3 +89,5 @@ These are cited and linked, never copied. Paid standards (BSI, ISO, CEN) are des
 ## 4. Sandbox limitations
 
 The development sandbox has an allow-list network. The following hosts could not be tested from it and will be checked by the CI link checker (GitHub Actions has normal internet access) or listed for manual checking: parliament.uk, press.hse.gov.uk, networkrail.co.uk, standards.buildingsmart.org, bsigroup.com, iso.org, architecture.com, neccontract.com, eurocodes.jrc.ec.europa.eu, pipeline.nista.grid.civilservice.gov.uk.
+
+**Update, 20 December 2026.** Once reference hosts were added to the environment, BSI product pages, legislation.gov.uk, GOV.UK and the Parliament Bills API were checked directly; the standards statuses in the Knowledge articles come from those checks. `npm run check-links` still lists a small set of hosts for manual checking because they block automated requests or were unreachable (see `README.md`, "Link checking").

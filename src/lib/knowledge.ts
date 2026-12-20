@@ -22,3 +22,8 @@ export const AREAS = [
 export type AreaId = (typeof AREAS)[number]['id'];
 export const AREA_IDS = AREAS.map((a) => a.id) as [AreaId, ...AreaId[]];
 export const areaLabel = Object.fromEntries(AREAS.map((a) => [a.id, a.label])) as Record<AreaId, string>;
+
+/** Stable anchor id for a glossary term, shared by the glossary page and article links. */
+export function termAnchor(term: string): string {
+  return term.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+}

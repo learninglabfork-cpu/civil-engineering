@@ -1,0 +1,156 @@
+---
+title: Soil mechanics and bearing capacity
+area: design
+order: 6
+definition: Soil mechanics explains how soils carry load through effective stress, shear strength and stiffness, and bearing capacity is the pressure a foundation can apply before the ground beneath it fails in shear.
+whyItMatters: Every structure ends in the ground, and the ground's variability, water and time-dependent behaviour make geotechnical failures among the costliest in civil engineering.
+lastReviewed: 2026-12-20
+related:
+  - design/foundation-types
+  - construction/piling-and-deep-foundations
+  - construction/earthworks
+relatedTerms:
+  - Effective stress
+  - Undrained shear strength
+  - Angle of shearing resistance
+  - Bearing capacity
+  - Consolidation
+  - Design Approach 1
+references:
+  - title: "BS EN 1997-1:2004+A1:2013 Eurocode 7. Geotechnical design. General rules"
+    publisher: BSI
+    url: https://knowledge.bsigroup.com/products/eurocode-7-geotechnical-design-general-rules
+  - title: "BS EN 1997-1:2024 Eurocode 7. Geotechnical design. General rules"
+    publisher: BSI
+    url: https://knowledge.bsigroup.com/products/eurocode-7-geotechnical-design-general-rules-1
+  - title: "BS EN 1997-2:2024 Eurocode 7. Geotechnical design. Ground properties"
+    publisher: BSI
+    url: https://knowledge.bsigroup.com/products/eurocode-7-geotechnical-design-ground-properties
+  - title: "BS 8004:2015+A1:2020 Code of practice for foundations"
+    publisher: BSI
+    url: https://knowledge.bsigroup.com/products/code-of-practice-for-foundations-2
+standards:
+  - id: BS EN 1997-1:2004+A1:2013
+    title: Eurocode 7. Geotechnical design. General rules
+    url: https://knowledge.bsigroup.com/products/eurocode-7-geotechnical-design-general-rules
+    status: revision-in-progress
+    note: First generation; BSI lists it as "Current, Under Review".
+  - id: BS EN 1997-1:2024
+    title: Eurocode 7. Geotechnical design. General rules (second generation)
+    url: https://knowledge.bsigroup.com/products/eurocode-7-geotechnical-design-general-rules-1
+    status: current
+    note: Published 30 September 2024. The second generation reorganises Eurocode 7 into three parts.
+  - id: BS EN 1997-2:2024
+    title: Eurocode 7. Geotechnical design. Ground properties
+    url: https://knowledge.bsigroup.com/products/eurocode-7-geotechnical-design-ground-properties
+    status: current
+    note: Second generation. The first-generation BS EN 1997-2:2007 covered ground investigation and testing.
+  - id: BS 8004:2015+A1:2020
+    title: Code of practice for foundations
+    url: https://knowledge.bsigroup.com/products/code-of-practice-for-foundations-2
+    status: current
+---
+
+## Explanation
+
+Soil is a mixture of solid particles and the spaces between them, which are filled with water, air or both. Its behaviour depends on how the particles interact and on the water pressure in the pores.
+
+### Effective stress
+
+The most important idea in soil mechanics is **effective stress**. Terzaghi showed that the total stress at a point (from the weight of soil, water and any structure above) is shared between the soil skeleton and the pore water. Only the part carried by the skeleton, the effective stress, controls strength and compression:
+
+> effective stress = total stress − pore water pressure
+
+Raising groundwater, or loading a clay faster than water can escape, increases pore pressure and reduces effective stress, and with it the soil's strength. That is why water appears in so many geotechnical failures: slope slips after heavy rain, base heave in excavations, and loss of bearing in flooded ground.
+
+### Drained and undrained behaviour
+
+Water moves easily through **coarse soils** such as sand and gravel, so they drain almost immediately under load. **Fine soils**, such as clay, have very low permeability. When a clay is loaded quickly, the pore pressure changes and cannot dissipate during construction. In the short term it behaves **undrained**.
+
+Engineers therefore analyse two conditions:
+
+- **undrained (short term)**, using the **undrained shear strength** *c*<sub>u</sub>, a total stress parameter; this often governs during and just after construction on clay;
+- **drained (long term)**, using effective stress parameters, the **angle of shearing resistance** φ′ and an effective cohesion *c*′, which is often taken as zero or small.
+
+For an excavation in clay, the long-term drained condition is often critical because the soil swells and softens over time.
+
+### Consolidation and settlement
+
+When a saturated clay is loaded, it compresses slowly as water squeezes out, a process called **consolidation**. Settlement may continue for years. Designers estimate both its magnitude (from compressibility measured in an oedometer test) and its rate (from the coefficient of consolidation). In practice, settlement or differential settlement, not bearing failure, often controls foundation size.
+
+### Bearing capacity
+
+A shallow foundation fails in bearing when a wedge of soil is pushed down and the soil on either side is sheared and heaves upward. Classical bearing capacity theory, developed by Terzaghi, Meyerhof, Brinch Hansen and others, gives the ultimate pressure as the sum of three terms:
+
+- a **cohesion term**, proportional to the soil's cohesion or undrained strength;
+- an **overburden term**, proportional to the effective stress at foundation level, so deeper foundations gain capacity;
+- a **self-weight term**, proportional to the soil's unit weight and the foundation width.
+
+Each term has a **bearing capacity factor** (*N*<sub>c</sub>, *N*<sub>q</sub>, *N*<sub>γ</sub>) that depends on φ. Further factors allow for foundation shape, depth, load inclination and a sloping base or ground. For an undrained clay (φ = 0), *N*<sub>c</sub> = π + 2 ≈ 5.14 for a strip foundation and the self-weight term disappears.
+
+Eurocode 7 includes a sample analytical method for bearing resistance in an informative annex. The UK National Annex to the first generation adopts Design Approach 1. This requires two combinations of partial factors, one factoring mainly the actions and one factoring mainly the soil strength. The designer must show that both pass.
+
+### Ground investigation
+
+All of this depends on knowing the ground. A phased ground investigation starts with a desk study and site walkover, then moves to exploratory holes, sampling, in-situ tests and laboratory tests. Its scope should match the structure's sensitivity and the variability of the geology. Groundwater levels and their seasonal range are as important as soil strength.
+
+<figure class="diagram">
+<svg viewBox="0 0 520 200" role="img" aria-labelledby="bc-t bc-d">
+<title id="bc-t">Bearing capacity failure mechanism</title>
+<desc id="bc-d">A strip footing at shallow depth with a wedge of soil beneath it, curved shear surfaces radiating outwards and passive zones heaving at the ground surface either side.</desc>
+<g fill="none" stroke="currentColor" stroke-width="1.5">
+<path d="M10 60 H510" stroke-dasharray="4 3"/>
+<rect x="215" y="40" width="90" height="35" fill="currentColor" fill-opacity="0.12"/>
+<path d="M215 75 L260 120 L305 75"/>
+<path d="M260 120 Q170 170 120 75 L60 60" stroke="var(--color-accent)"/>
+<path d="M260 120 Q350 170 400 75 L460 60" stroke="var(--color-accent)"/>
+<path d="M60 60 Q90 48 120 58 M400 58 Q430 48 460 60"/>
+<path d="M260 10 V36 M253 28 l7 8 7-8"/>
+</g>
+<g font-size="12" fill="currentColor">
+<text x="270" y="22">load</text><text x="235" y="100">wedge</text>
+<text x="120" y="135">shear zone</text><text x="345" y="135">shear zone</text>
+<text x="40" y="48">heave</text><text x="450" y="48">heave</text>
+</g>
+</svg>
+<figcaption>General shear failure beneath a strip footing (schematic).</figcaption>
+</figure>
+
+## Worked example
+
+A long strip footing 1.5 m wide is founded at 1.0 m depth in firm clay with *c*<sub>u</sub> = 60 kPa. The soil unit weight is 19 kN/m³. Find the short-term (undrained) bearing resistance using the classical expression with shape, depth and inclination factors taken as 1.0. A material factor γ<sub>cu</sub> = 1.4 on undrained strength is used for illustration, as in one of the Design Approach 1 combinations.
+
+```text
+Overburden at founding level
+  q = γ D = 19 × 1.0 = 19 kPa
+
+Ultimate (unfactored) bearing pressure, φ = 0
+  qult = (π + 2) cu + q
+       = 5.142 × 60 + 19
+       = 327.5 kPa
+
+Factored on undrained strength
+  cu,d = 60 / 1.4 = 42.86 kPa
+  qd   = 5.142 × 42.86 + 19 = 239.4 kPa
+
+Design bearing resistance per metre run
+  Rd = qd × B = 239.4 × 1.5 = 359.0 kN/m (using unrounded qd = 239.35 kPa)
+```
+
+For comparison, drained bearing capacity factors for φ′ = 30° are:
+
+```text
+Nq = e^(π tan φ′) × tan²(45° + φ′/2) = 18.40
+Nc = (Nq − 1) cot φ′                  = 30.14
+Nγ = 2 (Nq − 1) tan φ′               = 20.09
+```
+
+A full design would also check the long-term drained case, the other partial factor combination, eccentric or inclined loads, and settlement.
+
+## Common mistakes
+
+- **Ignoring groundwater**, or taking a single water level when it varies seasonally or could rise in a flood.
+- **Checking only undrained conditions in clay** when the long-term drained case or swelling after excavation governs.
+- **Using total and effective stress parameters together** in one calculation.
+- **Confusing ultimate and allowable bearing pressures**, or applying a global factor and partial factors at the same time.
+- **Designing for strength and forgetting settlement**, especially differential settlement between foundations on variable ground.

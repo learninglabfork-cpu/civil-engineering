@@ -1,0 +1,456 @@
+# A–Z glossary. Every term listed in an article's relatedTerms must appear here (checked by tests).
+# Definitions are original to this site. 'article' is the knowledge entry id that explains the term.
+terms:
+- term: Accepted programme
+  definition: The contractor's programme that the Project Manager has accepted under an NEC contract, used as the baseline for assessing the time effect of change.
+  article: construction/nec-contracts
+- term: Aggregation
+  definition: In IFC, a whole-to-part decomposition expressed with IfcRelAggregates, used to build the spatial tree and to break assemblies into parts.
+  article: digital/ifc-spatial-hierarchy
+- term: Alignment
+  definition: A reference line, defined in plan, profile and, for rail, cant, along which a linear asset such as a road or railway is designed and positioned.
+  article: digital/ifc-for-infrastructure
+- term: Angle of shearing resistance
+  definition: The effective stress friction angle, φ′, describing how a soil's shear strength increases with effective normal stress.
+  article: design/soil-mechanics-and-bearing-capacity
+- term: Asset information model
+  definition: The structured information needed to operate and maintain an asset, kept by the asset owner and updated over the asset's life.
+  article: digital/iso-19650-and-the-cde
+- term: Attenuation
+  definition: Temporary storage of surface water so that it can be released at a controlled rate, reducing downstream flood peaks.
+  article: design/drainage-and-suds
+- term: Bearing capacity
+  definition: The pressure a foundation can apply to the ground before the soil beneath fails in shear.
+  article: design/soil-mechanics-and-bearing-capacity
+- term: BIM execution plan
+  definition: The delivery team's plan explaining how it will meet the client's information requirements, including standards, methods, software and responsibilities.
+  article: digital/iso-19650-and-the-cde
+- term: Bored pile
+  definition: A replacement pile formed by drilling a hole, then placing reinforcement and concrete.
+  article: construction/piling-and-deep-foundations
+- term: Building information modelling
+  definition: The use of a shared, structured digital representation of an asset to support decisions across its life.
+  article: digital/what-is-bim
+- term: Building Safety Act gateways
+  definition: Statutory decision points for higher-risk buildings in England, at which building control approval is required before work starts and before occupation.
+  article: construction/riba-plan-of-work
+- term: buildingSMART Data Dictionary
+  definition: An online service run by buildingSMART that hosts classifications, properties, allowed values and their relationships, reachable through APIs.
+  article: digital/mvd-ids-and-bsdd
+- term: buildingSMART International
+  definition: The not-for-profit organisation that develops open standards for the built environment, including IFC, IDS and bSDD.
+  article: digital/what-is-ifc
+- term: Bulking factor
+  definition: The ratio of loose volume after excavation to the volume of the same material in the ground.
+  article: construction/earthworks
+- term: Cant
+  definition: The difference in height between the two rails of a curved track, used to balance lateral forces on trains.
+  article: digital/ifc-for-infrastructure
+- term: Carbon baseline
+  definition: A reference estimate of an asset's or programme's carbon emissions against which reduction targets and progress are measured.
+  article: construction/whole-life-carbon-pas-2080
+- term: Carbon reduction hierarchy
+  definition: 'The order of preference for cutting carbon: avoid, switch, improve, with offsetting only as a last step that does not count as reduction.'
+  article: construction/whole-life-carbon-pas-2080
+- term: CDM 2015
+  definition: The Construction (Design and Management) Regulations 2015, which set health and safety duties for everyone involved in construction projects in Great Britain.
+  article: construction/cdm-2015-duties
+- term: Chainage
+  definition: Distance measured along an alignment from its start, used to locate features on linear assets.
+  article: digital/ifc-for-infrastructure
+- term: Characteristic value
+  definition: A representative value of an action or material property with a defined, small probability of being exceeded or not reached.
+  article: design/limit-state-design
+- term: Clash detection
+  definition: Automated checking of a federated model to find where objects from different disciplines occupy the same space or break clearance rules.
+  article: digital/what-is-bim
+- term: Climate change allowance
+  definition: An uplift applied to design rainfall, river flows or sea levels to allow for projected changes in climate over a development's life.
+  article: design/drainage-and-suds
+- term: Clothoid
+  definition: A transition curve whose curvature changes linearly with length, used between straights and circular curves on roads and railways.
+  article: digital/ifc-for-infrastructure
+- term: Combination factor
+  definition: A factor ψ that reduces an accompanying variable action when it is combined with other actions.
+  article: design/loads-and-load-combinations
+- term: Common data environment
+  definition: The agreed source of project information, with workflows that move information containers through work in progress, shared, published and archived states.
+  article: digital/iso-19650-and-the-cde
+  seeAlso:
+  - Information container
+- term: Compaction
+  definition: Densifying placed soil by rolling or vibration to reduce air voids and increase strength and stiffness.
+  article: construction/earthworks
+- term: Compensation event
+  definition: An event listed in an NEC contract that entitles the contractor to an assessment of changes to the prices and completion date.
+  article: construction/nec-contracts
+  seeAlso:
+  - Early warning
+  - Accepted programme
+- term: Concrete cover
+  definition: The thickness of concrete between a surface and the nearest reinforcement, providing durability, fire protection and bond.
+  article: design/reinforced-and-prestressed-concrete
+- term: Conformity
+  definition: Evidence that a material, product or piece of work meets its specified requirements.
+  article: construction/quality-assurance-and-testing
+- term: Consolidation
+  definition: The gradual compression of a saturated fine-grained soil as pore water drains out under load.
+  article: design/soil-mechanics-and-bearing-capacity
+- term: Construction phase plan
+  definition: The document, prepared before the construction phase begins, that sets out how health and safety will be managed during construction.
+  article: construction/cdm-2015-duties
+- term: Continuous flight auger pile
+  definition: A pile formed by drilling with a hollow-stem auger and pumping concrete through it as the auger is withdrawn, before inserting the reinforcement.
+  article: construction/piling-and-deep-foundations
+- term: Cut and fill
+  definition: Excavating material from cuttings and placing it in embankments, ideally balancing the two along a scheme.
+  article: construction/earthworks
+- term: Design Approach 1
+  definition: The Eurocode 7 approach adopted in the UK National Annex to the first generation, which requires checks with two combinations of partial factors.
+  article: design/soil-mechanics-and-bearing-capacity
+- term: Design check category
+  definition: A classification of temporary works designs by complexity and risk that sets how independent the design checker must be.
+  article: construction/temporary-works
+- term: Design responsibility matrix
+  definition: A schedule that records who is responsible for designing each element at each project stage.
+  article: construction/riba-plan-of-work
+- term: Design value
+  definition: A characteristic value after the relevant partial factor has been applied, used in limit state checks.
+  article: design/limit-state-design
+- term: Differential settlement
+  definition: The difference in settlement between two points of a structure, which causes distortion and damage.
+  article: design/foundation-types
+- term: Driven pile
+  definition: A displacement pile installed by hammering or vibrating it into the ground.
+  article: construction/piling-and-deep-foundations
+- term: Early warning
+  definition: A notice under an NEC contract of a matter that could increase cost, delay completion or impair performance, followed by joint action to reduce its effect.
+  article: construction/nec-contracts
+  seeAlso:
+  - Compensation event
+- term: Earthworks specification
+  definition: The contract requirements for classifying, placing and compacting earthworks materials, with acceptability limits and testing.
+  article: construction/earthworks
+- term: Effective stress
+  definition: The part of the total stress carried by the soil skeleton, equal to total stress minus pore water pressure, which controls soil strength and compression.
+  article: design/soil-mechanics-and-bearing-capacity
+- term: Embodied carbon
+  definition: Greenhouse gas emissions from producing, transporting and installing materials, and from construction, maintenance and end of life.
+  article: construction/whole-life-carbon-pas-2080
+  seeAlso:
+  - Operational carbon
+  - Whole-life carbon
+- term: End bearing
+  definition: The part of a pile's resistance provided by the ground at its toe.
+  article: construction/piling-and-deep-foundations
+  seeAlso:
+  - Shaft friction
+- term: Engineering and Construction Contract
+  definition: The NEC contract for engineering and construction works between a client and a contractor.
+  article: construction/nec-contracts
+- term: Entity
+  definition: A class in the IFC schema, such as IfcBeam or IfcProject, with defined attributes and inheritance.
+  article: digital/ifc-schema-structure
+- term: Exchange information requirements
+  definition: The client's statement of what information each appointed party must deliver, when, and to what level of information need.
+  article: digital/iso-19650-and-the-cde
+- term: Exposure class
+  definition: A classification of the environmental conditions a concrete surface will face, used to set cover and concrete quality.
+  article: design/reinforced-and-prestressed-concrete
+- term: EXPRESS
+  definition: The data modelling language (ISO 10303-11) in which the IFC schema is written.
+  article: digital/ifc-schema-structure
+- term: Facet
+  definition: In IDS, a building block that describes an entity, attribute, classification, property, material or partOf relationship.
+  article: digital/mvd-ids-and-bsdd
+- term: Falsework
+  definition: A temporary structure that supports formwork and wet concrete, or a permanent structure, until it can support itself.
+  article: construction/temporary-works
+- term: Federated model
+  definition: A combination of separately authored discipline models, viewed together for coordination without merging them.
+  article: digital/what-is-bim
+- term: GlobalId
+  definition: A 22-character identifier given to every IFC object derived from IfcRoot, which should stay the same between exports.
+  article: digital/what-is-ifc
+- term: Golden thread
+  definition: The accurate, up-to-date information about a higher-risk building that the Building Safety Act 2022 requires to be kept.
+  article: construction/quality-assurance-and-testing
+- term: Greenfield runoff rate
+  definition: The rate of runoff from a site in its undeveloped state, often used as the limit for discharge from a new development.
+  article: design/drainage-and-suds
+- term: Health and safety file
+  definition: Information prepared under CDM 2015 for use in future construction work, maintenance, alteration and demolition of a structure.
+  article: construction/cdm-2015-duties
+- term: Hold point
+  definition: A stage in an inspection and test plan at which work must stop until a named person has inspected and released it.
+  article: construction/quality-assurance-and-testing
+- term: IFC 4.3
+  definition: The version of IFC published as ISO 16739-1:2024, which adds infrastructure support such as alignments, roads, railways, bridges and ports.
+  article: digital/what-is-ifc
+- term: IfcAlignment
+  definition: The IFC 4.3 positioning element that represents an alignment and nests its horizontal, vertical and cant layouts.
+  article: digital/ifc-for-infrastructure
+- term: IfcFacility
+  definition: 'The IFC 4.3 supertype of spatial classes for constructed facilities: IfcBuilding, IfcBridge, IfcRoad, IfcRailway and IfcMarineFacility.'
+  article: digital/ifc-spatial-hierarchy
+  seeAlso:
+  - IfcFacilityPart
+  - Spatial structure
+- term: IfcFacilityPart
+  definition: The IFC 4.3 supertype of logical parts of a facility, such as a bridge deck or a road carriageway, each with a usage type.
+  article: digital/ifc-spatial-hierarchy
+  seeAlso:
+  - IfcFacility
+- term: IfcProject
+  definition: The single root object of an IFC model, which sets units, representation contexts and the overall context.
+  article: digital/ifc-spatial-hierarchy
+- term: IfcPropertySingleValue
+  definition: An IFC property holding one named value with a data type and optional unit.
+  article: digital/property-sets-and-quantities
+- term: IfcReferent
+  definition: An IFC 4.3 positioning element marking a point along an alignment, such as a chainage marker or kilometre post.
+  article: digital/ifc-for-infrastructure
+- term: IfcRoot
+  definition: The abstract IFC supertype of all objects, types, properties and relationships that have a GlobalId.
+  article: digital/ifc-schema-structure
+- term: Industry Foundation Classes
+  definition: The open, vendor-neutral data schema from buildingSMART, published as ISO 16739-1, for exchanging built asset information.
+  article: digital/what-is-ifc
+- term: Information container
+  definition: A named, persistent set of information, such as a model file, drawing or document, managed in a common data environment.
+  article: digital/iso-19650-and-the-cde
+- term: Information Delivery Specification
+  definition: A buildingSMART XML standard for computer-readable information requirements that IFC models can be checked against.
+  article: digital/mvd-ids-and-bsdd
+  seeAlso:
+  - Model view definition
+  - buildingSMART Data Dictionary
+- term: Information model
+  definition: A set of structured and unstructured information containers about an asset, such as a project or asset information model.
+  article: digital/what-is-bim
+- term: Information requirements
+  definition: Statements of the information a client needs, at organisation, asset, project and exchange level, under ISO 19650.
+  article: digital/iso-19650-and-the-cde
+- term: Inheritance
+  definition: The IFC mechanism by which an entity takes on the attributes of its supertypes.
+  article: digital/ifc-schema-structure
+- term: Inspection and test plan
+  definition: A document listing, for each activity, what will be inspected or tested, how, by whom, the acceptance criteria and the record produced.
+  article: construction/quality-assurance-and-testing
+- term: Lateral torsional buckling
+  definition: A failure mode in which an unrestrained beam bent about its major axis deflects sideways and twists.
+  article: design/structural-steel
+- term: Lever arm
+  definition: The distance between the tension and compression forces in a section in bending, which, multiplied by the force, gives the moment of resistance.
+  article: design/reinforced-and-prestressed-concrete
+- term: Linear placement
+  definition: Positioning an object by distance along an alignment with offsets, through IfcLinearPlacement in IFC 4.3.
+  article: digital/ifc-for-infrastructure
+- term: Load take-down
+  definition: Tracing loads from where they are applied through floors, beams and columns to the foundations.
+  article: design/loads-and-load-combinations
+- term: Main option
+  definition: The NEC Engineering and Construction Contract option, A to F, that sets the payment mechanism and allocation of financial risk.
+  article: construction/nec-contracts
+- term: Mass haul
+  definition: Analysis of cumulative earthworks volumes along a route to plan the movement of material between cut and fill.
+  article: construction/earthworks
+- term: Master information delivery plan
+  definition: The combined schedule of all task information delivery plans, showing when each information container will be delivered.
+  article: digital/iso-19650-and-the-cde
+- term: Maximum dry density
+  definition: The highest dry density achieved in a laboratory compaction test for a given compactive effort, used as the benchmark for field compaction.
+  article: construction/earthworks
+- term: Model view definition
+  definition: A defined subset of the IFC schema, with implementation rules, for a particular exchange and for software certification.
+  article: digital/mvd-ids-and-bsdd
+  seeAlso:
+  - Information Delivery Specification
+- term: National Annex
+  definition: A national document published with a Eurocode that sets nationally determined parameters and choices for use in that country.
+  article: design/eurocodes-and-uk-national-annexes
+- term: Nationally determined parameter
+  definition: A value or choice left open by a Eurocode for each country to set in its National Annex, such as a partial factor.
+  article: design/eurocodes-and-uk-national-annexes
+- term: NEC4
+  definition: The current generation of NEC contracts, first published in June 2017 and revised in January 2023.
+  article: construction/nec-contracts
+- term: Non-conformance report
+  definition: A record of work or material that does not meet requirements, with its cause, the agreed action and its approval.
+  article: construction/quality-assurance-and-testing
+- term: Non-contradictory complementary information
+  definition: Guidance referred to by a National Annex that helps apply a Eurocode without conflicting with it.
+  article: design/eurocodes-and-uk-national-annexes
+- term: Notifiable project
+  definition: A construction project under CDM 2015 that exceeds the duration and worker thresholds, which the client must notify to the enforcing authority.
+  article: construction/cdm-2015-duties
+- term: Objectified relationship
+  definition: In IFC, a relationship modelled as its own entity with a GlobalId, connecting objects instead of using direct attributes.
+  article: digital/ifc-schema-structure
+- term: Operational carbon
+  definition: Greenhouse gas emissions from the energy and water used to operate an asset.
+  article: construction/whole-life-carbon-pas-2080
+  seeAlso:
+  - Embodied carbon
+- term: Pad foundation
+  definition: An isolated shallow foundation, usually square or rectangular, under a single column.
+  article: design/foundation-types
+- term: Partial factor
+  definition: A factor applied to a characteristic action or material property to obtain a design value with the required reliability.
+  article: design/limit-state-design
+- term: PAS 2080
+  definition: The BSI specification for carbon management in buildings and infrastructure, currently PAS 2080:2023.
+  article: construction/whole-life-carbon-pas-2080
+- term: Permanent action
+  definition: An action that is present throughout the design life with little variation, such as self-weight.
+  article: design/loads-and-load-combinations
+- term: Permit to load
+  definition: Written confirmation that temporary works have been built and checked as designed and may now carry load.
+  article: construction/temporary-works
+- term: Pile load test
+  definition: A test that applies load to a pile and measures its movement, to confirm capacity and stiffness.
+  article: construction/piling-and-deep-foundations
+- term: Piled raft
+  definition: A foundation in which a raft and piles share the load, with the piles mainly reducing settlement.
+  article: design/foundation-types
+- term: Plastic modulus
+  definition: The section property that, multiplied by the yield strength, gives the plastic moment resistance of a section.
+  article: design/structural-steel
+- term: Post-tensioning
+  definition: Prestressing in which tendons are tensioned after the concrete has hardened and then anchored at the ends.
+  article: design/reinforced-and-prestressed-concrete
+  seeAlso:
+  - Pre-tensioning
+- term: Pre-construction information
+  definition: Information about the project, site and hazards that the client provides to designers and contractors under CDM 2015.
+  article: construction/cdm-2015-duties
+- term: Pre-tensioning
+  definition: Prestressing in which strands are tensioned before the concrete is cast and released once it has gained enough strength.
+  article: design/reinforced-and-prestressed-concrete
+  seeAlso:
+  - Post-tensioning
+- term: PredefinedType
+  definition: An IFC enumeration attribute that refines an entity's meaning, such as GIRDER for a bridge or DECK for a bridge part.
+  article: digital/ifc-schema-structure
+- term: Prestressed concrete
+  definition: Concrete to which a compressive force is applied before service loads, so that the section remains largely uncracked.
+  article: design/reinforced-and-prestressed-concrete
+- term: Principal contractor
+  definition: The contractor appointed under CDM 2015 to plan, manage, monitor and coordinate health and safety in the construction phase.
+  article: construction/cdm-2015-duties
+  seeAlso:
+  - Principal designer
+- term: Principal designer
+  definition: The designer appointed under CDM 2015 to plan, manage, monitor and coordinate health and safety in the pre-construction phase.
+  article: construction/cdm-2015-duties
+  seeAlso:
+  - Principal contractor
+- term: Project information model
+  definition: The information produced during design and construction of a project under ISO 19650.
+  article: digital/iso-19650-and-the-cde
+- term: Property set
+  definition: A named group of properties attached to IFC objects or types through IfcRelDefinesByProperties.
+  article: digital/property-sets-and-quantities
+- term: Pset_
+  definition: The prefix reserved for property sets defined in the IFC specification by buildingSMART.
+  article: digital/property-sets-and-quantities
+  seeAlso:
+  - Qto_
+  - Property set
+- term: Qto_
+  definition: The prefix used for standard IFC quantity sets, such as Qto_BeamBaseQuantities.
+  article: digital/property-sets-and-quantities
+  seeAlso:
+  - Pset_
+  - Quantity set
+- term: Quality assurance
+  definition: The planned, systematic activities that give confidence in advance that work will meet its requirements.
+  article: construction/quality-assurance-and-testing
+- term: Quantity set
+  definition: A named group of measured quantities, such as length, area and volume, attached to an IFC object as an IfcElementQuantity.
+  article: digital/property-sets-and-quantities
+- term: Raft foundation
+  definition: A shallow foundation slab covering the whole footprint of a structure and carrying all its loads together.
+  article: design/foundation-types
+- term: Rational method
+  definition: A simple estimate of peak runoff from a small catchment as the product of a runoff coefficient, rainfall intensity and area.
+  article: design/drainage-and-suds
+- term: Reinforced concrete
+  definition: Concrete with embedded steel reinforcement that carries tension once the concrete has cracked.
+  article: design/reinforced-and-prestressed-concrete
+- term: RIBA Plan of Work
+  definition: The Royal Institute of British Architects' framework that divides a building project into stages 0 to 7.
+  article: construction/riba-plan-of-work
+- term: Second-generation Eurocodes
+  definition: The revised suite of Eurocodes now being published, such as BS EN 1990:2023, which coexists with the first generation during a transition period.
+  article: design/eurocodes-and-uk-national-annexes
+- term: Section classification
+  definition: The Eurocode 3 grouping of steel cross-sections into Classes 1 to 4 according to their susceptibility to local buckling.
+  article: design/structural-steel
+- term: Serviceability limit state
+  definition: A condition beyond which a structure no longer meets requirements for function, comfort or appearance in normal use.
+  article: design/limit-state-design
+  seeAlso:
+  - Ultimate limit state
+- term: Shaft friction
+  definition: The part of a pile's resistance provided by shear along its embedded length.
+  article: construction/piling-and-deep-foundations
+  seeAlso:
+  - End bearing
+- term: Spatial containment
+  definition: The IFC relationship, IfcRelContainedInSpatialStructure, that places an element in exactly one spatial structure element.
+  article: digital/ifc-spatial-hierarchy
+- term: Spatial structure
+  definition: The IFC tree of project, site, facilities and their parts that organises a model logically.
+  article: digital/ifc-spatial-hierarchy
+- term: Stage gate
+  definition: A decision point at the end of a project stage at which the client decides whether to proceed.
+  article: construction/riba-plan-of-work
+- term: STEP physical file
+  definition: The plain-text file format defined by ISO 10303-21, used for most IFC files.
+  article: digital/what-is-ifc
+- term: Strip foundation
+  definition: A continuous shallow foundation under a wall.
+  article: design/foundation-types
+- term: SuDS management train
+  definition: A sequence of SuDS components from source to outfall that progressively controls flow and improves water quality.
+  article: design/drainage-and-suds
+- term: Sustainable drainage systems
+  definition: Drainage that manages surface water close to where it falls, controlling quantity and quality and providing amenity and biodiversity.
+  article: design/drainage-and-suds
+- term: Target cost
+  definition: A contract pricing approach in which the contractor is paid cost plus fee and differences from an agreed target are shared.
+  article: construction/nec-contracts
+- term: Temporary works
+  definition: Engineered solutions that support or protect structures, plant, excavations or people during construction and are usually removed afterwards.
+  article: construction/temporary-works
+- term: Temporary works coordinator
+  definition: A person formally appointed by a contractor to make sure temporary works are properly designed, checked, built and used.
+  article: construction/temporary-works
+- term: Temporary works supervisor
+  definition: A person who supports the temporary works coordinator by supervising particular temporary works on site.
+  article: construction/temporary-works
+- term: Ultimate limit state
+  definition: A condition associated with collapse or other structural failure that endangers people or the structure.
+  article: design/limit-state-design
+  seeAlso:
+  - Serviceability limit state
+  - Partial factor
+- term: Undrained shear strength
+  definition: The shear strength of a fine-grained soil loaded too quickly for pore water to drain, written cu.
+  article: design/soil-mechanics-and-bearing-capacity
+- term: Utilisation
+  definition: The ratio of the design effect of actions to the design resistance; a value of 1.0 or less passes.
+  article: design/limit-state-design
+- term: Variable action
+  definition: An action whose size or position changes with time, such as imposed load, traffic, wind or snow.
+  article: design/loads-and-load-combinations
+- term: Whole-life carbon
+  definition: The total greenhouse gas emissions associated with an asset over its whole life, including embodied, operational and user carbon.
+  article: construction/whole-life-carbon-pas-2080
+- term: Working platform
+  definition: A prepared, designed surface that supports piling rigs and cranes safely during construction.
+  article: construction/piling-and-deep-foundations
+- term: Yield strength
+  definition: The stress at which steel begins to deform plastically, used as its basic design strength.
+  article: design/structural-steel

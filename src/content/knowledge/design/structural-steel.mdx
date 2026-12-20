@@ -1,0 +1,119 @@
+---
+title: Structural steel
+area: design
+order: 5
+definition: Structural steel design uses hot-rolled, welded or cold-formed steel members and connections whose strength, stiffness and ductility are checked against Eurocode 3 for each limit state, including local and member buckling.
+whyItMatters: Steel frames, bridges, gantries and temporary works are widespread in UK infrastructure, and steel's high strength makes slender members whose stability, rather than material strength, often governs the design.
+lastReviewed: 2026-12-20
+related:
+  - design/limit-state-design
+  - design/eurocodes-and-uk-national-annexes
+relatedTerms:
+  - Section classification
+  - Plastic modulus
+  - Lateral torsional buckling
+  - Yield strength
+  - Utilisation
+references:
+  - title: "BS EN 1993-1-1:2005+A1:2014 Eurocode 3. Design of steel structures. General rules and rules for buildings"
+    publisher: BSI
+    url: https://knowledge.bsigroup.com/products/eurocode-3-design-of-steel-structures-general-rules-and-rules-for-buildings
+  - title: "BS EN 1993-1-1:2022 Eurocode 3. Design of steel structures. General rules and rules for buildings"
+    publisher: BSI
+    url: https://knowledge.bsigroup.com/products/eurocode-3-design-of-steel-structures-general-rules-and-rules-for-buildings-1
+  - title: SteelConstruction.info
+    publisher: Steel Construction Institute and British Constructional Steelwork Association
+    url: https://www.steelconstruction.info/
+    note: Free online encyclopedia for UK steel construction.
+standards:
+  - id: BS EN 1993-1-1:2005+A1:2014
+    title: Eurocode 3. Design of steel structures. General rules and rules for buildings
+    url: https://knowledge.bsigroup.com/products/eurocode-3-design-of-steel-structures-general-rules-and-rules-for-buildings
+    status: revision-in-progress
+    note: First generation; BSI lists it as "Current, Under Review".
+  - id: BS EN 1993-1-1:2022
+    title: Eurocode 3. Design of steel structures. General rules and rules for buildings (second generation)
+    url: https://knowledge.bsigroup.com/products/eurocode-3-design-of-steel-structures-general-rules-and-rules-for-buildings-1
+    status: current
+    note: Published by BSI on 31 August 2023. Check the UK National Annex before use.
+---
+
+## Explanation
+
+Steel is strong, stiff and ductile. Its yield strength is many times that of concrete in compression, and it is equally strong in tension. Because members can be slim, steel design is as much about **stability** as about strength.
+
+### Steel grades
+
+Structural steel is specified by grade, for example S275 or S355. The number is the nominal minimum yield strength in N/mm² for thinner material, and the yield strength reduces as the thickness increases. Further letters describe toughness at low temperature (for example JR, J0, J2 or K2). Toughness matters for thick plates, welded details and bridges in cold conditions, where brittle fracture is a risk. Product standards define the chemistry and mechanical properties. Eurocode 3 and its UK National Annex set the values the designer uses.
+
+### Cross-section classification
+
+Thin plate elements in compression can buckle locally before the section reaches its full strength. Eurocode 3 sorts sections into four **classes** using the width-to-thickness ratios of their flanges and webs:
+
+- **Class 1** sections can form a plastic hinge with the rotation capacity needed for plastic global analysis;
+- **Class 2** sections can reach their plastic moment, but have limited rotation capacity;
+- **Class 3** sections can reach first yield at the extreme fibre, but local buckling prevents a full plastic moment;
+- **Class 4** sections buckle locally before yield and must be designed using reduced, "effective" properties.
+
+The class decides which section modulus to use: the **plastic modulus** *W*<sub>pl</sub> for Classes 1 and 2, the **elastic modulus** *W*<sub>el</sub> for Class 3, and an effective modulus for Class 4. Most standard UK universal beam and column sections in bending are Class 1 or 2, but always check, especially in higher grades and under axial compression.
+
+### Resistance of cross-sections
+
+For a section without holes or significant interaction, the basic resistances are:
+
+- tension, *N*<sub>pl,Rd</sub> = *A f*<sub>y</sub> / γ<sub>M0</sub>, with a separate check of the net section at bolt holes using γ<sub>M2</sub>;
+- bending, *M*<sub>c,Rd</sub> = *W f*<sub>y</sub> / γ<sub>M0</sub>;
+- shear, *V*<sub>pl,Rd</sub> = *A*<sub>v</sub> (*f*<sub>y</sub> / √3) / γ<sub>M0</sub>, where *A*<sub>v</sub> is the shear area (mainly the web for an I-section).
+
+Where shear is high, it reduces the bending resistance. Combined axial force and bending are checked with interaction rules.
+
+### Member buckling
+
+Member checks often govern.
+
+- **Flexural buckling** of columns and struts depends on slenderness, that is the effective length divided by the radius of gyration. A reduction factor χ is applied to the cross-section resistance. Buckling curves allow for the section shape and residual stresses from manufacture.
+- **Lateral torsional buckling (LTB)** affects beams bent about their major axis when the compression flange is not restrained. The beam twists and moves sideways. LTB resistance depends on the unrestrained length, the section's torsional and warping stiffness, the shape of the moment diagram and the point where the load is applied. Floor slabs, decking or bracing can provide restraint, but only if the connection to the flange is adequate.
+- **Combined buckling** of members carrying both compression and bending is checked with interaction equations.
+
+Eurocode 3 uses γ<sub>M1</sub> for these member checks. In the UK National Annex for buildings, γ<sub>M0</sub> and γ<sub>M1</sub> are both 1.0. Bridges have their own part and National Annex.
+
+### Connections and other limit states
+
+Bolted and welded connections are designed to BS EN 1993-1-8. Serviceability checks cover deflection and vibration, especially for footbridges and long-span floors. Fatigue is important for bridges, crane girders and any element under repeated stress cycles. Fire resistance is covered by BS EN 1993-1-2 and normally provided by protection or by specific design. Corrosion protection depends on the environment and the required life.
+
+### Second generation
+
+BS EN 1993-1-1:2022 has been published as part of the second-generation Eurocodes. It restructures some rules and expands others, but the principles described above are unchanged. Use one generation consistently, as set out in the project's design basis.
+
+## Worked example
+
+A restrained simply supported floor beam carries a design moment *M*<sub>Ed</sub> = 300 kNm and a design shear *V*<sub>Ed</sub> = 200 kN. The compression flange is fully restrained by the floor slab, so lateral torsional buckling does not govern.
+
+The section is assumed to be Class 1, with *W*<sub>pl,y</sub> = 1500 cm³ and shear area *A*<sub>v</sub> = 3000 mm². These values are assumed for illustration, so take real section properties from a manufacturer's tables. The steel is S355 with *f*<sub>y</sub> = 355 N/mm² (assumed valid for the flange thickness) and γ<sub>M0</sub> = 1.0.
+
+```text
+Bending resistance
+  Mc,Rd = Wpl fy / γM0
+        = 1500 × 10³ mm³ × 355 N/mm² / 1.0
+        = 532.5 × 10⁶ Nmm = 532.5 kNm
+
+  Utilisation = 300 / 532.5 = 0.563   → passes
+
+Shear resistance
+  Vpl,Rd = Av (fy / √3) / γM0
+         = 3000 × (355 / 1.732) / 1.0
+         = 614 900 N = 614.9 kN
+
+  VEd / Vpl,Rd = 200 / 614.9 = 0.33
+  This is below 0.5, so shear does not reduce the bending resistance.
+```
+
+The beam would still need checks for deflection, web bearing and buckling at the supports, the connections, and vibration if the floor is long-span.
+
+## Common mistakes
+
+- **Assuming full lateral restraint** when the slab or decking is not properly fixed to the compression flange, or during construction before the slab is cast.
+- **Ignoring the thickness reduction in yield strength** for thick flanges and plates.
+- **Using *W*<sub>pl</sub> for a Class 3 or Class 4 section.**
+- **Forgetting the net section** at bolt holes in tension members.
+- **Specifying steel grade without toughness quality**, which matters for thick welded details and bridges.

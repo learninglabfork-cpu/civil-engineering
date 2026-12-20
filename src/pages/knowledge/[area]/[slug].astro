@@ -2,7 +2,7 @@
 import type { GetStaticPaths } from 'astro';
 import { getCollection, getEntries, render, type CollectionEntry } from 'astro:content';
 import Base from '../../../layouts/Base.astro';
-import { areaLabel } from '../../../lib/knowledge.ts';
+import { areaLabel, termAnchor } from '../../../lib/knowledge.ts';
 import { href } from '../../../lib/paths.ts';
 
 export const getStaticPaths = (async () => {
@@ -66,7 +66,7 @@ const toc = headings.filter((h) => h.depth === 2);
       <section aria-labelledby="related-terms" class="mt-10">
         <h2 id="related-terms" class="section-title text-xl">Related terms</h2>
         <ul class="mt-3 flex flex-wrap gap-1.5">
-          {d.relatedTerms.map((t) => <li><a class="chip !text-sm" href={href(`/glossary/#${t.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`)}>{t}</a></li>)}
+          {d.relatedTerms.map((t) => <li><a class="chip !text-sm" href={href(`/glossary/#${termAnchor(t)}`)}>{t}</a></li>)}
         </ul>
         {
           related.length > 0 && (

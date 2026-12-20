@@ -1,0 +1,118 @@
+---
+title: Limit state design
+area: design
+order: 1
+definition: Limit state design checks that a structure stays safe and serviceable by comparing factored effects of actions with factored resistances for each condition beyond which the structure would no longer meet its requirements.
+whyItMatters: It is the basis of every Eurocode used in the UK, so almost every structural, geotechnical and bridge calculation a UK engineer signs off is framed as a set of limit state checks.
+lastReviewed: 2026-12-20
+related:
+  - design/loads-and-load-combinations
+  - design/eurocodes-and-uk-national-annexes
+  - design/structural-steel
+relatedTerms:
+  - Ultimate limit state
+  - Serviceability limit state
+  - Partial factor
+  - Characteristic value
+  - Design value
+  - Utilisation
+references:
+  - title: "BS EN 1990:2002+A1:2005 Eurocode. Basis of structural design"
+    publisher: BSI
+    url: https://knowledge.bsigroup.com/products/eurocode-basis-of-structural-design
+    note: Product page only; the standard itself is a paid publication.
+  - title: "BS EN 1990:2023 Eurocode. Basis of structural and geotechnical design"
+    publisher: BSI
+    url: https://knowledge.bsigroup.com/products/eurocode-basis-of-structural-and-geotechnical-design
+  - title: Eurocodes portal
+    publisher: European Commission Joint Research Centre
+    url: https://eurocodes.jrc.ec.europa.eu/
+standards:
+  - id: BS EN 1990:2002+A1:2005
+    title: Eurocode. Basis of structural design
+    url: https://knowledge.bsigroup.com/products/eurocode-basis-of-structural-design
+    status: revision-in-progress
+    note: Listed by BSI as "Current, Under Review". Its second-generation successor has been published; both are available during the transition.
+  - id: BS EN 1990:2023
+    title: Eurocode. Basis of structural and geotechnical design
+    url: https://knowledge.bsigroup.com/products/eurocode-basis-of-structural-and-geotechnical-design
+    status: current
+    note: Second-generation Eurocode, published 31 August 2023. Check the status of its UK National Annex and your client's requirements before using it on a project.
+---
+
+## Explanation
+
+A **limit state** is a condition beyond which a structure, or part of it, no longer satisfies the requirement it was designed for. Limit state design asks the designer to identify the limit states that matter for a given structure and to show, with suitable margins, that none of them will be reached during the design working life.
+
+The Eurocodes group limit states into two families.
+
+**Ultimate limit states (ULS)** concern the safety of people and the structure. They include loss of equilibrium (overturning or uplift of a rigid body), failure of a section or member by rupture, crushing or excessive deformation (often abbreviated STR), failure or excessive deformation of the ground (GEO), and failure caused by fatigue. Hydraulic heave and buoyancy (UPL and HYD) are added for geotechnical work.
+
+**Serviceability limit states (SLS)** concern function, comfort and appearance in normal use. Typical SLS checks are deflection, vibration, crack width in concrete and settlement of foundations. Exceeding an SLS is not usually dangerous, but it can make a building unusable, damage finishes or shorten the life of a bridge deck.
+
+### The basic inequality
+
+Every ULS check can be written as a single comparison:
+
+> design effect of actions ≤ design resistance
+
+or, in Eurocode notation, *E*<sub>d</sub> ≤ *R*<sub>d</sub>. The ratio *E*<sub>d</sub> / *R*<sub>d</sub> is the **utilisation**. A value up to 1.0 passes.
+
+Both sides are built from **characteristic values**: loads and material strengths that have a defined, small probability of being exceeded (for actions) or not reached (for materials). Characteristic values are then turned into **design values** using **partial factors**:
+
+- on the action side, characteristic loads are multiplied by factors γ<sub>F</sub> (for example γ<sub>G</sub> for permanent actions and γ<sub>Q</sub> for variable actions);
+- on the resistance side, characteristic material strengths are divided by factors γ<sub>M</sub> (for example γ<sub>c</sub> for concrete, γ<sub>s</sub> for reinforcement and γ<sub>M0</sub> for steel cross-sections).
+
+The partial factors cover uncertainty in the loads, in the material properties, in the calculation model and in construction tolerances. They are deliberately split between the two sides so that each source of uncertainty is dealt with where it arises. The values to use in the UK are those in the relevant UK National Annex, not necessarily the "recommended values" printed in the body of each Eurocode.
+
+At SLS, partial factors are normally 1.0. Instead, the designer chooses the right **combination** of loads (characteristic, frequent or quasi-permanent) for the effect being checked, then compares the result with a limit such as a span/deflection ratio or a crack width.
+
+### Why not permissible stress?
+
+Before the limit state approach, UK practice (for example in older British Standards for steel and timber) used permissible stresses: working loads were compared with a single reduced stress. That single factor could not tell a well-understood dead load from an uncertain live load, nor brittle failure from ductile yielding. Limit state design separates those effects. It also makes the designer think explicitly about each way the structure could fail, which encourages a clearer design basis.
+
+Some older and specialist documents still use permissible stress methods. Temporary works design, for example, has historically used permissible stress in parts of BS 5975. You will meet both approaches in practice and should never mix factors from one with checks from the other.
+
+### Design situations
+
+Limit states are checked for each **design situation**: persistent (normal use), transient (for example during construction or repair), accidental (impact, fire, explosion) and seismic. The combination of actions and the partial factors differ between situations, so a bridge may pass in service but govern during a construction stage when it is only partly built.
+
+### Second-generation Eurocodes
+
+A second generation of Eurocodes is being published. BS EN 1990:2023 brings geotechnical design within the basis of design and restructures some of the content, but it keeps the limit state framework. The first-generation BS EN 1990 remains available during the transition, so check which generation your project's design basis specifies.
+
+## Worked example
+
+A steel tie in a roof truss carries a characteristic permanent tension of 100 kN and a characteristic variable tension of 60 kN. The tie is a flat bar of gross area 1000 mm² in S355 steel (*f*<sub>y</sub> = 355 N/mm²), with no holes. Check the ULS tension resistance and the SLS elongation over its 3 m length.
+
+The partial factors used are γ<sub>G</sub> = 1.35, γ<sub>Q</sub> = 1.5 and γ<sub>M0</sub> = 1.0. They are used here for illustration; confirm the values in the UK National Annexes for your design.
+
+```text
+ULS design tension
+  NEd = 1.35 × 100 + 1.5 × 60
+      = 135 + 90
+      = 225 kN
+
+ULS design resistance (gross section yielding)
+  Npl,Rd = A × fy / γM0
+         = 1000 mm² × 355 N/mm² / 1.0
+         = 355 000 N = 355 kN
+
+Utilisation
+  NEd / Npl,Rd = 225 / 355 = 0.63   → passes (≤ 1.0)
+
+SLS elongation under characteristic load (100 + 60 = 160 kN)
+  δ = N L / (E A)
+    = 160 000 N × 3000 mm / (210 000 N/mm² × 1000 mm²)
+    = 2.29 mm
+```
+
+The ULS check uses factored loads against factored resistance. The SLS check uses unfactored loads, because it predicts behaviour in normal use. Whether 2.29 mm is acceptable depends on the connections and the cladding, not on a code-wide limit.
+
+## Common mistakes
+
+- **Using recommended values instead of the UK National Annex.** The body of each Eurocode often gives "recommended" partial factors. The UK values are set in the National Annex and can differ.
+- **Applying ULS factors to SLS checks.** Deflection and crack width are calculated with SLS combinations, normally with partial factors of 1.0.
+- **Forgetting transient situations.** Construction stages, temporary propping and lifting often govern, especially for bridges and precast work.
+- **Mixing methods.** Do not combine permissible stress allowable values with Eurocode partial factors in one check.
+- **Treating utilisation of 1.0 as a target.** A utilisation close to 1.0 leaves no room for later changes in loading or for errors elsewhere in the calculation chain. Use judgement.

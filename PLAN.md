@@ -1,6 +1,6 @@
 # Build plan: UK Civil Engineering Hub
 
-Status: **awaiting approval**. Nothing is built yet. See `SOURCES.md` for the source research.
+Status: **approved with defaults on 20 December 2026 and built**. Decision 1: OGL publisher summaries only. Decision 2: minimal Transport Scotland adapter. Decision 3: GitHub Pages via Actions. See `README.md` for how to run it and `SOURCES.md` for the source research.
 
 ## Sitemap
 

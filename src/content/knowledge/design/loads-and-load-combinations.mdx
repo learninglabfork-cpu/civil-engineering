@@ -1,0 +1,126 @@
+---
+title: Loads and load combinations
+area: design
+order: 2
+definition: Loads, called actions in the Eurocodes, are the forces and imposed deformations a structure must resist, and load combinations are the rules for adding them together with partial and combination factors to find the worst credible effect.
+whyItMatters: Most design errors that matter start with the wrong load or the wrong combination, so a clear, traceable load take-down is the foundation of every member check that follows.
+lastReviewed: 2026-12-20
+related:
+  - design/limit-state-design
+  - design/eurocodes-and-uk-national-annexes
+relatedTerms:
+  - Permanent action
+  - Variable action
+  - Combination factor
+  - Load take-down
+  - Ultimate limit state
+  - Serviceability limit state
+references:
+  - title: "BS EN 1990:2002+A1:2005 Eurocode. Basis of structural design"
+    publisher: BSI
+    url: https://knowledge.bsigroup.com/products/eurocode-basis-of-structural-design
+  - title: "BS EN 1991-1-1:2002 Eurocode 1. Actions on structures. General actions. Densities, self-weight, imposed loads for buildings"
+    publisher: BSI
+    url: https://knowledge.bsigroup.com/products/eurocode-1-actions-on-structures-general-actions-densities-self-weight-imposed-loads-for-buildings
+  - title: Eurocodes portal
+    publisher: European Commission Joint Research Centre
+    url: https://eurocodes.jrc.ec.europa.eu/
+standards:
+  - id: BS EN 1990:2002+A1:2005
+    title: Eurocode. Basis of structural design
+    url: https://knowledge.bsigroup.com/products/eurocode-basis-of-structural-design
+    status: revision-in-progress
+    note: BSI lists it as "Current, Under Review". BS EN 1990:2023 has been published as its successor.
+  - id: BS EN 1991-1-1:2002
+    title: Eurocode 1. Actions on structures. General actions
+    url: https://knowledge.bsigroup.com/products/eurocode-1-actions-on-structures-general-actions-densities-self-weight-imposed-loads-for-buildings
+    status: revision-in-progress
+    note: BSI lists it as "Current, Under Review" while the second-generation Eurocode 1 parts are prepared.
+---
+
+## Explanation
+
+Eurocodes call loads **actions**. An action may be a force (self-weight, traffic, wind), an imposed deformation (temperature change, settlement) or an acceleration (earthquake). Actions are classified by how they vary with time, because that decides how they are combined.
+
+- **Permanent actions (G)** act throughout the design life with little variation: self-weight of the structure, finishes, fixed equipment, earth pressure from retained ground and prestress.
+- **Variable actions (Q)** change in size or position: imposed floor loads, traffic, snow, wind and thermal actions.
+- **Accidental actions (A)** are short, unlikely and severe: vehicle impact, explosion, fire.
+
+Each action is described by a **characteristic value**, taken from the relevant part of Eurocode 1 (BS EN 1991) and its UK National Annex, or from a client's own requirements. For example, imposed floor loads depend on the use category of the floor (domestic, office, assembly, storage) and are given as both a uniformly distributed load and a concentrated load.
+
+### Load take-down
+
+A **load take-down** traces actions from where they are applied to where they reach the ground. Roof and floor loads, in kN/m², are converted to line loads on beams (kN/m) by multiplying by the width of floor each beam supports. Beam reactions then become point loads on columns, and column loads accumulate floor by floor to the foundations. Keeping the permanent and variable parts separate through the take-down is essential, because they receive different factors.
+
+### Combining actions
+
+It would be unrealistic to assume every variable action reaches its characteristic value at the same moment. Combination factors, written ψ (psi), reduce the **accompanying** variable actions. The largest, or **leading**, variable action takes its full characteristic value. Each other variable action is then multiplied by its ψ factor.
+
+- ψ<sub>0</sub> gives the **combination value**, used for accompanying actions at ULS and in the characteristic SLS combination.
+- ψ<sub>1</sub> gives the **frequent value**, used for frequent SLS combinations and accidental situations.
+- ψ<sub>2</sub> gives the **quasi-permanent value**, used for long-term effects such as creep and the deflection that affects finishes.
+
+If you are not sure which variable action leads, try each one as leading in turn and take the worst result.
+
+### ULS combinations for persistent situations
+
+BS EN 1990 gives Expression 6.10 for the fundamental combination. It also allows the less favourable of two alternative expressions, 6.10a and 6.10b, depending on the National Annex. In 6.10a the permanent actions take the full factor and every variable action is reduced by ψ<sub>0</sub>. In 6.10b the permanent action factor is reduced by a factor ξ (xi) and the leading variable action takes its full factor.
+
+For buildings, the UK National Annex permits either approach. Using 6.10a and 6.10b usually gives slightly lower design loads than 6.10, because it recognises that a very high permanent load and a very high variable load are unlikely to coincide. Many UK designers still use 6.10 for its simplicity, accepting a small conservatism.
+
+Where a permanent action is **favourable**, such as self-weight resisting uplift or overturning, it takes a lower factor (normally 1.0 at STR, and lower still for equilibrium checks), and favourable variable actions are ignored.
+
+### SLS combinations
+
+Serviceability checks use partial factors of 1.0 and one of three combinations:
+
+- **characteristic**, for irreversible effects such as damage to partitions;
+- **frequent**, for reversible effects such as vibration or temporary deflection;
+- **quasi-permanent**, for long-term effects such as creep deflection and crack width in reinforced concrete.
+
+### Bridges and other structures
+
+Highway and railway bridges use the traffic models in BS EN 1991-2 with their own combination rules and factors in Annex A2 of BS EN 1990 and its UK National Annex. National Highways and Network Rail also set requirements of their own, through the Design Manual for Roads and Bridges and Network Rail standards. Always confirm which documents the client's technical approval process requires.
+
+## Worked example
+
+An office floor beam spans 6 m, simply supported, with beams at 3 m centres. The characteristic floor loads are a permanent load of 5 kN/m² and an imposed load of 3 kN/m².
+
+The office use category gives ψ<sub>0</sub> = 0.7 and ψ<sub>2</sub> = 0.3. The factors used here are γ<sub>G</sub> = 1.35, γ<sub>Q</sub> = 1.5 and ξ = 0.925. They are shown for illustration; confirm all values in the UK National Annex for your project.
+
+```text
+Line loads on the beam (3 m loaded width)
+  Gk = 5 kN/m² × 3 m = 15 kN/m
+  Qk = 3 kN/m² × 3 m =  9 kN/m
+
+ULS, Expression 6.10
+  w = 1.35 × 15 + 1.5 × 9 = 20.25 + 13.50 = 33.75 kN/m
+
+ULS, Expression 6.10a
+  w = 1.35 × 15 + 1.5 × 0.7 × 9 = 20.25 + 9.45 = 29.70 kN/m
+
+ULS, Expression 6.10b
+  w = 0.925 × 1.35 × 15 + 1.5 × 9 = 18.73 + 13.50 = 32.23 kN/m
+
+Governing of 6.10a and 6.10b: 6.10b, 32.23 kN/m
+
+Design bending moment, simply supported: M = w L² / 8
+  6.10b:  MEd = 32.23 × 6² / 8 = 145.0 kNm
+  6.10:   MEd = 33.75 × 6² / 8 = 151.9 kNm
+
+SLS, characteristic combination
+  w = 15 + 9 = 24 kN/m
+
+SLS, quasi-permanent combination
+  w = 15 + 0.3 × 9 = 17.7 kN/m
+```
+
+Using 6.10a and 6.10b saves about 4.5% on the design moment here. The quasi-permanent load is the one to use for long-term deflection of a concrete beam.
+
+## Common mistakes
+
+- **Losing the G/Q split** in the take-down, then factoring everything by 1.5 "to be safe". That gives a wrong result for favourable actions and for SLS.
+- **Using the wrong use category** for imposed loads, for example office values for a plant room or archive store.
+- **Applying ψ to the leading action.** The leading variable action always takes its full characteristic value at ULS.
+- **Ignoring favourable permanent actions** when checking uplift, sliding or overturning, where a high factor on self-weight would be unsafe.
+- **Forgetting construction loads**, such as wet concrete, stacked materials and plant, which can govern transient design situations.

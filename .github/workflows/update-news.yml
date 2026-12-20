@@ -1,0 +1,58 @@
+# Fetches news once a day, commits any changes to the data files and redeploys.
+# A source that fails keeps its last good data; the run fails only if every source fails.
+name: Update news
+
+on:
+  schedule:
+    - cron: '23 5 * * *' # 05:23 UTC daily
+  workflow_dispatch:
+    inputs:
+      full:
+        description: 'Refetch the full 12 months from every source'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: update-news
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    outputs:
+      changed: ${{ steps.commit.outputs.changed }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Fetch news
+        run: npm run fetch-news -- ${{ inputs.full && '--full' || '' }}
+      - name: Unit tests
+        run: npm test
+      - name: Commit changes
+        id: commit
+        run: |
+          git add src/data/news data/raw
+          if git diff --cached --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "No news changes."
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Update news data ($(date -u +%Y-%m-%d))"
+            git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+  deploy:
+    needs: fetch
+    if: needs.fetch.outputs.changed == 'true'
+    uses: ./.github/workflows/deploy.yml

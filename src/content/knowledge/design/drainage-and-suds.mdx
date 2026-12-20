@@ -1,0 +1,135 @@
+---
+title: Drainage and SuDS
+area: design
+order: 8
+definition: Drainage design collects and conveys surface water and foul water away from developments and infrastructure, and sustainable drainage systems (SuDS) manage surface water close to where it falls by controlling its quantity, improving its quality and adding amenity and biodiversity.
+whyItMatters: Surface water flooding and pollution from runoff are growing risks as rainfall intensifies, and SuDS are now required or expected by policy and law across the UK nations in different ways.
+lastReviewed: 2026-12-20
+related:
+  - design/loads-and-load-combinations
+  - construction/whole-life-carbon-pas-2080
+relatedTerms:
+  - Sustainable drainage systems
+  - Rational method
+  - Greenfield runoff rate
+  - Attenuation
+  - SuDS management train
+  - Climate change allowance
+references:
+  - title: National standards for sustainable drainage systems
+    publisher: GOV.UK (Department for Environment, Food & Rural Affairs)
+    url: https://www.gov.uk/government/publications/national-standards-for-sustainable-drainage-systems
+    note: Non-statutory national standards for SuDS in England.
+  - title: Flood and Water Management Act 2010, Schedule 3
+    publisher: legislation.gov.uk
+    url: https://www.legislation.gov.uk/ukpga/2010/29/schedule/3
+  - title: The Flood and Water Management Act 2010 (Commencement No. 2) (Wales) Order 2018
+    publisher: legislation.gov.uk
+    url: https://www.legislation.gov.uk/wsi/2018/557/contents/made
+  - title: The SuDS Manual
+    publisher: Susdrain (CIRIA)
+    url: https://www.susdrain.org/resources/SuDS_Manual.html
+standards:
+  - id: FWMA 2010 Schedule 3
+    title: Sustainable drainage
+    url: https://www.legislation.gov.uk/ukpga/2010/29/schedule/3
+    status: current
+    note: Brought into force in Wales from 7 January 2019 by SI 2018/557. Check legislation.gov.uk for the position in England.
+---
+
+## Explanation
+
+Drainage design deals with two different flows.
+
+- **Foul water** is wastewater from toilets, kitchens and industrial processes. It goes to a sewage treatment works, usually through public sewers operated by a water and sewerage company.
+- **Surface water** is rainfall running off roofs, roads and other surfaces. Historically it was piped away as fast as possible, either to a watercourse or to a combined sewer that also carries foul flows.
+
+Fast piped drainage causes problems. It raises flood peaks downstream, overloads combined sewers so that diluted sewage spills from overflows into rivers, and carries pollutants such as oil, metals and sediment straight into watercourses. Climate projections suggest more intense rainfall, so these problems are getting worse.
+
+### What SuDS do
+
+**Sustainable drainage systems (SuDS)** manage surface water in ways that mimic natural drainage. The widely used "four pillars" are:
+
+1. **water quantity:** control the rate and volume of runoff to reduce flood risk;
+2. **water quality:** remove pollutants by settlement, filtration and biological processes;
+3. **amenity:** create attractive, useful spaces;
+4. **biodiversity:** support habitats for wildlife.
+
+SuDS components include green roofs, rainwater harvesting, permeable paving, filter strips, swales, filter drains, bioretention areas (rain gardens), detention basins, ponds and wetlands. Below-ground tanks and oversized pipes can also attenuate flow, but they provide little quality, amenity or biodiversity benefit.
+
+### The management train
+
+Good SuDS design uses a **management train**: a sequence of components from source to outfall. Rain is first managed where it falls (green roofs, permeable paving, water butts). Runoff is then conveyed slowly in swales and filter drains, and finally attenuated in basins or ponds before it is discharged at a controlled rate. Each stage removes some pollutants and reduces peaks. The order of preference for where runoff goes is normally: back into the ground (infiltration) where conditions allow, then to a surface water body, then to a surface water sewer, and only as a last resort to a combined sewer.
+
+<figure class="diagram">
+<svg viewBox="0 0 560 140" role="img" aria-labelledby="sd-t sd-d">
+<title id="sd-t">SuDS management train</title>
+<desc id="sd-d">A left-to-right chain of four boxes: source control, conveyance, site control and outfall at a controlled rate, joined by arrows.</desc>
+<g fill="none" stroke="currentColor" stroke-width="1.5">
+<rect x="10" y="40" width="110" height="56"/><rect x="155" y="40" width="110" height="56"/><rect x="300" y="40" width="110" height="56"/><rect x="445" y="40" width="105" height="56" stroke="var(--color-accent)"/>
+<path d="M120 68 H150 M143 62 l7 6 -7 6 M265 68 H295 M288 62 l7 6 -7 6 M410 68 H440 M433 62 l7 6 -7 6"/>
+</g>
+<g font-size="12" fill="currentColor" text-anchor="middle">
+<text x="65" y="62">Source control</text><text x="65" y="80" font-size="10">green roof, paving</text>
+<text x="210" y="62">Conveyance</text><text x="210" y="80" font-size="10">swale, filter drain</text>
+<text x="355" y="62">Site control</text><text x="355" y="80" font-size="10">basin, pond</text>
+<text x="497" y="62">Outfall</text><text x="497" y="80" font-size="10">controlled rate</text>
+</g>
+</svg>
+<figcaption>A SuDS management train treats and slows water in stages before it leaves the site.</figcaption>
+</figure>
+
+### Policy and law in the UK nations
+
+The rules differ by nation.
+
+- **Wales.** Schedule 3 to the Flood and Water Management Act 2010 was brought into force in Wales from 7 January 2019. New developments above a threshold need SuDS approval from a SuDS Approving Body before construction can start, and must meet statutory standards.
+- **England.** The government published non-statutory national standards for sustainable drainage systems on GOV.UK in June 2025, and the planning system expects SuDS on major developments. Check legislation.gov.uk and GOV.UK for the current position on Schedule 3 in England.
+- **Scotland and Northern Ireland** have their own regimes, through their planning systems, environmental regulators and water utilities. Check with the relevant authorities.
+
+The SuDS Manual, published by CIRIA, is the main UK technical guide to the design of SuDS components.
+
+### Sizing basics
+
+Two quantities drive surface water design:
+
+- the **peak flow rate**, used to size pipes and channels; for small catchments this is often estimated with the **rational method**, *Q* = *C i A*, where *C* is a runoff coefficient, *i* the rainfall intensity for a storm duration equal to the time of concentration, and *A* the catchment area;
+- the **storage volume**, needed to hold back runoff so that discharge does not exceed an agreed limit, often the **greenfield runoff rate**.
+
+Design rainfall comes from UK rainfall data with an uplift for climate change. Allowances are published by the Environment Agency and the devolved agencies. More detailed methods and software are used for larger or complex networks.
+
+## Worked example
+
+A 0.5 ha car park with impermeable surfacing (runoff coefficient *C* = 0.9) drains to a single outfall. Use a design rainfall intensity of 50 mm/h for the peak flow.
+
+With *i* in mm/h and *A* in hectares, the rational method gives *Q* in litres per second as *Q* = 2.78 *C i A*.
+
+```text
+Peak runoff (rational method)
+  Q = 2.78 × C × i × A
+    = 2.78 × 0.9 × 50 × 0.5
+    = 62.55 l/s
+```
+
+The outfall is limited to 5 l/s. Estimate the storage needed for a 60-minute storm with a total depth of 30 mm (a simple first estimate; real design tests a range of storm durations):
+
+```text
+Runoff volume
+  V_in  = C × A × depth = 0.9 × 5000 m² × 0.030 m = 135 m³
+
+Volume discharged in 60 minutes at 5 l/s
+  V_out = 0.005 m³/s × 3600 s = 18 m³
+
+Storage required (approximately)
+  V_store ≈ 135 − 18 = 117 m³
+```
+
+The critical storm for storage is usually longer than the one that gives the peak flow. Software tests many durations to find the worst case. The intensities and depths here are for illustration only.
+
+## Common mistakes
+
+- **Designing SuDS as an afterthought**, once the layout is fixed, leaving only tanks and pipes.
+- **Assuming infiltration works** without testing the soil, checking groundwater levels and considering contamination.
+- **Leaving out the climate change allowance**, or applying the wrong one for the design life.
+- **Not planning for maintenance and adoption.** Unmaintained SuDS lose capacity and treatment performance.
+- **Mixing up units** in the rational method. The 2.78 constant applies only with mm/h and hectares to give l/s.

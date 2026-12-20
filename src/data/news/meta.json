@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T10:03:51.914Z",
+  "lastUpdated": "2026-12-20T11:06:04.036Z",
   "sources": {
     "welsh-government": {
       "name": "Welsh Government",
@@ -40,6 +40,38 @@
       "lastError": null,
       "fetched": 10,
       "kept": 1
+    },
+    "govuk": {
+      "name": "GOV.UK",
+      "lastAttempt": "2026-12-20T11:06:04.036Z",
+      "lastSuccess": "2026-12-20T11:06:04.036Z",
+      "lastError": null,
+      "fetched": 252,
+      "kept": 874
+    },
+    "legislation": {
+      "name": "legislation.gov.uk",
+      "lastAttempt": "2026-12-20T11:06:04.036Z",
+      "lastSuccess": "2026-12-20T11:06:04.036Z",
+      "lastError": null,
+      "fetched": 2,
+      "kept": 54
+    },
+    "parliament-bills": {
+      "name": "UK Parliament Bills",
+      "lastAttempt": "2026-12-20T11:06:04.036Z",
+      "lastSuccess": "2026-12-20T11:06:04.036Z",
+      "lastError": null,
+      "fetched": 35,
+      "kept": 36
+    },
+    "transport-scotland": {
+      "name": "Transport Scotland",
+      "lastAttempt": "2026-12-20T11:06:04.036Z",
+      "lastSuccess": "2026-12-20T11:06:04.036Z",
+      "lastError": null,
+      "fetched": 3,
+      "kept": 25
     }
   }
 }
