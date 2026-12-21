@@ -1,6 +1,70 @@
 {
-  "lastSuccess": "2026-12-20T11:06:04.036Z",
+  "lastSuccess": "2026-12-21T13:17:38.075Z",
   "items": [
+    {
+      "sourceId": "parliament-bills",
+      "sourceName": "UK Parliament",
+      "title": "Highways (Financing) Bill: 2nd reading (Lords)",
+      "url": "https://bills.parliament.uk/bills/4290",
+      "description": null,
+      "published": "2026-12-21T13:08:26.000Z",
+      "updated": null,
+      "licence": "title-only",
+      "hints": {
+        "orgs": [
+          "parliament-bills"
+        ],
+        "docType": "bill"
+      }
+    },
+    {
+      "sourceId": "parliament-bills",
+      "sourceName": "UK Parliament",
+      "title": "Resale of Tickets Bill [HL]: 2nd reading (Lords)",
+      "url": "https://bills.parliament.uk/bills/4346",
+      "description": null,
+      "published": "2026-12-21T12:31:21.000Z",
+      "updated": null,
+      "licence": "title-only",
+      "hints": {
+        "orgs": [
+          "parliament-bills"
+        ],
+        "docType": "bill"
+      }
+    },
+    {
+      "sourceId": "parliament-bills",
+      "sourceName": "UK Parliament",
+      "title": "Civil Aviation (Consumer Protection and Regulatory Reform) Bill [HL]: Consideration of Commons amendments and / or reasons (Lords)",
+      "url": "https://bills.parliament.uk/bills/4125",
+      "description": null,
+      "published": "2026-12-21T11:42:35.000Z",
+      "updated": null,
+      "licence": "title-only",
+      "hints": {
+        "orgs": [
+          "parliament-bills"
+        ],
+        "docType": "bill"
+      }
+    },
+    {
+      "sourceId": "parliament-bills",
+      "sourceName": "UK Parliament",
+      "title": "Representation of the People Bill: Report stage (Lords)",
+      "url": "https://bills.parliament.uk/bills/4080",
+      "description": null,
+      "published": "2026-12-21T10:59:04.000Z",
+      "updated": null,
+      "licence": "title-only",
+      "hints": {
+        "orgs": [
+          "parliament-bills"
+        ],
+        "docType": "bill"
+      }
+    },
     {
       "sourceId": "parliament-bills",
       "sourceName": "UK Parliament",
@@ -24,22 +88,6 @@
       "url": "https://bills.parliament.uk/bills/4331",
       "description": null,
       "published": "2026-12-18T12:03:12.000Z",
-      "updated": null,
-      "licence": "title-only",
-      "hints": {
-        "orgs": [
-          "parliament-bills"
-        ],
-        "docType": "bill"
-      }
-    },
-    {
-      "sourceId": "parliament-bills",
-      "sourceName": "UK Parliament",
-      "title": "Civil Aviation (Consumer Protection and Regulatory Reform) Bill [HL]: Consideration of Commons amendments and / or reasons (Lords)",
-      "url": "https://bills.parliament.uk/bills/4125",
-      "description": null,
-      "published": "2026-12-18T11:46:52.000Z",
       "updated": null,
       "licence": "title-only",
       "hints": {
@@ -120,22 +168,6 @@
       "url": "https://bills.parliament.uk/bills/4316",
       "description": null,
       "published": "2026-12-17T18:59:31.000Z",
-      "updated": null,
-      "licence": "title-only",
-      "hints": {
-        "orgs": [
-          "parliament-bills"
-        ],
-        "docType": "bill"
-      }
-    },
-    {
-      "sourceId": "parliament-bills",
-      "sourceName": "UK Parliament",
-      "title": "Representation of the People Bill: Report stage (Lords)",
-      "url": "https://bills.parliament.uk/bills/4080",
-      "description": null,
-      "published": "2026-12-17T17:10:44.000Z",
       "updated": null,
       "licence": "title-only",
       "hints": {
@@ -276,42 +308,10 @@
     {
       "sourceId": "parliament-bills",
       "sourceName": "UK Parliament",
-      "title": "Highways (Financing) Bill: 2nd reading (Lords)",
-      "url": "https://bills.parliament.uk/bills/4290",
-      "description": null,
-      "published": "2026-12-17T09:24:39.000Z",
-      "updated": null,
-      "licence": "title-only",
-      "hints": {
-        "orgs": [
-          "parliament-bills"
-        ],
-        "docType": "bill"
-      }
-    },
-    {
-      "sourceId": "parliament-bills",
-      "sourceName": "UK Parliament",
       "title": "Public Office (Accountability) Bill: 3rd reading (Lords)",
       "url": "https://bills.parliament.uk/bills/4019",
       "description": null,
       "published": "2026-12-17T09:19:37.000Z",
-      "updated": null,
-      "licence": "title-only",
-      "hints": {
-        "orgs": [
-          "parliament-bills"
-        ],
-        "docType": "bill"
-      }
-    },
-    {
-      "sourceId": "parliament-bills",
-      "sourceName": "UK Parliament",
-      "title": "Resale of Tickets Bill [HL]: 2nd reading (Lords)",
-      "url": "https://bills.parliament.uk/bills/4346",
-      "description": null,
-      "published": "2026-12-17T09:16:50.000Z",
       "updated": null,
       "licence": "title-only",
       "hints": {

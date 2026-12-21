@@ -1,6 +1,21 @@
 {
-  "lastSuccess": "2026-12-20T10:03:51.914Z",
+  "lastSuccess": "2026-12-21T13:17:38.075Z",
   "items": [
+    {
+      "sourceId": "network-rail",
+      "sourceName": "Network Rail",
+      "title": "Level crossing reopens after community engagement and safety assessment",
+      "url": "https://www.networkrailmediacentre.co.uk/news/three-near-misses-in-20-days-prompt-emergency-closure-of-level-crossing",
+      "description": null,
+      "published": "2026-12-21T12:42:00.000Z",
+      "updated": null,
+      "licence": "title-only",
+      "hints": {
+        "orgs": [
+          "network-rail"
+        ]
+      }
+    },
     {
       "sourceId": "network-rail",
       "sourceName": "Network Rail",

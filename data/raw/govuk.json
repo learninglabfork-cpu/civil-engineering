@@ -1,13 +1,178 @@
 {
-  "lastSuccess": "2026-12-20T11:06:04.036Z",
+  "lastSuccess": "2026-12-21T13:17:38.075Z",
   "items": [
     {
       "sourceId": "govuk",
+      "sourceName": "Department for Transport",
+      "title": "HGV conspicuity marking rules",
+      "url": "https://www.gov.uk/government/publications/conspicuity-marking-requirements-on-goods-vehicles",
+      "description": "How to follow the rules about the conspicuity markings that must be fitted to all HGVs.",
+      "published": "2026-12-21T12:15:48.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "department-for-transport",
+          "driver-and-vehicle-standards-agency"
+        ],
+        "docType": "guidance"
+      }
+    },
+    {
+      "sourceId": "govuk",
+      "sourceName": "Department for Environment, Food & Rural Affairs",
+      "title": "Fisheries: consultations between the UK and the EU for 2027",
+      "url": "https://www.gov.uk/government/publications/fisheries-consultations-between-the-uk-and-the-eu-for-2027",
+      "description": "Written records of annual fisheries consultations between the UK and the EU.",
+      "published": "2026-12-21T12:00:02.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "department-for-environment-food-rural-affairs"
+        ],
+        "docType": "decision"
+      }
+    },
+    {
+      "sourceId": "govuk",
       "sourceName": "Environment Agency",
-      "title": "River Thames: current river conditions",
-      "url": "https://www.gov.uk/guidance/river-thames-current-river-conditions",
-      "description": "The current conditions affecting boaters on the River Thames and what the warnings mean.",
-      "published": "2026-12-20T11:01:06.000Z",
+      "title": "Environment Agency charges consultation: Water resources charges",
+      "url": "https://www.gov.uk/government/consultations/environment-agency-charges-consultation-water-resources-charges",
+      "description": "We want your views to help us understand the impacts and benefits of our proposed charges for water resources.",
+      "published": "2026-12-21T12:00:02.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "environment-agency"
+        ],
+        "docType": "open_consultation"
+      }
+    },
+    {
+      "sourceId": "govuk",
+      "sourceName": "Department for Environment, Food & Rural Affairs",
+      "title": "Avian influenza (bird flu) and Newcastle disease compartment scheme: approved flock farms and hatcheries",
+      "url": "https://www.gov.uk/government/publications/avian-influenza-bird-flu-and-newcastle-disease-compartment-scheme-approved-flock-farms-and-hatcheries",
+      "description": "Find out which premises are approved to Great Britain standards in the compartmentalisation scheme and get their approval numbers.",
+      "published": "2026-12-21T11:38:44.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "department-for-environment-food-rural-affairs",
+          "animal-and-plant-health-agency"
+        ],
+        "docType": "guidance"
+      }
+    },
+    {
+      "sourceId": "govuk",
+      "sourceName": "Department for Environment, Food & Rural Affairs",
+      "title": "Local nature recovery strategies: areas and responsible authorities",
+      "url": "https://www.gov.uk/government/publications/local-nature-recovery-strategies-areas-and-responsible-authorities",
+      "description": "Map showing the local nature recovery strategy (LNRS) areas in England and the responsible authority who will lead the preparation of each strategy.",
+      "published": "2026-12-21T11:35:37.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "department-for-environment-food-rural-affairs"
+        ],
+        "docType": "guidance"
+      }
+    },
+    {
+      "sourceId": "govuk",
+      "sourceName": "Department for Environment, Food & Rural Affairs",
+      "title": "Environment Secretary hails British farmers and food producers at the “heart of Christmas”",
+      "url": "https://www.gov.uk/government/news/environment-secretary-hails-british-farmers-and-food-producers-at-the-heart-of-christmas",
+      "description": "Dame Angela Eagle pays tribute to the 4 million people working in food and farming who put Christmas dinner on our tables every year",
+      "published": "2026-12-21T11:35:07.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "department-for-environment-food-rural-affairs"
+        ],
+        "docType": "press_release"
+      }
+    },
+    {
+      "sourceId": "govuk",
+      "sourceName": "Environment Agency",
+      "title": "People across England can help shape how local waterways are protected",
+      "url": "https://www.gov.uk/government/news/people-across-england-can-help-shape-how-local-waterways-are-protected",
+      "description": "Two consultations are now open on plans to improve the water environment in each region",
+      "published": "2026-12-21T11:26:33.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "environment-agency",
+          "department-for-environment-food-rural-affairs"
+        ],
+        "docType": "press_release"
+      }
+    },
+    {
+      "sourceId": "govuk",
+      "sourceName": "Ministry of Housing, Communities and Local Government",
+      "title": "Rough Sleeping Programme: Factsheet and Mythbuster",
+      "url": "https://www.gov.uk/government/news/rough-sleeping-programme-factsheet-and-mythbuster",
+      "description": "This factsheet clarifies misleading claims about the Government's Rough Sleeping Programme, including what constitutes an offer of a route off the streets",
+      "published": "2026-12-21T11:20:48.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "ministry-of-housing-communities-local-government"
+        ],
+        "docType": "government_response"
+      }
+    },
+    {
+      "sourceId": "govuk",
+      "sourceName": "Environment Agency",
+      "title": "Check a laboratory ozone-depleting substances (LabODS) number",
+      "url": "https://www.gov.uk/guidance/check-a-laboratory-ozone-depleting-substances-number",
+      "description": "How to check that a laboratory is allowed to buy ozone-depleting substances (ODS).",
+      "published": "2026-12-21T11:17:33.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "environment-agency",
+          "department-for-environment-food-rural-affairs"
+        ],
+        "docType": "detailed_guide"
+      }
+    },
+    {
+      "sourceId": "govuk",
+      "sourceName": "Environment Agency",
+      "title": "Register to use ozone-depleting substances for laboratory or analytical purposes",
+      "url": "https://www.gov.uk/guidance/register-to-use-ozone-depleting-substances-for-laboratory-or-analytical-purposes",
+      "description": "You must register and declare ozone-depleting substances (ODS) for laboratory or analytical uses.",
+      "published": "2026-12-21T11:16:43.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "environment-agency",
+          "department-for-environment-food-rural-affairs"
+        ],
+        "docType": "detailed_guide"
+      }
+    },
+    {
+      "sourceId": "govuk",
+      "sourceName": "Environment Agency",
+      "title": "New nuclear power stations: assessing reactor designs",
+      "url": "https://www.gov.uk/guidance/new-nuclear-power-stations-assessing-reactor-designs",
+      "description": "The Environment Agency’s Generic Design Assessment (GDA) of new nuclear power station designs and how we engage with others during the process.",
+      "published": "2026-12-21T11:16:11.000Z",
       "updated": null,
       "licence": "OGL-3.0",
       "hints": {
@@ -19,11 +184,27 @@
     },
     {
       "sourceId": "govuk",
+      "sourceName": "Ministry of Housing, Communities and Local Government",
+      "title": "Driving home for Christmas? New parking rules take effect",
+      "url": "https://www.gov.uk/government/news/driving-home-for-christmas-new-parking-rules-take-effect",
+      "description": "New protections against unfair private parking charges come into force today, with stronger rights to appeal and charges capped at £20 for genuine mistakes.",
+      "published": "2026-12-21T11:15:40.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "ministry-of-housing-communities-local-government"
+        ],
+        "docType": "press_release"
+      }
+    },
+    {
+      "sourceId": "govuk",
       "sourceName": "Department for Environment, Food & Rural Affairs",
-      "title": "UK secures £1.2 billion in fishing quota deals for 2027",
+      "title": "UK secures £1.1 billion in fishing quota deals for 2027",
       "url": "https://www.gov.uk/government/news/uk-secures-12-billion-in-fishing-quota-deals-for-2027",
       "description": "Agreements between the UK, EU, Norway and other coastal states secure fishing opportunities for British fishing industry",
-      "published": "2026-12-19T12:43:59.000Z",
+      "published": "2026-12-21T10:53:43.000Z",
       "updated": null,
       "licence": "OGL-3.0",
       "hints": {
@@ -31,6 +212,806 @@
           "department-for-environment-food-rural-affairs"
         ],
         "docType": "press_release"
+      }
+    },
+    {
+      "sourceId": "govuk",
+      "sourceName": "Environment Agency",
+      "title": "River Thames: current river conditions",
+      "url": "https://www.gov.uk/guidance/river-thames-current-river-conditions",
+      "description": "The current conditions affecting boaters on the River Thames and what the warnings mean.",
+      "published": "2026-12-21T10:38:44.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "environment-agency"
+        ],
+        "docType": "detailed_guide"
+      }
+    },
+    {
+      "sourceId": "govuk",
+      "sourceName": "High Speed Two (HS2) Limited",
+      "title": "SEI reports for new significant environmental effects on HS2",
+      "url": "https://www.gov.uk/government/publications/sei-reports-for-new-significant-environmental-effects-on-the-hs2-phase-one-route",
+      "description": "HS2 Ltd is required by the General Principles of the High Speed Rail (London – West Midlands) Environmental Minimum Requirements to report any new significant environmental effects that exceed those which were reported in the Phase 1 Environmental Statement (as amended).",
+      "published": "2026-12-21T10:36:36.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "high-speed-two-limited"
+        ],
+        "docType": "impact_assessment"
+      }
+    },
+    {
+      "sourceId": "govuk",
+      "sourceName": "Ministry of Housing, Communities and Local Government",
+      "title": "Private Parking Code of Practice",
+      "url": "https://www.gov.uk/government/publications/private-parking-code-of-practice",
+      "description": "The Private Parking Code of Practice sets national minimum standards for private parking operators across England, Scotland and Wales.",
+      "published": "2026-12-21T10:33:17.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "ministry-of-housing-communities-local-government"
+        ],
+        "docType": "guidance"
+      }
+    },
+    {
+      "sourceId": "govuk",
+      "sourceName": "Environment Agency",
+      "title": "New 10-year strategy to restore England's wild salmon populations",
+      "url": "https://www.gov.uk/government/news/new-10-year-strategy-to-restore-englands-wild-salmon-populations",
+      "description": "Environment Agency aims to halt the decline of wild Atlantic salmon and recover populations",
+      "published": "2026-12-21T10:30:00.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "environment-agency"
+        ],
+        "docType": "press_release"
+      }
+    },
+    {
+      "sourceId": "govuk",
+      "sourceName": "Environment Agency",
+      "title": "Low environmental risk cemeteries: exemption conditions",
+      "url": "https://www.gov.uk/guidance/low-environmental-risk-cemeteries-exemption-conditions",
+      "description": "The conditions that new cemetery developments, or new extensions of a cemetery, can operate under without needing an environmental permit.",
+      "published": "2026-12-21T10:25:36.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "environment-agency"
+        ],
+        "docType": "detailed_guide"
+      }
+    },
+    {
+      "sourceId": "govuk",
+      "sourceName": "Environment Agency",
+      "title": "Salmon strategy for England",
+      "url": "https://www.gov.uk/government/publications/salmon-strategy-for-england",
+      "description": "A step change for stock stabilisation and recovery, 2027 to 2037.",
+      "published": "2026-12-21T10:00:00.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "environment-agency"
+        ],
+        "docType": "policy_paper"
+      }
+    },
+    {
+      "sourceId": "govuk",
+      "sourceName": "Department for Energy Security and Net Zero",
+      "title": "Enabling interoperable electric vehicle (EV) smart charging and vehicle-to-grid (V2G) technology",
+      "url": "https://www.gov.uk/government/consultations/enabling-interoperable-electric-vehicle-ev-smart-charging-and-vehicle-to-grid-v2g-technology",
+      "description": "We're seeking views on a proposal to mandate the ISO 15118-20 EV to charge point communication standard and free and real-time access to EV battery data for authorised third parties.",
+      "published": "2026-12-21T09:30:00.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "department-for-energy-security-and-net-zero"
+        ],
+        "docType": "open_consultation"
+      }
+    },
+    {
+      "sourceId": "govuk",
+      "sourceName": "Department for Transport",
+      "title": "Trwydded Great British Railways",
+      "url": "https://www.gov.uk/government/consultations/trwydded-great-british-railways",
+      "description": "Yn ceisio barn am drwydded Great British Railways (GBR)",
+      "published": "2026-12-21T09:06:18.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "department-for-transport"
+        ],
+        "docType": "open_consultation"
+      }
+    },
+    {
+      "sourceId": "govuk",
+      "sourceName": "Environment Agency",
+      "title": "River basin management planning process: 2026",
+      "url": "https://www.gov.uk/government/publications/river-basin-management-planning-process-2026",
+      "description": "The process the Environment Agency and others have followed in reviewing and updating the river basin management plans (RBMPs).",
+      "published": "2026-12-21T09:05:49.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "environment-agency"
+        ],
+        "docType": "policy_paper"
+      }
+    },
+    {
+      "sourceId": "govuk",
+      "sourceName": "Environment Agency",
+      "title": "Draft South West River Basin Management Plan 2026: current condition and environmental objectives",
+      "url": "https://www.gov.uk/government/publications/draft-south-west-river-basin-management-plan-2026-current-condition-and-environmental-objectives",
+      "description": "The current condition of the South West River Basin District’s water environment, its environmental objectives, exemptions and how objectives are reviewed.",
+      "published": "2026-12-21T09:00:07.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "environment-agency"
+        ],
+        "docType": "policy_paper"
+      }
+    },
+    {
+      "sourceId": "govuk",
+      "sourceName": "Environment Agency",
+      "title": "Draft South East River Basin Management Plan 2026: current condition and environmental objectives",
+      "url": "https://www.gov.uk/government/publications/draft-south-east-river-basin-management-plan-2026-current-condition-and-environmental-objectives",
+      "description": "The current condition of the South East River Basin District’s water environment, its environmental objectives, exemptions and how objectives are reviewed.",
+      "published": "2026-12-21T09:00:07.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "environment-agency"
+        ],
+        "docType": "policy_paper"
+      }
+    },
+    {
+      "sourceId": "govuk",
+      "sourceName": "Environment Agency",
+      "title": "Draft Severn River Basin Management Plan 2026: current condition and environmental objectives",
+      "url": "https://www.gov.uk/government/publications/draft-severn-river-basin-management-plan-2026-current-condition-and-environmental-objectives",
+      "description": "The current condition of the Severn River Basin District in England, its environmental objectives, exemptions and how objectives are reviewed.",
+      "published": "2026-12-21T09:00:06.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "environment-agency"
+        ],
+        "docType": "policy_paper"
+      }
+    },
+    {
+      "sourceId": "govuk",
+      "sourceName": "Environment Agency",
+      "title": "Draft Northumbria River Basin Management Plan 2026: current condition and environmental objectives",
+      "url": "https://www.gov.uk/government/publications/draft-northumbria-river-basin-management-plan-2026-current-condition-and-environmental-objectives",
+      "description": "The current condition of the Northumbria River Basin District’s water environment, its environmental objectives, exemptions and how objectives are reviewed.",
+      "published": "2026-12-21T09:00:06.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "environment-agency"
+        ],
+        "docType": "policy_paper"
+      }
+    },
+    {
+      "sourceId": "govuk",
+      "sourceName": "Environment Agency",
+      "title": "Draft Solway Tweed River Basin Management Plan 2026: current condition and environmental objectives",
+      "url": "https://www.gov.uk/government/publications/draft-solway-tweed-river-basin-management-plan-2026-current-condition-and-environmental-objectives",
+      "description": "The current condition of the Solway Tweed River Basin District in England, its environmental objectives, exemptions and how objectives are reviewed.",
+      "published": "2026-12-21T09:00:06.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "environment-agency"
+        ],
+        "docType": "policy_paper"
+      }
+    },
+    {
+      "sourceId": "govuk",
+      "sourceName": "Environment Agency",
+      "title": "Draft North West River Basin Management Plan 2026: current condition and environmental objectives",
+      "url": "https://www.gov.uk/government/publications/draft-north-west-river-basin-management-plan-2026-current-condition-and-environmental-objectives",
+      "description": "The current condition of the water environment in the North West River Basin District, its environmental objectives, exemptions and how objectives are reviewed.",
+      "published": "2026-12-21T09:00:05.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "environment-agency"
+        ],
+        "docType": "policy_paper"
+      }
+    },
+    {
+      "sourceId": "govuk",
+      "sourceName": "Environment Agency",
+      "title": "Draft Humber River Basin Management Plan 2026: summary of the programme of measures",
+      "url": "https://www.gov.uk/government/publications/draft-humber-river-basin-management-plan-2026-summary-of-the-programme-of-measures",
+      "description": "Summary of the programme of measures to protect and improve the water environment in the Humber River Basin District (RBD) and meet water body and protected area objectives.",
+      "published": "2026-12-21T09:00:05.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "environment-agency"
+        ],
+        "docType": "policy_paper"
+      }
+    },
+    {
+      "sourceId": "govuk",
+      "sourceName": "Environment Agency",
+      "title": "Draft Solway Tweed River Basin Management Plan 2026: overview",
+      "url": "https://www.gov.uk/government/publications/draft-solway-tweed-river-basin-management-plan-2026-overview",
+      "description": "The main issues affecting the water environment in the England part of the Solway Tweed River Basin District and the proposed objectives and measures to address them.",
+      "published": "2026-12-21T09:00:05.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "environment-agency"
+        ],
+        "docType": "policy_paper"
+      }
+    },
+    {
+      "sourceId": "govuk",
+      "sourceName": "Environment Agency",
+      "title": "Draft Severn River Basin Management Plan 2026: overview",
+      "url": "https://www.gov.uk/government/publications/draft-severn-river-basin-management-plan-2026-overview",
+      "description": "The main issues affecting the water environment in the Severn River Basin District in England and the proposed objectives and measures to address them.",
+      "published": "2026-12-21T09:00:05.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "environment-agency"
+        ],
+        "docType": "policy_paper"
+      }
+    },
+    {
+      "sourceId": "govuk",
+      "sourceName": "Environment Agency",
+      "title": "Draft Severn River Basin Management Plan 2026: summary of the programme of measures",
+      "url": "https://www.gov.uk/government/publications/draft-severn-river-basin-management-plan-2026-summary-of-the-programme-of-measures",
+      "description": "Summary of the programme of measures to protect and improve the water environment in the Severn River Basin District (RBD) and meet water body and protected area objectives.",
+      "published": "2026-12-21T09:00:05.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "environment-agency"
+        ],
+        "docType": "policy_paper"
+      }
+    },
+    {
+      "sourceId": "govuk",
+      "sourceName": "Environment Agency",
+      "title": "Draft Northumbria River Basin Management Plan 2026: summary of the programme of measures",
+      "url": "https://www.gov.uk/government/publications/draft-northumbria-river-basin-management-plan-2026-summary-of-the-programme-of-measures",
+      "description": "Summary of the programme of measures to protect and improve the water environment in the Northumbria River Basin District (RBD) and meet water body and protected area objectives.",
+      "published": "2026-12-21T09:00:05.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "environment-agency"
+        ],
+        "docType": "policy_paper"
+      }
+    },
+    {
+      "sourceId": "govuk",
+      "sourceName": "Environment Agency",
+      "title": "Draft Humber River Basin Management Plan 2026: current condition and environmental objectives",
+      "url": "https://www.gov.uk/government/publications/draft-humber-river-basin-management-plan-2026-current-condition-and-environmental-objectives",
+      "description": "The current condition of the water environment in the Humber River Basin District, its environmental objectives, exemptions and how objectives are reviewed.",
+      "published": "2026-12-21T09:00:05.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "environment-agency"
+        ],
+        "docType": "policy_paper"
+      }
+    },
+    {
+      "sourceId": "govuk",
+      "sourceName": "Environment Agency",
+      "title": "Draft South East River Basin Management Plan 2026: summary of the programme of measures",
+      "url": "https://www.gov.uk/government/publications/draft-south-east-river-basin-management-plan-2026-summary-of-the-programme-of-measures",
+      "description": "Summary of the programme of measures to protect and improve the water environment in the South East River Basin District (RBD) and meet water body and protected area objectives.",
+      "published": "2026-12-21T09:00:05.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "environment-agency"
+        ],
+        "docType": "policy_paper"
+      }
+    },
+    {
+      "sourceId": "govuk",
+      "sourceName": "Environment Agency",
+      "title": "Draft South East River Basin Management Plan 2026: overview",
+      "url": "https://www.gov.uk/government/publications/draft-south-east-river-basin-management-plan-2026-overview",
+      "description": "The main issues affecting the water environment in the South East River Basin District and the proposed objectives and measures to address them.",
+      "published": "2026-12-21T09:00:05.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "environment-agency"
+        ],
+        "docType": "policy_paper"
+      }
+    },
+    {
+      "sourceId": "govuk",
+      "sourceName": "Environment Agency",
+      "title": "Draft South West River Basin Management Plan 2026: overview",
+      "url": "https://www.gov.uk/government/publications/draft-south-west-river-basin-management-plan-2026-overview",
+      "description": "The main issues affecting the water environment in the South West River Basin District and the proposed objectives and measures to address them.",
+      "published": "2026-12-21T09:00:05.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "environment-agency"
+        ],
+        "docType": "policy_paper"
+      }
+    },
+    {
+      "sourceId": "govuk",
+      "sourceName": "Environment Agency",
+      "title": "Draft North West River Basin Management Plan 2026: summary of the programme of measures",
+      "url": "https://www.gov.uk/government/publications/draft-north-west-river-basin-management-plan-2026-summary-of-the-programme-of-measures",
+      "description": "Summary of the programme of measures to protect and improve the water environment in the North West River Basin District (RBD) and meet water body and protected area objectives.",
+      "published": "2026-12-21T09:00:05.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "environment-agency"
+        ],
+        "docType": "policy_paper"
+      }
+    },
+    {
+      "sourceId": "govuk",
+      "sourceName": "Environment Agency",
+      "title": "Draft South West River Basin Management Plan 2026: summary of the programme of measures",
+      "url": "https://www.gov.uk/government/publications/draft-south-west-river-basin-management-plan-2026-summary-of-the-programme-of-measures",
+      "description": "Summary of the programme of measures to protect and improve the water environment in the South West River Basin District (RBD) and meet water body and protected area objectives.",
+      "published": "2026-12-21T09:00:05.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "environment-agency"
+        ],
+        "docType": "policy_paper"
+      }
+    },
+    {
+      "sourceId": "govuk",
+      "sourceName": "Environment Agency",
+      "title": "Draft Solway Tweed River Basin Management Plan 2026: summary of the programme of measures",
+      "url": "https://www.gov.uk/government/publications/draft-solway-tweed-river-basin-management-plan-2026-summary-of-the-programme-of-measures",
+      "description": "Summary of the programme of measures to protect and improve the water environment in the Solway Tweed River Basin District (RBD) and meet water body and protected area objectives.",
+      "published": "2026-12-21T09:00:05.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "environment-agency"
+        ],
+        "docType": "policy_paper"
+      }
+    },
+    {
+      "sourceId": "govuk",
+      "sourceName": "Environment Agency",
+      "title": "Draft Northumbria River Basin Management Plan 2026: overview",
+      "url": "https://www.gov.uk/government/publications/draft-northumbria-river-basin-management-plan-2026-overview",
+      "description": "The main issues affecting the water environment in the Northumbria River Basin District and the proposed objectives and measures to address them.",
+      "published": "2026-12-21T09:00:05.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "environment-agency"
+        ],
+        "docType": "policy_paper"
+      }
+    },
+    {
+      "sourceId": "govuk",
+      "sourceName": "Environment Agency",
+      "title": "Draft Anglian River Basin Management Plan 2026: current condition and environmental objectives",
+      "url": "https://www.gov.uk/government/publications/draft-anglian-river-basin-management-plan-2026-current-condition-and-environmental-objectives",
+      "description": "The current condition of the water environment in the Anglian River Basin District, its environmental objectives, exemptions and how objectives are reviewed.",
+      "published": "2026-12-21T09:00:04.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "environment-agency"
+        ],
+        "docType": "policy_paper"
+      }
+    },
+    {
+      "sourceId": "govuk",
+      "sourceName": "Environment Agency",
+      "title": "Draft Humber River Basin Management Plan 2026: overview",
+      "url": "https://www.gov.uk/government/publications/draft-humber-river-basin-management-plan-2026-overview",
+      "description": "The main issues affecting the water environment in the Humber River Basin District and the proposed objectives and measures to address them.",
+      "published": "2026-12-21T09:00:04.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "environment-agency"
+        ],
+        "docType": "policy_paper"
+      }
+    },
+    {
+      "sourceId": "govuk",
+      "sourceName": "Environment Agency",
+      "title": "Draft North West River Basin Management Plan 2026: overview",
+      "url": "https://www.gov.uk/government/publications/draft-north-west-river-basin-management-plan-2026-overview",
+      "description": "The main issues affecting the water environment in the North West River Basin District and the proposed objectives and measures to address them.",
+      "published": "2026-12-21T09:00:04.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "environment-agency"
+        ],
+        "docType": "policy_paper"
+      }
+    },
+    {
+      "sourceId": "govuk",
+      "sourceName": "Environment Agency",
+      "title": "Draft Anglian River Basin Management Plan 2026: overview",
+      "url": "https://www.gov.uk/government/publications/draft-anglian-river-basin-management-plan-2026-overview",
+      "description": "The main issues affecting the water environment in the Anglian River Basin District and the proposed objectives and measures to address them.",
+      "published": "2026-12-21T09:00:04.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "environment-agency"
+        ],
+        "docType": "policy_paper"
+      }
+    },
+    {
+      "sourceId": "govuk",
+      "sourceName": "Environment Agency",
+      "title": "Draft Anglian River Basin Management Plan 2026: summary of the programme of measures",
+      "url": "https://www.gov.uk/government/publications/draft-anglian-river-basin-management-plan-2026-summary-of-the-programme-of-measures",
+      "description": "Summary of the programme of measures to protect and improve the water environment in the Anglian River Basin District (RBD) and meet water body and protected area objectives.",
+      "published": "2026-12-21T09:00:04.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "environment-agency"
+        ],
+        "docType": "policy_paper"
+      }
+    },
+    {
+      "sourceId": "govuk",
+      "sourceName": "Environment Agency",
+      "title": "Water body programmes of measures 2026: give your views",
+      "url": "https://www.gov.uk/government/consultations/water-body-programmes-of-measures-2026-give-your-views",
+      "description": "How to give your views on the detailed actions proposed for individual water bodies in England.",
+      "published": "2026-12-21T09:00:03.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "environment-agency"
+        ],
+        "docType": "open_consultation"
+      }
+    },
+    {
+      "sourceId": "govuk",
+      "sourceName": "Environment Agency",
+      "title": "South East river basin district: strategic environmental assessment and habitats regulations assessment",
+      "url": "https://www.gov.uk/government/publications/south-east-river-basin-district-strategic-environmental-assessment-and-habitats-regulations-assessment",
+      "description": "Findings of the strategic environmental assessment and draft habitats regulations assessment for the South East river basin district (RBD) draft fourth cycle River Basin Management Plan (RBMP).",
+      "published": "2026-12-21T09:00:03.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "environment-agency"
+        ],
+        "docType": "policy_paper"
+      }
+    },
+    {
+      "sourceId": "govuk",
+      "sourceName": "Environment Agency",
+      "title": "South West river basin district: strategic environmental assessment and habitats regulations assessment",
+      "url": "https://www.gov.uk/government/publications/south-west-river-basin-district-strategic-environmental-assessment-and-habitats-regulations-assessment",
+      "description": "Findings of the strategic environmental assessment and draft habitats regulations assessment for the South West river basin district (RBD) draft fourth cycle River Basin Management Plan (RBMP).",
+      "published": "2026-12-21T09:00:03.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "environment-agency"
+        ],
+        "docType": "policy_paper"
+      }
+    },
+    {
+      "sourceId": "govuk",
+      "sourceName": "Environment Agency",
+      "title": "Classification method statements: draft river basin management plans 2026",
+      "url": "https://www.gov.uk/government/publications/classification-method-statements-draft-river-basin-management-plans-2026",
+      "description": "Risk characterisation and classification of groundwater and surface water bodies as part of the river basin management planning process.",
+      "published": "2026-12-21T09:00:03.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "environment-agency"
+        ],
+        "docType": "policy_paper"
+      }
+    },
+    {
+      "sourceId": "govuk",
+      "sourceName": "Environment Agency",
+      "title": "Anglian river basin district: strategic environmental assessment and habitats regulations assessment",
+      "url": "https://www.gov.uk/government/publications/anglian-river-basin-district-strategic-environmental-assessment-and-habitats-regulations-assessment",
+      "description": "Findings of the strategic environmental assessment and draft habitats regulations assessment for the Anglian river basin district (RBD) draft fourth cycle River Basin Management Plan (RBMP).",
+      "published": "2026-12-21T09:00:03.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "environment-agency"
+        ],
+        "docType": "policy_paper"
+      }
+    },
+    {
+      "sourceId": "govuk",
+      "sourceName": "Environment Agency",
+      "title": "Draft Thames River Basin Management Plan 2026: overview",
+      "url": "https://www.gov.uk/government/publications/draft-thames-river-basin-management-plan-2026-overview",
+      "description": "The main issues affecting the water environment in the Thames River Basin District and the proposed objectives and measures to address them.",
+      "published": "2026-12-21T09:00:03.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "environment-agency"
+        ],
+        "docType": "policy_paper"
+      }
+    },
+    {
+      "sourceId": "govuk",
+      "sourceName": "Environment Agency",
+      "title": "Draft Thames River Basin Management Plan 2026: summary of the programme of measures",
+      "url": "https://www.gov.uk/government/publications/draft-thames-river-basin-management-plan-2026-summary-of-the-programme-of-measures",
+      "description": "Summary of the programme of measures to protect and improve the water environment in the Thames River Basin District (RBD) and meet water body and protected area objectives.",
+      "published": "2026-12-21T09:00:03.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "environment-agency"
+        ],
+        "docType": "policy_paper"
+      }
+    },
+    {
+      "sourceId": "govuk",
+      "sourceName": "Environment Agency",
+      "title": "River basin planning programmes of measures: mechanisms summary 2026",
+      "url": "https://www.gov.uk/government/publications/river-basin-planning-programmes-of-measures-mechanisms-summary-2026",
+      "description": "A summary of the existing policies, associated regulations and delivery mechanisms for protecting and improving the water environment.",
+      "published": "2026-12-21T09:00:03.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "environment-agency"
+        ],
+        "docType": "policy_paper"
+      }
+    },
+    {
+      "sourceId": "govuk",
+      "sourceName": "Environment Agency",
+      "title": "Draft river basin management plans 2026: give your views",
+      "url": "https://www.gov.uk/government/consultations/draft-river-basin-management-plans-2026-give-your-views",
+      "description": "Give your views on the proposed objectives and strategic approach for protecting and improving the water environment.",
+      "published": "2026-12-21T09:00:03.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "environment-agency"
+        ],
+        "docType": "open_consultation"
+      }
+    },
+    {
+      "sourceId": "govuk",
+      "sourceName": "Environment Agency",
+      "title": "Draft Thames River Basin Management Plan 2026: current condition and environmental objectives",
+      "url": "https://www.gov.uk/government/publications/draft-thames-river-basin-management-plan-2026-current-condition-and-environmental-objectives",
+      "description": "The current condition of the Thames River Basin District’s water environment, its environmental objectives, exemptions and how objectives are reviewed.",
+      "published": "2026-12-21T09:00:03.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "environment-agency"
+        ],
+        "docType": "policy_paper"
+      }
+    },
+    {
+      "sourceId": "govuk",
+      "sourceName": "Environment Agency",
+      "title": "Humber river basin district: strategic environmental assessment and habitats regulations assessment",
+      "url": "https://www.gov.uk/government/publications/humber-river-basin-district-strategic-environmental-assessment-and-habitats-regulations-assessment",
+      "description": "Findings of the strategic environmental assessment and draft habitats regulations assessment for the Humber river basin district (RBD) draft fourth cycle River Basin Management Plan (RBMP).",
+      "published": "2026-12-21T09:00:02.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "environment-agency"
+        ],
+        "docType": "policy_paper"
+      }
+    },
+    {
+      "sourceId": "govuk",
+      "sourceName": "Environment Agency",
+      "title": "North West river basin district: strategic environmental assessment and habitats regulations assessment",
+      "url": "https://www.gov.uk/government/publications/north-west-river-basin-district-strategic-environmental-assessment-and-habitats-regulations-assessment",
+      "description": "Findings of the strategic environmental assessment and draft habitats regulations assessment for the North West river basin district (RBD) draft fourth cycle River Basin Management Plan (RBMP).",
+      "published": "2026-12-21T09:00:02.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "environment-agency"
+        ],
+        "docType": "policy_paper"
+      }
+    },
+    {
+      "sourceId": "govuk",
+      "sourceName": "Environment Agency",
+      "title": "Northumbria river basin district: strategic environmental assessment and habitats regulations assessment",
+      "url": "https://www.gov.uk/government/publications/northumbria-river-basin-district-strategic-environmental-assessment-and-habitats-regulations-assessment",
+      "description": "Findings of the strategic environmental assessment and draft habitats regulations assessment for the Northumbria river basin district (RBD) draft fourth cycle River Basin Management Plan (RBMP).",
+      "published": "2026-12-21T09:00:02.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "environment-agency"
+        ],
+        "docType": "policy_paper"
+      }
+    },
+    {
+      "sourceId": "govuk",
+      "sourceName": "Environment Agency",
+      "title": "Solway Tweed river basin district: strategic environmental assessment and habitats regulations assessment",
+      "url": "https://www.gov.uk/government/publications/solway-tweed-river-basin-district-strategic-environmental-assessment-and-habitats-regulations-assessment",
+      "description": "Findings of the strategic environmental assessment and draft habitats regulations assessment for the Solway Tweed river basin district (RBD) draft fourth cycle River Basin Management Plan (RBMP).",
+      "published": "2026-12-21T09:00:02.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "environment-agency"
+        ],
+        "docType": "policy_paper"
+      }
+    },
+    {
+      "sourceId": "govuk",
+      "sourceName": "Environment Agency",
+      "title": "Thames river basin district: strategic environmental assessment and habitats regulations assessment",
+      "url": "https://www.gov.uk/government/publications/thames-river-basin-district-strategic-environmental-assessment-and-habitats-regulations-assessment",
+      "description": "Findings of the strategic environmental assessment and draft habitats regulations assessment for the Thames river basin district (RBD) draft fourth cycle River Basin Management Plan (RBMP).",
+      "published": "2026-12-21T09:00:01.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "environment-agency"
+        ],
+        "docType": "policy_paper"
+      }
+    },
+    {
+      "sourceId": "govuk",
+      "sourceName": "Environment Agency",
+      "title": "Severn river basin district: strategic environmental assessment and habitats regulations assessment",
+      "url": "https://www.gov.uk/government/publications/severn-river-basin-district-strategic-environmental-assessment-and-habitats-regulations-assessment",
+      "description": "Findings of the strategic environmental assessment and draft habitats regulations assessment for the Severn river basin district (RBD) draft fourth cycle River Basin Management Plan (RBMP).",
+      "published": "2026-12-21T09:00:01.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "environment-agency"
+        ],
+        "docType": "policy_paper"
+      }
+    },
+    {
+      "sourceId": "govuk",
+      "sourceName": "Environment Agency",
+      "title": "Draft river basin management plans: Strategic environmental assessment supporting documents",
+      "url": "https://www.gov.uk/government/publications/draft-river-basin-management-plans-strategic-environmental-assessment-supporting-documents",
+      "description": "Supporting documents for the strategic environmental assessment (SEA) of the fourth cycle river basin management plans (RBMPs).",
+      "published": "2026-12-21T09:00:00.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "environment-agency"
+        ],
+        "docType": "policy_paper"
       }
     },
     {
@@ -73,7 +1054,7 @@
       "url": "https://www.gov.uk/government/publications/make-things-right-creative-assets",
       "description": "Campaign materials to download and use to support the campaign.",
       "published": "2026-12-18T16:54:45.000Z",
-      "updated": null,
+      "updated": "2026-12-21T11:00:23.000Z",
       "licence": "OGL-3.0",
       "hints": {
         "orgs": [
@@ -128,22 +1109,6 @@
           "ministry-of-housing-communities-local-government"
         ],
         "docType": "guidance"
-      }
-    },
-    {
-      "sourceId": "govuk",
-      "sourceName": "Department for Environment, Food & Rural Affairs",
-      "title": "Fisheries: consultations between the UK and the EU for 2027",
-      "url": "https://www.gov.uk/government/publications/fisheries-consultations-between-the-uk-and-the-eu-for-2027",
-      "description": "Written records of annual fisheries consultations between the UK and the EU.",
-      "published": "2026-12-18T15:17:00.000Z",
-      "updated": null,
-      "licence": "OGL-3.0",
-      "hints": {
-        "orgs": [
-          "department-for-environment-food-rural-affairs"
-        ],
-        "docType": "decision"
       }
     },
     {
@@ -349,7 +1314,7 @@
       "url": "https://www.gov.uk/guidance/river-thames-restrictions-and-closures",
       "description": "Navigation on the River Thames may be restricted or closed in certain areas. Find out where and when these restrictions and closures are.",
       "published": "2026-12-18T11:49:33.000Z",
-      "updated": "2026-12-20T11:01:08.000Z",
+      "updated": "2026-12-21T10:38:46.000Z",
       "licence": "OGL-3.0",
       "hints": {
         "orgs": [
@@ -679,7 +1644,7 @@
       "url": "https://www.gov.uk/guidance/river-thames-lock-keeper-service",
       "description": "Information on the lock keeper service on the River Thames.",
       "published": "2026-12-18T09:00:07.000Z",
-      "updated": "2026-12-20T11:01:08.000Z",
+      "updated": "2026-12-21T10:38:46.000Z",
       "licence": "OGL-3.0",
       "hints": {
         "orgs": [
@@ -1462,7 +2427,7 @@
       "url": "https://www.gov.uk/government/publications/standards-for-official-statistics-published-by-desnz",
       "description": "Documents describing the standards we follow to produce official statistics.",
       "published": "2026-12-17T09:30:14.000Z",
-      "updated": null,
+      "updated": "2026-12-21T12:12:43.000Z",
       "licence": "OGL-3.0",
       "hints": {
         "orgs": [
@@ -1887,6 +2852,22 @@
           "department-for-environment-food-rural-affairs"
         ],
         "docType": "policy_paper"
+      }
+    },
+    {
+      "sourceId": "govuk",
+      "sourceName": "Department for Energy Security and Net Zero",
+      "title": "Dogger Bank South Offshore Wind Farms: Correction of errors, Planning Act 2008",
+      "url": "https://www.gov.uk/government/publications/dogger-bank-south-offshore-wind-farms-correction-of-errors-planning-act-2008",
+      "description": "Decision by the Secretary of State to make corrections to the Dogger Bank South Offshore Wind Farms Development Consent Order.",
+      "published": "2026-12-17T00:00:00.000Z",
+      "updated": "2026-12-21T11:35:38.000Z",
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "department-for-energy-security-and-net-zero"
+        ],
+        "docType": "decision"
       }
     },
     {
@@ -2370,7 +3351,7 @@
       "url": "https://www.gov.uk/government/publications/high-street-rental-auctions-grants-for-local-authorities",
       "description": "Information for local authorities about how they can apply for the High Street Rental Auctions (HSRA) fund and new burdens payments.",
       "published": "2026-12-16T10:45:07.000Z",
-      "updated": null,
+      "updated": "2026-12-21T12:06:39.000Z",
       "licence": "OGL-3.0",
       "hints": {
         "orgs": [
@@ -2807,7 +3788,7 @@
       "url": "https://www.gov.uk/government/publications/dean-moor-solar-farm-correction-of-errors-planning-act-2008",
       "description": "Decision by the Secretary of State to make corrections to the Dean Moor Solar Farm Development Consent Order.",
       "published": "2026-12-15T12:41:27.000Z",
-      "updated": "2026-12-17T13:50:53.000Z",
+      "updated": "2026-12-21T11:35:39.000Z",
       "licence": "OGL-3.0",
       "hints": {
         "orgs": [
@@ -4298,22 +5279,6 @@
           "dft-operator-limited"
         ],
         "docType": "press_release"
-      }
-    },
-    {
-      "sourceId": "govuk",
-      "sourceName": "Ministry of Housing, Communities and Local Government",
-      "title": "Rough Sleeping Programme: Factsheet and Mythbuster",
-      "url": "https://www.gov.uk/government/news/rough-sleeping-programme-factsheet-and-mythbuster",
-      "description": "This factsheet clarifies misleading claims about the Government's Rough Sleeping Programme, including what constitutes an offer of a route off the streets",
-      "published": "2026-12-11T12:54:00.000Z",
-      "updated": "2026-12-14T12:31:37.000Z",
-      "licence": "OGL-3.0",
-      "hints": {
-        "orgs": [
-          "ministry-of-housing-communities-local-government"
-        ],
-        "docType": "government_response"
       }
     },
     {
@@ -7558,22 +8523,6 @@
     },
     {
       "sourceId": "govuk",
-      "sourceName": "Ministry of Housing, Communities and Local Government",
-      "title": "Private Parking Code of Practice",
-      "url": "https://www.gov.uk/government/publications/private-parking-code-of-practice",
-      "description": "The Private Parking Code of Practice sets national minimum standards for private parking operators across England, Scotland and Wales.",
-      "published": "2026-12-02T14:25:49.000Z",
-      "updated": "2026-12-17T12:06:42.000Z",
-      "licence": "OGL-3.0",
-      "hints": {
-        "orgs": [
-          "ministry-of-housing-communities-local-government"
-        ],
-        "docType": "guidance"
-      }
-    },
-    {
-      "sourceId": "govuk",
       "sourceName": "Environment Agency",
       "title": "Low risk waste positions: transport, vehicles, vehicle parts and metal",
       "url": "https://www.gov.uk/government/publications/low-risk-waste-positions-transport-vehicles-vehicle-parts-and-metal",
@@ -8210,22 +9159,6 @@
           "offshore-petroleum-regulator-for-environment-and-decommissioning"
         ],
         "docType": "consultation_outcome"
-      }
-    },
-    {
-      "sourceId": "govuk",
-      "sourceName": "Department for Environment, Food & Rural Affairs",
-      "title": "Local nature recovery strategies: areas and responsible authorities",
-      "url": "https://www.gov.uk/government/publications/local-nature-recovery-strategies-areas-and-responsible-authorities",
-      "description": "Map showing the local nature recovery strategy (LNRS) areas in England and the responsible authority who will lead the preparation of each strategy.",
-      "published": "2026-12-01T17:21:48.000Z",
-      "updated": null,
-      "licence": "OGL-3.0",
-      "hints": {
-        "orgs": [
-          "department-for-environment-food-rural-affairs"
-        ],
-        "docType": "guidance"
       }
     },
     {
@@ -17999,22 +18932,6 @@
           "leasehold-advisory-service"
         ],
         "docType": "press_release"
-      }
-    },
-    {
-      "sourceId": "govuk",
-      "sourceName": "High Speed Two (HS2) Limited",
-      "title": "SEI reports for new significant environmental effects on HS2",
-      "url": "https://www.gov.uk/government/publications/sei-reports-for-new-significant-environmental-effects-on-the-hs2-phase-one-route",
-      "description": "HS2 Ltd is required by the General Principles of the High Speed Rail (London – West Midlands) Environmental Minimum Requirements to report any new significant environmental effects that exceed those which were reported in the Phase 1 Environmental Statement (as amended).",
-      "published": "2026-11-02T10:49:40.000Z",
-      "updated": "2026-11-09T13:01:46.000Z",
-      "licence": "OGL-3.0",
-      "hints": {
-        "orgs": [
-          "high-speed-two-limited"
-        ],
-        "docType": "impact_assessment"
       }
     },
     {
@@ -43288,22 +44205,6 @@
           "department-for-energy-security-and-net-zero"
         ],
         "docType": "press_release"
-      }
-    },
-    {
-      "sourceId": "govuk",
-      "sourceName": "Environment Agency",
-      "title": "New nuclear power stations: assessing reactor designs",
-      "url": "https://www.gov.uk/guidance/new-nuclear-power-stations-assessing-reactor-designs",
-      "description": "The Environment Agency’s Generic Design Assessment (GDA) of new nuclear power station designs and how we engage with others during the process.",
-      "published": "2026-06-16T15:33:23.000Z",
-      "updated": "2026-10-08T11:00:05.000Z",
-      "licence": "OGL-3.0",
-      "hints": {
-        "orgs": [
-          "environment-agency"
-        ],
-        "docType": "detailed_guide"
       }
     },
     {
