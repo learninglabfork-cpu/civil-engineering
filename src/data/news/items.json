@@ -1,6 +1,164 @@
 {
-  "generatedAt": "2026-12-21T13:17:38.075Z",
+  "generatedAt": "2026-12-22T12:51:06.381Z",
   "items": [
+    {
+      "id": "bc6e0240e6c8f070",
+      "title": "Passengers urged to plan ahead as Christmas railway upgrades approach",
+      "summary": null,
+      "summaryOrigin": null,
+      "sourceId": "network-rail",
+      "sourceName": "Network Rail",
+      "url": "https://www.networkrailmediacentre.co.uk/news/passengers-urged-to-plan-ahead-as-christmas-railway-upgrades-approach",
+      "published": "2026-12-22T09:13:00.000Z",
+      "updated": null,
+      "sectors": [
+        "rail"
+      ],
+      "contentType": "project",
+      "nations": [
+        "england",
+        "scotland",
+        "wales"
+      ],
+      "licence": "title-only",
+      "classification": {
+        "sectorRules": [
+          "rail: railway"
+        ],
+        "typeRule": "project-default",
+        "basis": "rule"
+      }
+    },
+    {
+      "id": "e1b6feb846d28284",
+      "title": "Environment Agency to prosecute Wessex Water as largest ever sewage investigation enters final phase",
+      "summary": "Largest ever criminal investigation into 10 water companies covering over 2,200 treatment works",
+      "summaryOrigin": "publisher-description",
+      "sourceId": "govuk",
+      "sourceName": "Environment Agency",
+      "url": "https://www.gov.uk/government/news/environment-agency-to-prosecute-wessex-water-as-largest-ever-sewage-investigation-enters-final-phase",
+      "published": "2026-12-22T07:30:04.000Z",
+      "updated": null,
+      "sectors": [
+        "water"
+      ],
+      "contentType": "project",
+      "nations": [
+        "england"
+      ],
+      "licence": "OGL-3.0",
+      "classification": {
+        "sectorRules": [
+          "water: water companies, sewage"
+        ],
+        "typeRule": "project-default",
+        "basis": "rule"
+      }
+    },
+    {
+      "id": "780ae934bdc46189",
+      "title": "Coastal access: Section 52 notice for South Hayling to East Head",
+      "summary": "This notice sets out the Secretary of State’s decision to approve the proposals for improving coastal access between South Hayling and East Head",
+      "summaryOrigin": "publisher-description",
+      "sourceId": "govuk",
+      "sourceName": "Department for Environment, Food & Rural Affairs",
+      "url": "https://www.gov.uk/government/publications/coastal-access-section-52-notice-for-south-hayling-to-east-head",
+      "published": "2026-12-21T17:05:55.000Z",
+      "updated": null,
+      "sectors": [
+        "flood-coastal"
+      ],
+      "contentType": "planning",
+      "nations": [
+        "england"
+      ],
+      "licence": "OGL-3.0",
+      "classification": {
+        "sectorRules": [
+          "flood-coastal: coastal"
+        ],
+        "typeRule": "planning-decisions-and-consents (document type decision)",
+        "basis": "rule"
+      }
+    },
+    {
+      "id": "e56f75eebfc4ae3b",
+      "title": "Schedule 14 decisions in 2023, 2024, 2025 and 2026",
+      "summary": "Schedule 14 to the Wildlife and Countryside Act 1981 decisions issued by the Planning Inspectorate and published after 1 January 2023",
+      "summaryOrigin": "publisher-description",
+      "sourceId": "govuk",
+      "sourceName": "Planning Inspectorate",
+      "url": "https://www.gov.uk/guidance/schedule-14-decisions-in-2023",
+      "published": "2026-12-21T15:25:54.000Z",
+      "updated": null,
+      "sectors": [
+        "cross-sector"
+      ],
+      "contentType": "standards",
+      "nations": [
+        "england"
+      ],
+      "licence": "OGL-3.0",
+      "classification": {
+        "sectorRules": [
+          "default for planning-inspectorate"
+        ],
+        "typeRule": "standards-and-guidance (document type detailed_guide)",
+        "basis": "default"
+      }
+    },
+    {
+      "id": "2298c9afb33cda67",
+      "title": "Coastal access: Section 52 notice for Silverdale to Cleveleys",
+      "summary": "This notice sets out the Secretary of State’s decision to approve the proposals for improving coastal access between Silverdale to Cleveleys.",
+      "summaryOrigin": "publisher-description",
+      "sourceId": "govuk",
+      "sourceName": "Natural England",
+      "url": "https://www.gov.uk/government/publications/coastal-access-section-52-notice-for-silverdale-to-cleveleys",
+      "published": "2026-12-21T15:25:16.000Z",
+      "updated": null,
+      "sectors": [
+        "flood-coastal"
+      ],
+      "contentType": "planning",
+      "nations": [
+        "england"
+      ],
+      "licence": "OGL-3.0",
+      "classification": {
+        "sectorRules": [
+          "flood-coastal: coastal"
+        ],
+        "typeRule": "planning-decisions-and-consents (document type decision)",
+        "basis": "rule"
+      }
+    },
+    {
+      "id": "35080df687eaa671",
+      "title": "Common land notices and decisions published in 2023, 2024, 2025 and 2026",
+      "summary": "Hearing and inquiry notices and decisions for common land applications in 2023, 2024 2025 and 2026",
+      "summaryOrigin": "publisher-description",
+      "sourceId": "govuk",
+      "sourceName": "Planning Inspectorate",
+      "url": "https://www.gov.uk/guidance/common-land-notices-and-decisions-published-in-2023-2024-and-2025",
+      "published": "2026-12-21T14:51:20.000Z",
+      "updated": null,
+      "sectors": [
+        "cross-sector"
+      ],
+      "contentType": "standards",
+      "nations": [
+        "england"
+      ],
+      "licence": "OGL-3.0",
+      "classification": {
+        "sectorRules": [
+          "default for planning-inspectorate"
+        ],
+        "typeRule": "standards-and-guidance (document type detailed_guide)",
+        "basis": "default"
+      }
+    },
     {
       "id": "9bc0e12f7f3f093f",
       "title": "Highways (Financing) Bill: 2nd reading (Lords)",
@@ -9,7 +167,7 @@
       "sourceId": "parliament-bills",
       "sourceName": "UK Parliament",
       "url": "https://bills.parliament.uk/bills/4290",
-      "published": "2026-12-21T13:08:26.000Z",
+      "published": "2026-12-21T14:01:37.000Z",
       "updated": null,
       "sectors": [
         "highways"
@@ -324,7 +482,7 @@
       "sourceName": "Department for Transport",
       "url": "https://www.gov.uk/government/publications/tag-unit-a2-1-wider-economic-impacts",
       "published": "2026-12-18T08:55:47.000Z",
-      "updated": null,
+      "updated": "2026-12-22T12:30:11.000Z",
       "sectors": [
         "highways"
       ],
@@ -428,7 +586,7 @@
       "sourceName": "Environment Agency",
       "url": "https://www.gov.uk/government/publications/guildford-flood-alleviation-scheme",
       "published": "2026-12-17T15:46:25.000Z",
-      "updated": null,
+      "updated": "2026-12-21T16:08:42.000Z",
       "sectors": [
         "flood-coastal"
       ],
@@ -690,7 +848,7 @@
       "sourceName": "Department for Transport",
       "url": "https://www.gov.uk/government/publications/tag-unit-a2-4-productivity-impacts",
       "published": "2026-12-17T09:30:13.000Z",
-      "updated": null,
+      "updated": "2026-12-22T12:30:58.000Z",
       "sectors": [
         "highways"
       ],
@@ -716,7 +874,7 @@
       "sourceName": "Department for Transport",
       "url": "https://www.gov.uk/government/publications/webtag-tag-unit-a2-3-employment-effects-may-2018",
       "published": "2026-12-17T09:30:13.000Z",
-      "updated": null,
+      "updated": "2026-12-22T12:30:50.000Z",
       "sectors": [
         "highways"
       ],
@@ -742,7 +900,7 @@
       "sourceName": "Department for Transport",
       "url": "https://www.gov.uk/government/publications/tag-unit-a2-2-induced-investment",
       "published": "2026-12-17T09:30:13.000Z",
-      "updated": null,
+      "updated": "2026-12-22T12:30:19.000Z",
       "sectors": [
         "highways"
       ],
@@ -1318,7 +1476,7 @@
       "sourceName": "Ministry of Housing, Communities and Local Government",
       "url": "https://www.gov.uk/government/consultations/reforms-to-community-infrastructure-levy-exemptions-for-householder-developers-self-builders-and-residential-annexesextensions",
       "published": "2026-12-16T10:04:00.000Z",
-      "updated": null,
+      "updated": "2026-12-21T15:55:12.000Z",
       "sectors": [
         "cross-sector"
       ],
@@ -2220,32 +2378,6 @@
           "uncertain → cross-sector"
         ],
         "typeRule": "project-default",
-        "basis": "default"
-      }
-    },
-    {
-      "id": "35080df687eaa671",
-      "title": "Common land notices and decisions published in 2023, 2024, 2025 and 2026",
-      "summary": "Hearing and inquiry notices and decisions for common land applications in 2023, 2024 2025 and 2026",
-      "summaryOrigin": "publisher-description",
-      "sourceId": "govuk",
-      "sourceName": "Planning Inspectorate",
-      "url": "https://www.gov.uk/guidance/common-land-notices-and-decisions-published-in-2023-2024-and-2025",
-      "published": "2026-12-08T12:04:18.000Z",
-      "updated": "2026-12-16T08:59:33.000Z",
-      "sectors": [
-        "cross-sector"
-      ],
-      "contentType": "standards",
-      "nations": [
-        "england"
-      ],
-      "licence": "OGL-3.0",
-      "classification": {
-        "sectorRules": [
-          "default for planning-inspectorate"
-        ],
-        "typeRule": "standards-and-guidance (document type detailed_guide)",
         "basis": "default"
       }
     },
@@ -6070,32 +6202,6 @@
         ],
         "typeRule": "standards-and-guidance (document type detailed_guide)",
         "basis": "rule"
-      }
-    },
-    {
-      "id": "e56f75eebfc4ae3b",
-      "title": "Schedule 14 decisions in 2023, 2024, 2025 and 2026",
-      "summary": "Schedule 14 to the Wildlife and Countryside Act 1981 decisions issued by the Planning Inspectorate and published after 1 January 2023",
-      "summaryOrigin": "publisher-description",
-      "sourceId": "govuk",
-      "sourceName": "Planning Inspectorate",
-      "url": "https://www.gov.uk/guidance/schedule-14-decisions-in-2023",
-      "published": "2026-10-30T10:07:02.000Z",
-      "updated": "2026-12-16T08:59:33.000Z",
-      "sectors": [
-        "cross-sector"
-      ],
-      "contentType": "standards",
-      "nations": [
-        "england"
-      ],
-      "licence": "OGL-3.0",
-      "classification": {
-        "sectorRules": [
-          "default for planning-inspectorate"
-        ],
-        "typeRule": "standards-and-guidance (document type detailed_guide)",
-        "basis": "default"
       }
     },
     {
@@ -26466,32 +26572,6 @@
           "rail: railway"
         ],
         "typeRule": "planning-decisions-and-consents (title keyword)",
-        "basis": "rule"
-      }
-    },
-    {
-      "id": "b6c36cc7917bec5a",
-      "title": "Hornsea Three Offshore Wind Farm: application for a safety zone, Energy Act 2004",
-      "summary": "Decision by the Secretary of State pursuant to section 95 of the Energy Act 2004, on an application for the establishment of a safety zone.",
-      "summaryOrigin": "publisher-description",
-      "sourceId": "govuk",
-      "sourceName": "Department for Energy Security and Net Zero",
-      "url": "https://www.gov.uk/government/publications/hornsea-three-offshore-wind-farm-application-for-a-safety-zone-energy-act-2004",
-      "published": "2025-12-22T00:00:00.000Z",
-      "updated": "2026-12-17T13:50:47.000Z",
-      "sectors": [
-        "energy-nuclear"
-      ],
-      "contentType": "policy",
-      "nations": [
-        "uk-wide"
-      ],
-      "licence": "OGL-3.0",
-      "classification": {
-        "sectorRules": [
-          "energy-nuclear: wind farm, offshore wind"
-        ],
-        "typeRule": "policy-and-regulation (title keyword)",
         "basis": "rule"
       }
     }

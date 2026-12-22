@@ -1,6 +1,24 @@
 {
-  "lastSuccess": "2026-12-21T13:17:38.075Z",
+  "lastSuccess": "2026-12-22T12:51:06.381Z",
   "items": [
+    {
+      "sourceId": "transport-scotland",
+      "sourceName": "Transport Scotland",
+      "title": "Review of Highlands and Islands air services",
+      "url": "https://www.transport.gov.scot/news/review-of-highlands-and-islands-air-services",
+      "description": "The Scottish Government has confirmed that it will undertake a review in the new year to consider how Highlands and Islands air services could be improved for the benefit of the people and communities they serve.",
+      "published": "2026-12-22T00:00:00.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "transport-scotland"
+        ],
+        "nations": [
+          "scotland"
+        ]
+      }
+    },
     {
       "sourceId": "transport-scotland",
       "sourceName": "Transport Scotland",

@@ -1,6 +1,66 @@
 {
-  "lastSuccess": "2026-12-21T13:17:38.075Z",
+  "lastSuccess": "2026-12-22T12:51:06.381Z",
   "items": [
+    {
+      "sourceId": "network-rail",
+      "sourceName": "Network Rail",
+      "title": "Passengers reminded to check before they travel to and from London this Christmas",
+      "url": "https://www.networkrailmediacentre.co.uk/news/passengers-reminded-to-check-before-they-travel-to-and-from-london-this-christmas",
+      "description": null,
+      "published": "2026-12-22T11:44:00.000Z",
+      "updated": null,
+      "licence": "title-only",
+      "hints": {
+        "orgs": [
+          "network-rail"
+        ]
+      }
+    },
+    {
+      "sourceId": "network-rail",
+      "sourceName": "Network Rail",
+      "title": "Essential work starts in January to maintain a safe and reliable Mildmay line",
+      "url": "https://www.networkrailmediacentre.co.uk/news/mildmay-line-closures-jan-march-working-title",
+      "description": null,
+      "published": "2026-12-22T09:45:00.000Z",
+      "updated": null,
+      "licence": "title-only",
+      "hints": {
+        "orgs": [
+          "network-rail"
+        ]
+      }
+    },
+    {
+      "sourceId": "network-rail",
+      "sourceName": "Network Rail",
+      "title": "Passengers urged to plan ahead as Christmas railway upgrades approach",
+      "url": "https://www.networkrailmediacentre.co.uk/news/passengers-urged-to-plan-ahead-as-christmas-railway-upgrades-approach",
+      "description": null,
+      "published": "2026-12-22T09:13:00.000Z",
+      "updated": null,
+      "licence": "title-only",
+      "hints": {
+        "orgs": [
+          "network-rail"
+        ]
+      }
+    },
+    {
+      "sourceId": "network-rail",
+      "sourceName": "Network Rail",
+      "title": "Christmas comes early to Hampton Court station as completion of roof renovation marked with festive celebration",
+      "url": "https://www.networkrailmediacentre.co.uk/news/christmas-comes-early-to-hampton-court-station-as-completion-of-roof-renovation-marked-with-festive-celebration",
+      "description": null,
+      "published": "2026-12-21T17:11:00.000Z",
+      "updated": null,
+      "licence": "title-only",
+      "hints": {
+        "orgs": [
+          "network-rail"
+        ]
+      }
+    },
     {
       "sourceId": "network-rail",
       "sourceName": "Network Rail",
