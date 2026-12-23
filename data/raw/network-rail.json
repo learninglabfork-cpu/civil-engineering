@@ -1,6 +1,111 @@
 {
-  "lastSuccess": "2026-12-22T12:51:06.381Z",
+  "lastSuccess": "2026-12-23T12:30:11.812Z",
   "items": [
+    {
+      "sourceId": "network-rail",
+      "sourceName": "Network Rail",
+      "title": "Rail electrification powers ahead with Christmas switch-on",
+      "url": "https://www.networkrailmediacentre.co.uk/news/rail-electrification-powers-ahead-with-christmas-switch-on",
+      "description": null,
+      "published": "2026-12-23T12:00:00.000Z",
+      "updated": null,
+      "licence": "title-only",
+      "hints": {
+        "orgs": [
+          "network-rail"
+        ]
+      }
+    },
+    {
+      "sourceId": "network-rail",
+      "sourceName": "Network Rail",
+      "title": "Tomorrow: Customers encouraged to check before they travel as improvements take place on most critical section of South Western network",
+      "url": "https://www.networkrailmediacentre.co.uk/news/tomorrow-customers-encouraged-to-check-before-they-travel-as-improvements-take-place-on-most-critical-section-of-south-western-network",
+      "description": null,
+      "published": "2026-12-23T11:24:00.000Z",
+      "updated": null,
+      "licence": "title-only",
+      "hints": {
+        "orgs": [
+          "network-rail"
+        ]
+      }
+    },
+    {
+      "sourceId": "network-rail",
+      "sourceName": "Network Rail",
+      "title": "Kent level crossing users urged to take extra care as level crossing reopens",
+      "url": "https://www.networkrailmediacentre.co.uk/news/kent-level-crossing-users-urged-to-take-extra-care-as-level-crossing-reopens",
+      "description": null,
+      "published": "2026-12-23T10:30:00.000Z",
+      "updated": null,
+      "licence": "title-only",
+      "hints": {
+        "orgs": [
+          "network-rail"
+        ]
+      }
+    },
+    {
+      "sourceId": "network-rail",
+      "sourceName": "Network Rail",
+      "title": "New mural celebrating Rugby town unveiled at station",
+      "url": "https://www.networkrailmediacentre.co.uk/news/new-mural-celebrating-rugby-town-unveiled-at-station",
+      "description": null,
+      "published": "2026-12-23T09:59:00.000Z",
+      "updated": null,
+      "licence": "title-only",
+      "hints": {
+        "orgs": [
+          "network-rail"
+        ]
+      }
+    },
+    {
+      "sourceId": "network-rail",
+      "sourceName": "Network Rail",
+      "title": "Modernisation of Merseyrail power systems to continue this January",
+      "url": "https://www.networkrailmediacentre.co.uk/news/merseyrail-power-system-modernisation-continues-2027",
+      "description": null,
+      "published": "2026-12-23T09:06:00.000Z",
+      "updated": null,
+      "licence": "title-only",
+      "hints": {
+        "orgs": [
+          "network-rail"
+        ]
+      }
+    },
+    {
+      "sourceId": "network-rail",
+      "sourceName": "Network Rail",
+      "title": "Major programme of railway improvements planned for the Cambrian Line",
+      "url": "https://www.networkrailmediacentre.co.uk/news/major-programme-of-railway-improvements-planned-for-the-cambrian-line",
+      "description": null,
+      "published": "2026-12-22T14:00:00.000Z",
+      "updated": null,
+      "licence": "title-only",
+      "hints": {
+        "orgs": [
+          "network-rail"
+        ]
+      }
+    },
+    {
+      "sourceId": "network-rail",
+      "sourceName": "Network Rail",
+      "title": "Birmingham New Street spreads Christmas cheer to those most in need",
+      "url": "https://www.networkrailmediacentre.co.uk/news/birmingham-new-street-spreads-christmas-cheer-to-those-most-in-need",
+      "description": null,
+      "published": "2026-12-22T13:34:00.000Z",
+      "updated": null,
+      "licence": "title-only",
+      "hints": {
+        "orgs": [
+          "network-rail"
+        ]
+      }
+    },
     {
       "sourceId": "network-rail",
       "sourceName": "Network Rail",

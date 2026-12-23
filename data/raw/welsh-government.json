@@ -1,6 +1,96 @@
 {
-  "lastSuccess": "2026-12-22T12:51:06.381Z",
+  "lastSuccess": "2026-12-23T12:30:11.812Z",
   "items": [
+    {
+      "sourceId": "welsh-government",
+      "sourceName": "Welsh Government",
+      "title": "GP contract supports aim of more care closer to home",
+      "url": "https://www.gov.wales/gp-contract-supports-aim-more-care-closer-home",
+      "description": null,
+      "published": "2026-12-23T10:33:04.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "welsh-government"
+        ],
+        "nations": [
+          "wales"
+        ]
+      }
+    },
+    {
+      "sourceId": "welsh-government",
+      "sourceName": "Welsh Government",
+      "title": "Cabinet Minister for Health and Care response to latest NHS Activity and Performance data: October and November 2026",
+      "url": "https://www.gov.wales/cabinet-minister-health-and-care-response-latest-nhs-activity-and-performance-data-october-and",
+      "description": null,
+      "published": "2026-12-23T10:04:02.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "welsh-government"
+        ],
+        "nations": [
+          "wales"
+        ]
+      }
+    },
+    {
+      "sourceId": "welsh-government",
+      "sourceName": "Welsh Government",
+      "title": "Written Statement: General Medical Services Contract Negotiations for 2026-27",
+      "url": "https://www.gov.wales/written-statement-general-medical-services-contract-negotiations-2026-27",
+      "description": null,
+      "published": "2026-12-23T09:14:36.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "welsh-government"
+        ],
+        "nations": [
+          "wales"
+        ]
+      }
+    },
+    {
+      "sourceId": "welsh-government",
+      "sourceName": "Welsh Government",
+      "title": "Help is here this Christmas for anyone experiencing domestic abuse",
+      "url": "https://www.gov.wales/help-here-christmas-anyone-experiencing-domestic-abuse",
+      "description": null,
+      "published": "2026-12-22T23:01:00.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "welsh-government"
+        ],
+        "nations": [
+          "wales"
+        ]
+      }
+    },
+    {
+      "sourceId": "welsh-government",
+      "sourceName": "Welsh Government",
+      "title": "“We must all do our bit to help the NHS this winter” says First Minister",
+      "url": "https://www.gov.wales/we-must-all-do-our-bit-to-help-the-nhs-this-winter-says-first-minister",
+      "description": null,
+      "published": "2026-12-22T13:26:52.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "welsh-government"
+        ],
+        "nations": [
+          "wales"
+        ]
+      }
+    },
     {
       "sourceId": "welsh-government",
       "sourceName": "Welsh Government",

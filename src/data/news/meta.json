@@ -1,76 +1,76 @@
 {
-  "lastUpdated": "2026-12-22T12:51:06.381Z",
+  "lastUpdated": "2026-12-23T12:30:11.812Z",
   "sources": {
     "welsh-government": {
       "name": "Welsh Government",
-      "lastAttempt": "2026-12-22T12:51:06.381Z",
-      "lastSuccess": "2026-12-22T12:51:06.381Z",
+      "lastAttempt": "2026-12-23T12:30:11.812Z",
+      "lastSuccess": "2026-12-23T12:30:11.812Z",
       "lastError": null,
-      "fetched": 32,
+      "fetched": 33,
       "kept": 6
     },
     "dfi-ni": {
       "name": "Department for Infrastructure (NI)",
-      "lastAttempt": "2026-12-22T12:51:06.381Z",
-      "lastSuccess": "2026-12-22T12:51:06.381Z",
+      "lastAttempt": "2026-12-23T12:30:11.812Z",
+      "lastSuccess": "2026-12-23T12:30:11.812Z",
       "lastError": null,
-      "fetched": 2,
-      "kept": 6
+      "fetched": 4,
+      "kept": 8
     },
     "office-of-rail-and-road": {
       "name": "Office of Rail and Road",
-      "lastAttempt": "2026-12-22T12:51:06.381Z",
-      "lastSuccess": "2026-12-22T12:51:06.381Z",
+      "lastAttempt": "2026-12-23T12:30:11.812Z",
+      "lastSuccess": "2026-12-23T12:30:11.812Z",
       "lastError": null,
       "fetched": 1,
       "kept": 6
     },
     "network-rail": {
       "name": "Network Rail",
-      "lastAttempt": "2026-12-22T12:51:06.381Z",
-      "lastSuccess": "2026-12-22T12:51:06.381Z",
+      "lastAttempt": "2026-12-23T12:30:11.812Z",
+      "lastSuccess": "2026-12-23T12:30:11.812Z",
       "lastError": null,
       "fetched": 10,
-      "kept": 5
+      "kept": 8
     },
     "bga": {
       "name": "British Geotechnical Association",
-      "lastAttempt": "2026-12-22T12:51:06.381Z",
-      "lastSuccess": "2026-12-22T12:51:06.381Z",
+      "lastAttempt": "2026-12-23T12:30:11.812Z",
+      "lastSuccess": "2026-12-23T12:30:11.812Z",
       "lastError": null,
       "fetched": 0,
       "kept": 1
     },
     "govuk": {
       "name": "GOV.UK",
-      "lastAttempt": "2026-12-22T12:51:06.381Z",
-      "lastSuccess": "2026-12-22T12:51:06.381Z",
+      "lastAttempt": "2026-12-23T12:30:11.812Z",
+      "lastSuccess": "2026-12-23T12:30:11.812Z",
       "lastError": null,
-      "fetched": 338,
-      "kept": 880
+      "fetched": 321,
+      "kept": 882
     },
     "legislation": {
       "name": "legislation.gov.uk",
-      "lastAttempt": "2026-12-22T12:51:06.381Z",
-      "lastSuccess": "2026-12-22T12:51:06.381Z",
+      "lastAttempt": "2026-12-23T12:30:11.812Z",
+      "lastSuccess": "2026-12-23T12:30:11.812Z",
       "lastError": null,
       "fetched": 2,
-      "kept": 54
+      "kept": 53
     },
     "parliament-bills": {
       "name": "UK Parliament Bills",
-      "lastAttempt": "2026-12-22T12:51:06.381Z",
-      "lastSuccess": "2026-12-22T12:51:06.381Z",
+      "lastAttempt": "2026-12-23T12:30:11.812Z",
+      "lastSuccess": "2026-12-23T12:30:11.812Z",
       "lastError": null,
       "fetched": 34,
       "kept": 36
     },
     "transport-scotland": {
       "name": "Transport Scotland",
-      "lastAttempt": "2026-12-22T12:51:06.381Z",
-      "lastSuccess": "2026-12-22T12:51:06.381Z",
+      "lastAttempt": "2026-12-23T12:30:11.812Z",
+      "lastSuccess": "2026-12-23T12:30:11.812Z",
       "lastError": null,
-      "fetched": 4,
+      "fetched": 5,
       "kept": 25
     }
   }

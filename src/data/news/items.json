@@ -1,6 +1,220 @@
 {
-  "generatedAt": "2026-12-22T12:51:06.381Z",
+  "generatedAt": "2026-12-23T12:30:11.812Z",
   "items": [
+    {
+      "id": "c75184ab1fe69521",
+      "title": "Rail electrification powers ahead with Christmas switch-on",
+      "summary": null,
+      "summaryOrigin": null,
+      "sourceId": "network-rail",
+      "sourceName": "Network Rail",
+      "url": "https://www.networkrailmediacentre.co.uk/news/rail-electrification-powers-ahead-with-christmas-switch-on",
+      "published": "2026-12-23T12:00:00.000Z",
+      "updated": null,
+      "sectors": [
+        "rail"
+      ],
+      "contentType": "project",
+      "nations": [
+        "england",
+        "scotland",
+        "wales"
+      ],
+      "licence": "title-only",
+      "classification": {
+        "sectorRules": [
+          "rail: rail, electrification"
+        ],
+        "typeRule": "project-default",
+        "basis": "rule"
+      }
+    },
+    {
+      "id": "8ca4567c57187a4f",
+      "title": "Kent level crossing users urged to take extra care as level crossing reopens",
+      "summary": null,
+      "summaryOrigin": null,
+      "sourceId": "network-rail",
+      "sourceName": "Network Rail",
+      "url": "https://www.networkrailmediacentre.co.uk/news/kent-level-crossing-users-urged-to-take-extra-care-as-level-crossing-reopens",
+      "published": "2026-12-23T10:30:00.000Z",
+      "updated": null,
+      "sectors": [
+        "rail"
+      ],
+      "contentType": "project",
+      "nations": [
+        "england",
+        "scotland",
+        "wales"
+      ],
+      "licence": "title-only",
+      "classification": {
+        "sectorRules": [
+          "rail: level crossing"
+        ],
+        "typeRule": "project-default",
+        "basis": "rule"
+      }
+    },
+    {
+      "id": "329ba79c0fd2079b",
+      "title": "Active Travel Strategy Statement 2026",
+      "summary": "Active Travel Strategy Statement 2026 Date published: 23 December 2026 jordant Wed, 23/12/2026 - 08:29 The Department has published an overarching Strategy Statement, introducing a new Benefits Realisation Framework and Funding Framework for active travel In preparing this Statement, the…",
+      "summaryOrigin": "publisher-description",
+      "sourceId": "dfi-ni",
+      "sourceName": "Department for Infrastructure (NI)",
+      "url": "https://www.infrastructure-ni.gov.uk/publications/active-travel-strategy-statement-2026",
+      "published": "2026-12-23T08:29:47.000Z",
+      "updated": null,
+      "sectors": [
+        "highways"
+      ],
+      "contentType": "policy",
+      "nations": [
+        "northern-ireland"
+      ],
+      "licence": "OGL-3.0",
+      "classification": {
+        "sectorRules": [
+          "highways: active travel"
+        ],
+        "typeRule": "policy-and-regulation (title keyword)",
+        "basis": "rule"
+      }
+    },
+    {
+      "id": "cc41a07f5ef3320c",
+      "title": "Energy leads government’s drive to reindustrialise Britain",
+      "summary": "15 major energy infrastructure projects approved this year as Fosse Green Energy solar farm given the green light",
+      "summaryOrigin": "publisher-description",
+      "sourceId": "govuk",
+      "sourceName": "Department for Energy Security and Net Zero",
+      "url": "https://www.gov.uk/government/news/energy-leads-governments-drive-to-reindustrialise-britain",
+      "published": "2026-12-22T16:23:59.000Z",
+      "updated": null,
+      "sectors": [
+        "energy-nuclear"
+      ],
+      "contentType": "project",
+      "nations": [
+        "uk-wide"
+      ],
+      "licence": "OGL-3.0",
+      "classification": {
+        "sectorRules": [
+          "energy-nuclear: solar farm, energy infrastructure"
+        ],
+        "typeRule": "project-default",
+        "basis": "rule"
+      }
+    },
+    {
+      "id": "99e2b77b4fa382af",
+      "title": "Fosse Green Energy: development consent order, Planning Act 2008",
+      "summary": "Decision on an application for a solar farm in Lincolnshire, under the Planning Act 2008.",
+      "summaryOrigin": "publisher-description",
+      "sourceId": "govuk",
+      "sourceName": "Department for Energy Security and Net Zero",
+      "url": "https://www.gov.uk/government/publications/fosse-green-energy-development-consent-order-planning-act-2008",
+      "published": "2026-12-22T16:18:57.000Z",
+      "updated": null,
+      "sectors": [
+        "energy-nuclear"
+      ],
+      "contentType": "planning",
+      "nations": [
+        "uk-wide"
+      ],
+      "licence": "OGL-3.0",
+      "classification": {
+        "sectorRules": [
+          "default for department-for-energy-security-and-net-zero"
+        ],
+        "typeRule": "planning-decisions-and-consents (title keyword)",
+        "basis": "default"
+      }
+    },
+    {
+      "id": "1ee23f1324b438aa",
+      "title": "Fosse Green Energy development consent decision announced",
+      "summary": "The Fosse Green Energy DCO application has today been granted development consent by the Department for Energy Security and Net Zero.",
+      "summaryOrigin": "publisher-description",
+      "sourceId": "govuk",
+      "sourceName": "Planning Inspectorate",
+      "url": "https://www.gov.uk/government/news/fosse-green-energy-development-consent-decision-announced",
+      "published": "2026-12-22T14:50:54.000Z",
+      "updated": null,
+      "sectors": [
+        "cross-sector"
+      ],
+      "contentType": "planning",
+      "nations": [
+        "england"
+      ],
+      "licence": "OGL-3.0",
+      "classification": {
+        "sectorRules": [
+          "default for planning-inspectorate"
+        ],
+        "typeRule": "planning-decisions-and-consents (title keyword)",
+        "basis": "default"
+      }
+    },
+    {
+      "id": "58d74c92ef1e1472",
+      "title": "DfI Active Travel",
+      "summary": "DfI Active Traveljordant Tue, 22/12/2026 - 14:02 Topics: Active travel",
+      "summaryOrigin": "publisher-description",
+      "sourceId": "dfi-ni",
+      "sourceName": "Department for Infrastructure (NI)",
+      "url": "https://www.infrastructure-ni.gov.uk/contacts/dfi-active-travel",
+      "published": "2026-12-22T14:02:00.000Z",
+      "updated": null,
+      "sectors": [
+        "highways"
+      ],
+      "contentType": "project",
+      "nations": [
+        "northern-ireland"
+      ],
+      "licence": "OGL-3.0",
+      "classification": {
+        "sectorRules": [
+          "highways: active travel"
+        ],
+        "typeRule": "project-default",
+        "basis": "rule"
+      }
+    },
+    {
+      "id": "5db9a521ad5557d8",
+      "title": "Major programme of railway improvements planned for the Cambrian Line",
+      "summary": null,
+      "summaryOrigin": null,
+      "sourceId": "network-rail",
+      "sourceName": "Network Rail",
+      "url": "https://www.networkrailmediacentre.co.uk/news/major-programme-of-railway-improvements-planned-for-the-cambrian-line",
+      "published": "2026-12-22T14:00:00.000Z",
+      "updated": null,
+      "sectors": [
+        "rail"
+      ],
+      "contentType": "project",
+      "nations": [
+        "england",
+        "scotland",
+        "wales"
+      ],
+      "licence": "title-only",
+      "classification": {
+        "sectorRules": [
+          "rail: railway"
+        ],
+        "typeRule": "project-default",
+        "basis": "rule"
+      }
+    },
     {
       "id": "bc6e0240e6c8f070",
       "title": "Passengers urged to plan ahead as Christmas railway upgrades approach",
@@ -300,7 +514,7 @@
       "sourceName": "Department for Energy Security and Net Zero",
       "url": "https://www.gov.uk/government/consultations/enabling-interoperable-electric-vehicle-ev-smart-charging-and-vehicle-to-grid-v2g-technology",
       "published": "2026-12-21T09:30:00.000Z",
-      "updated": null,
+      "updated": "2026-12-23T10:30:08.000Z",
       "sectors": [
         "energy-nuclear"
       ],
@@ -1082,7 +1296,7 @@
       "sourceName": "Department for Energy Security and Net Zero",
       "url": "https://www.gov.uk/government/publications/dogger-bank-south-offshore-wind-farms-correction-of-errors-planning-act-2008",
       "published": "2026-12-17T00:00:00.000Z",
-      "updated": "2026-12-21T11:35:38.000Z",
+      "updated": "2026-12-22T16:19:21.000Z",
       "sectors": [
         "energy-nuclear"
       ],
@@ -1554,7 +1768,7 @@
       "sourceName": "Department for Energy Security and Net Zero",
       "url": "https://www.gov.uk/government/publications/dean-moor-solar-farm-correction-of-errors-planning-act-2008",
       "published": "2026-12-15T12:41:27.000Z",
-      "updated": "2026-12-21T11:35:39.000Z",
+      "updated": "2026-12-22T16:19:23.000Z",
       "sectors": [
         "energy-nuclear"
       ],
@@ -26520,58 +26734,6 @@
           "rail: railway"
         ],
         "typeRule": "standards-and-guidance (document type guidance)",
-        "basis": "rule"
-      }
-    },
-    {
-      "id": "c48f6d6117de6d9f",
-      "title": "The Building Safety Act 2022 (Commencement No. 6) (Wales) Regulations 2025",
-      "summary": "These Regulations are the sixth commencement regulations made under the Building Safety Act 2022 (“the 2022 Act”). Y Rheoliadau hyn yw’r chweched rheoliadau cychwyn sydd wedi eu gwneud o dan Ddeddf Diogelwch Adeiladau 2022 (“Deddf 2022”).",
-      "summaryOrigin": "publisher-description",
-      "sourceId": "legislation",
-      "sourceName": "legislation.gov.uk",
-      "url": "https://www.legislation.gov.uk/wsi/2025/1368/2025-12-12",
-      "published": "2025-12-23T12:12:26.000Z",
-      "updated": null,
-      "sectors": [
-        "buildings-safety"
-      ],
-      "contentType": "policy",
-      "nations": [
-        "wales"
-      ],
-      "licence": "OGL-3.0",
-      "classification": {
-        "sectorRules": [
-          "buildings-safety: building safety"
-        ],
-        "typeRule": "policy-and-regulation (title keyword)",
-        "basis": "rule"
-      }
-    },
-    {
-      "id": "78a92edfe238dad2",
-      "title": "Great Central Railway East Leake branch: Transport and Works Act order",
-      "summary": "Application for approval to provide a fine dining heritage railway experience from Ruddington to the Stanford Viaduct.",
-      "summaryOrigin": "publisher-description",
-      "sourceId": "govuk",
-      "sourceName": "Department for Transport",
-      "url": "https://www.gov.uk/government/publications/great-central-railway-east-leake-branch-transport-and-works-act-order",
-      "published": "2025-12-22T13:51:18.000Z",
-      "updated": "2026-11-26T18:35:12.000Z",
-      "sectors": [
-        "rail"
-      ],
-      "contentType": "planning",
-      "nations": [
-        "uk-wide"
-      ],
-      "licence": "OGL-3.0",
-      "classification": {
-        "sectorRules": [
-          "rail: railway"
-        ],
-        "typeRule": "planning-decisions-and-consents (title keyword)",
         "basis": "rule"
       }
     }

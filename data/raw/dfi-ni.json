@@ -1,6 +1,42 @@
 {
-  "lastSuccess": "2026-12-22T12:51:06.381Z",
+  "lastSuccess": "2026-12-23T12:30:11.812Z",
   "items": [
+    {
+      "sourceId": "dfi-ni",
+      "sourceName": "Department for Infrastructure (NI)",
+      "title": "Active Travel Strategy Statement 2026",
+      "url": "https://www.infrastructure-ni.gov.uk/publications/active-travel-strategy-statement-2026",
+      "description": "Active Travel Strategy Statement 2026 Date published: 23 December 2026 jordant Wed, 23/12/2026 - 08:29 The Department has published an overarching Strategy Statement, introducing a new Benefits Realisation Framework and Funding Framework for active travel In preparing this Statement, the Department has reflected on active travel delivery since key strategies were first published over a decade ago and drawn on delivery experience, lessons learned and key legislative change introduced by the Climate Change Act (Northern Ireland) 2022, to provide a clear strategic framework for implementation and accountability over the next ten years. File active-travel-strategy-statement-2026.pdf Adobe PDF (3.72 MB)",
+      "published": "2026-12-23T08:29:47.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "dfi-ni"
+        ],
+        "nations": [
+          "northern-ireland"
+        ]
+      }
+    },
+    {
+      "sourceId": "dfi-ni",
+      "sourceName": "Department for Infrastructure (NI)",
+      "title": "DfI Active Travel",
+      "url": "https://www.infrastructure-ni.gov.uk/contacts/dfi-active-travel",
+      "description": "DfI Active Traveljordant Tue, 22/12/2026 - 14:02 Topics: Active travel",
+      "published": "2026-12-22T14:02:00.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "dfi-ni"
+        ],
+        "nations": [
+          "northern-ireland"
+        ]
+      }
+    },
     {
       "sourceId": "dfi-ni",
       "sourceName": "Department for Infrastructure (NI)",

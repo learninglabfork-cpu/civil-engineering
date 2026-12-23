@@ -1,6 +1,58 @@
 {
-  "generatedAt": "2026-12-22T12:51:06.381Z",
+  "generatedAt": "2026-12-23T12:30:11.812Z",
   "items": [
+    {
+      "id": "c48f6d6117de6d9f",
+      "title": "The Building Safety Act 2022 (Commencement No. 6) (Wales) Regulations 2025",
+      "summary": "These Regulations are the sixth commencement regulations made under the Building Safety Act 2022 (“the 2022 Act”). Y Rheoliadau hyn yw’r chweched rheoliadau cychwyn sydd wedi eu gwneud o dan Ddeddf Diogelwch Adeiladau 2022 (“Deddf 2022”).",
+      "summaryOrigin": "publisher-description",
+      "sourceId": "legislation",
+      "sourceName": "legislation.gov.uk",
+      "url": "https://www.legislation.gov.uk/wsi/2025/1368/2025-12-12",
+      "published": "2025-12-23T12:12:26.000Z",
+      "updated": null,
+      "sectors": [
+        "buildings-safety"
+      ],
+      "contentType": "policy",
+      "nations": [
+        "wales"
+      ],
+      "licence": "OGL-3.0",
+      "classification": {
+        "sectorRules": [
+          "buildings-safety: building safety"
+        ],
+        "typeRule": "policy-and-regulation (title keyword)",
+        "basis": "rule"
+      }
+    },
+    {
+      "id": "78a92edfe238dad2",
+      "title": "Great Central Railway East Leake branch: Transport and Works Act order",
+      "summary": "Application for approval to provide a fine dining heritage railway experience from Ruddington to the Stanford Viaduct.",
+      "summaryOrigin": "publisher-description",
+      "sourceId": "govuk",
+      "sourceName": "Department for Transport",
+      "url": "https://www.gov.uk/government/publications/great-central-railway-east-leake-branch-transport-and-works-act-order",
+      "published": "2025-12-22T13:51:18.000Z",
+      "updated": "2026-11-26T18:35:12.000Z",
+      "sectors": [
+        "rail"
+      ],
+      "contentType": "planning",
+      "nations": [
+        "uk-wide"
+      ],
+      "licence": "OGL-3.0",
+      "classification": {
+        "sectorRules": [
+          "rail: railway"
+        ],
+        "typeRule": "planning-decisions-and-consents (title keyword)",
+        "basis": "rule"
+      }
+    },
     {
       "id": "b6c36cc7917bec5a",
       "title": "Hornsea Three Offshore Wind Farm: application for a safety zone, Energy Act 2004",
