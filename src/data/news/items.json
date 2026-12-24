@@ -1,6 +1,84 @@
 {
-  "generatedAt": "2026-12-23T12:30:11.812Z",
+  "generatedAt": "2026-12-24T12:39:06.411Z",
   "items": [
+    {
+      "id": "9bc0e12f7f3f093f",
+      "title": "Highways (Financing) Bill: 2nd reading (Lords)",
+      "summary": null,
+      "summaryOrigin": null,
+      "sourceId": "parliament-bills",
+      "sourceName": "UK Parliament",
+      "url": "https://bills.parliament.uk/bills/4290",
+      "published": "2026-12-24T12:18:50.000Z",
+      "updated": null,
+      "sectors": [
+        "highways"
+      ],
+      "contentType": "policy",
+      "nations": [
+        "uk-wide"
+      ],
+      "licence": "title-only",
+      "classification": {
+        "sectorRules": [
+          "highways: highways"
+        ],
+        "typeRule": "policy-and-regulation (title keyword)",
+        "basis": "rule"
+      }
+    },
+    {
+      "id": "1e08f32b73423045",
+      "title": "Independent review of the building safety regulatory regime: call for evidence",
+      "summary": "We are seeking views on and experiences of the building safety regulatory regime introduced under the Building Safety Act 2022.",
+      "summaryOrigin": "publisher-description",
+      "sourceId": "govuk",
+      "sourceName": "Ministry of Housing, Communities and Local Government",
+      "url": "https://www.gov.uk/government/calls-for-evidence/independent-review-of-the-building-safety-regulatory-regime-call-for-evidence",
+      "published": "2026-12-23T14:37:35.000Z",
+      "updated": null,
+      "sectors": [
+        "buildings-safety"
+      ],
+      "contentType": "policy",
+      "nations": [
+        "england"
+      ],
+      "licence": "OGL-3.0",
+      "classification": {
+        "sectorRules": [
+          "buildings-safety: building safety"
+        ],
+        "typeRule": "policy-and-regulation (title keyword)",
+        "basis": "rule"
+      }
+    },
+    {
+      "id": "549bbb353c6ad96e",
+      "title": "Rights of way guidance booklet",
+      "summary": "Guidance on procedures for considering objections to definitive map and public path orders.",
+      "summaryOrigin": "publisher-description",
+      "sourceId": "govuk",
+      "sourceName": "Planning Inspectorate",
+      "url": "https://www.gov.uk/government/publications/rights-of-way-guidance-booklet",
+      "published": "2026-12-23T14:30:17.000Z",
+      "updated": null,
+      "sectors": [
+        "cross-sector"
+      ],
+      "contentType": "standards",
+      "nations": [
+        "england"
+      ],
+      "licence": "OGL-3.0",
+      "classification": {
+        "sectorRules": [
+          "default for planning-inspectorate"
+        ],
+        "typeRule": "standards-and-guidance (title keyword)",
+        "basis": "default"
+      }
+    },
     {
       "id": "c75184ab1fe69521",
       "title": "Rail electrification powers ahead with Christmas switch-on",
@@ -371,32 +449,6 @@
         ],
         "typeRule": "standards-and-guidance (document type detailed_guide)",
         "basis": "default"
-      }
-    },
-    {
-      "id": "9bc0e12f7f3f093f",
-      "title": "Highways (Financing) Bill: 2nd reading (Lords)",
-      "summary": null,
-      "summaryOrigin": null,
-      "sourceId": "parliament-bills",
-      "sourceName": "UK Parliament",
-      "url": "https://bills.parliament.uk/bills/4290",
-      "published": "2026-12-21T14:01:37.000Z",
-      "updated": null,
-      "sectors": [
-        "highways"
-      ],
-      "contentType": "policy",
-      "nations": [
-        "uk-wide"
-      ],
-      "licence": "title-only",
-      "classification": {
-        "sectorRules": [
-          "highways: highways"
-        ],
-        "typeRule": "policy-and-regulation (title keyword)",
-        "basis": "rule"
       }
     },
     {
@@ -1480,7 +1532,7 @@
       "sourceName": "Department for Transport",
       "url": "https://www.gov.uk/government/speeches/hs2-6-monthly-report-to-parliament-december-2026",
       "published": "2026-12-16T13:08:00.000Z",
-      "updated": null,
+      "updated": "2026-12-23T14:01:40.000Z",
       "sectors": [
         "rail"
       ],
@@ -2841,32 +2893,6 @@
       "url": "https://www.gov.uk/government/publications/independent-review-of-the-building-safety-regulatory-regime-terms-of-reference",
       "published": "2026-12-07T14:10:49.000Z",
       "updated": null,
-      "sectors": [
-        "buildings-safety"
-      ],
-      "contentType": "policy",
-      "nations": [
-        "england"
-      ],
-      "licence": "OGL-3.0",
-      "classification": {
-        "sectorRules": [
-          "buildings-safety: building safety"
-        ],
-        "typeRule": "policy-and-regulation (title keyword)",
-        "basis": "rule"
-      }
-    },
-    {
-      "id": "1e08f32b73423045",
-      "title": "Independent review of the building safety regulatory regime: call for evidence",
-      "summary": "We are seeking views on and experiences of the building safety regulatory regime introduced under the Building Safety Act 2022.",
-      "summaryOrigin": "publisher-description",
-      "sourceId": "govuk",
-      "sourceName": "Ministry of Housing, Communities and Local Government",
-      "url": "https://www.gov.uk/government/calls-for-evidence/independent-review-of-the-building-safety-regulatory-regime-call-for-evidence",
-      "published": "2026-12-07T14:10:45.000Z",
-      "updated": "2026-12-15T23:59:07.000Z",
       "sectors": [
         "buildings-safety"
       ],
@@ -6883,32 +6909,6 @@
           "default for planning-inspectorate"
         ],
         "typeRule": "standards-and-guidance (document type detailed_guide)",
-        "basis": "default"
-      }
-    },
-    {
-      "id": "549bbb353c6ad96e",
-      "title": "Rights of way guidance booklet",
-      "summary": "Guidance on procedures for considering objections to definitive map and public path orders.",
-      "summaryOrigin": "publisher-description",
-      "sourceId": "govuk",
-      "sourceName": "Planning Inspectorate",
-      "url": "https://www.gov.uk/government/publications/rights-of-way-guidance-booklet",
-      "published": "2026-10-22T13:02:23.000Z",
-      "updated": "2026-12-16T08:59:35.000Z",
-      "sectors": [
-        "cross-sector"
-      ],
-      "contentType": "standards",
-      "nations": [
-        "england"
-      ],
-      "licence": "OGL-3.0",
-      "classification": {
-        "sectorRules": [
-          "default for planning-inspectorate"
-        ],
-        "typeRule": "standards-and-guidance (title keyword)",
         "basis": "default"
       }
     },

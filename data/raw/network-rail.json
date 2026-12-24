@@ -1,6 +1,36 @@
 {
-  "lastSuccess": "2026-12-23T12:30:11.812Z",
+  "lastSuccess": "2026-12-24T12:39:06.411Z",
   "items": [
+    {
+      "sourceId": "network-rail",
+      "sourceName": "Network Rail",
+      "title": "'Twas the night before Christmas and engineering work is about to begin",
+      "url": "https://www.networkrailmediacentre.co.uk/news/twas-the-night-before-christmas-and-engineering-work-is-about-to-begin",
+      "description": null,
+      "published": "2026-12-24T08:00:00.000Z",
+      "updated": null,
+      "licence": "title-only",
+      "hints": {
+        "orgs": [
+          "network-rail"
+        ]
+      }
+    },
+    {
+      "sourceId": "network-rail",
+      "sourceName": "Network Rail",
+      "title": "Last trains at Birmingham New Street today as passengers warned of busy Christmas journeys",
+      "url": "https://www.networkrailmediacentre.co.uk/news/last-trains-at-birmingham-new-street-today-as-passengers-warned-of-busy-christmas-journeys",
+      "description": null,
+      "published": "2026-12-23T14:14:00.000Z",
+      "updated": null,
+      "licence": "title-only",
+      "hints": {
+        "orgs": [
+          "network-rail"
+        ]
+      }
+    },
     {
       "sourceId": "network-rail",
       "sourceName": "Network Rail",

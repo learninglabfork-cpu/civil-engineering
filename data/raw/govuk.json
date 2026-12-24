@@ -1,6 +1,397 @@
 {
-  "lastSuccess": "2026-12-23T12:30:11.812Z",
+  "lastSuccess": "2026-12-24T12:39:06.411Z",
   "items": [
+    {
+      "sourceId": "govuk",
+      "sourceName": "Environment Agency",
+      "title": "River Thames: lock keeper service",
+      "url": "https://www.gov.uk/guidance/river-thames-lock-keeper-service",
+      "description": "Information on the lock keeper service on the River Thames.",
+      "published": "2026-12-24T12:00:00.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "environment-agency"
+        ],
+        "docType": "detailed_guide"
+      }
+    },
+    {
+      "sourceId": "govuk",
+      "sourceName": "Department for Environment, Food & Rural Affairs",
+      "title": "Join the list of authorised distance plant sellers",
+      "url": "https://www.gov.uk/guidance/join-the-list-of-authorised-distance-plant-sellers",
+      "description": "Add your business to the Animal and Plant Health Agency list of authorised distance plant sellers.",
+      "published": "2026-12-24T10:49:16.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "department-for-environment-food-rural-affairs",
+          "animal-and-plant-health-agency"
+        ],
+        "docType": "detailed_guide"
+      }
+    },
+    {
+      "sourceId": "govuk",
+      "sourceName": "Environment Agency",
+      "title": "River Thames: current river conditions",
+      "url": "https://www.gov.uk/guidance/river-thames-current-river-conditions",
+      "description": "The current conditions affecting boaters on the River Thames and what the warnings mean.",
+      "published": "2026-12-24T10:40:02.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "environment-agency"
+        ],
+        "docType": "detailed_guide"
+      }
+    },
+    {
+      "sourceId": "govuk",
+      "sourceName": "Ministry of Housing, Communities and Local Government",
+      "title": "Rough Sleeping Programme: Factsheet and Mythbuster",
+      "url": "https://www.gov.uk/government/news/rough-sleeping-programme-factsheet-and-mythbuster",
+      "description": "This factsheet clarifies misleading claims about the Government's Rough Sleeping Programme, including what constitutes an offer of a route off the streets",
+      "published": "2026-12-24T10:16:49.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "ministry-of-housing-communities-local-government"
+        ],
+        "docType": "government_response"
+      }
+    },
+    {
+      "sourceId": "govuk",
+      "sourceName": "Environment Agency",
+      "title": "Environment Agency investigations net £1.3 million for river work",
+      "url": "https://www.gov.uk/government/news/environment-agency-investigations-net-13-million-for-river-work",
+      "description": "Severn Trent Water to contribute to river restoration projects in West Midlands after 2 sewage discharge incidents caused environmental damage to watercourses.",
+      "published": "2026-12-24T09:59:35.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "environment-agency"
+        ],
+        "docType": "news_story"
+      }
+    },
+    {
+      "sourceId": "govuk",
+      "sourceName": "Environment Agency",
+      "title": "Short term groundwater pump and treat schemes: RPS 381",
+      "url": "https://www.gov.uk/government/publications/short-term-groundwater-pump-and-treat-schemes-rps-381",
+      "description": "Environment Agency regulatory position on groundwater abstractions for short term groundwater pump and treat schemes.",
+      "published": "2026-12-24T09:32:14.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "environment-agency"
+        ],
+        "docType": "guidance"
+      }
+    },
+    {
+      "sourceId": "govuk",
+      "sourceName": "Environment Agency",
+      "title": "Information to help boaters on the River Wye",
+      "url": "https://www.gov.uk/guidance/information-to-help-boaters-on-the-river-wye",
+      "description": "Details of access points, events and facilities on the River Wye.",
+      "published": "2026-12-24T09:14:57.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "environment-agency"
+        ],
+        "docType": "detailed_guide"
+      }
+    },
+    {
+      "sourceId": "govuk",
+      "sourceName": "Environment Agency",
+      "title": "CA11 0QZ, Christine Parr and four other individuals: environmental permit application advertisement - EPR/VP3127MK/A001",
+      "url": "https://www.gov.uk/government/publications/ca11-0qz-christine-parr-and-four-other-individuals-environmental-permit-application-advertisement-eprvp3127mka001",
+      "description": "View the application submitted by Christine Parr and four other individuals for Mellfell View, Penruddock, Penrith, Cumbria, CA11 0QZ.",
+      "published": "2026-12-24T08:44:30.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "environment-agency"
+        ],
+        "docType": "notice"
+      }
+    },
+    {
+      "sourceId": "govuk",
+      "sourceName": "Department for Environment, Food & Rural Affairs",
+      "title": "Christmas comes early for British food producers as government announces new export push to win back Europe",
+      "url": "https://www.gov.uk/government/news/christmas-comes-early-for-british-food-producers-as-government-announces-new-export-push-to-win-back-europe",
+      "description": "Government to launch new exports package to help British food and drink businesses sell to Europe under new trade deal",
+      "published": "2026-12-24T00:01:01.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "department-for-environment-food-rural-affairs"
+        ],
+        "docType": "press_release"
+      }
+    },
+    {
+      "sourceId": "govuk",
+      "sourceName": "Environment Agency",
+      "title": "GL51 9DT, SAPA PROFILES LIMITED: permit surrender issued - EPR/AP3531VW/S002",
+      "url": "https://www.gov.uk/government/publications/gl51-9dt-sapa-profiles-limited-permit-surrender-issued-eprap3531vws002",
+      "description": "View the surrender issued for Sapa Profiles Anodising Line, Cheltenham under the Industrial Emissions Directive.",
+      "published": "2026-12-23T17:06:00.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "environment-agency"
+        ],
+        "docType": "notice"
+      }
+    },
+    {
+      "sourceId": "govuk",
+      "sourceName": "Environment Agency",
+      "title": "PO30 3BX, WIGHT BUILDING MATERIALS LTD: environmental permit  issued - EPR/BP3935RX/V002",
+      "url": "https://www.gov.uk/government/publications/po30-3bx-wight-building-materials-ltd-environmental-permit-issued-eprbp3935rxv002",
+      "description": "View the permit issued for Blackwater Quarry, Blackwater under the Industrial Emissions Directive.",
+      "published": "2026-12-23T17:04:33.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "environment-agency"
+        ],
+        "docType": "notice"
+      }
+    },
+    {
+      "sourceId": "govuk",
+      "sourceName": "Office for Zero Emission Vehicles",
+      "title": "The Public Charge Point Regulations 2023 guidance",
+      "url": "https://www.gov.uk/government/publications/the-public-charge-point-regulations-2023-guidance",
+      "description": "Guidance on the Public Charge Point Regulations 2023 for operators of public electric vehicle charge points.",
+      "published": "2026-12-23T16:31:07.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "department-for-transport",
+          "office-for-zero-emission-vehicles"
+        ],
+        "docType": "guidance"
+      }
+    },
+    {
+      "sourceId": "govuk",
+      "sourceName": "Foreign, Commonwealth & Development Office",
+      "title": "Trade, aircraft and shipping sanctions, civil enforcement: guidance",
+      "url": "https://www.gov.uk/government/publications/trade-aircraft-and-shipping-sanctions-civil-enforcement-guidance",
+      "description": "Guidance on the Trade, Aircraft and Shipping Sanctions (Civil Enforcement) Regulations 2024.",
+      "published": "2026-12-23T15:39:40.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "department-for-transport",
+          "foreign-commonwealth-development-office",
+          "department-for-business-innovation-science-and-trade",
+          "department-for-business-and-trade"
+        ],
+        "docType": "statutory_guidance"
+      }
+    },
+    {
+      "sourceId": "govuk",
+      "sourceName": "Environment Agency",
+      "title": "Man arrested for waste dumping at Knowsley site",
+      "url": "https://www.gov.uk/government/news/man-arrested-for-waste-dumping-at-knowsley-site",
+      "description": "Arrest made as part of Environment Agency investigation, supported by Lancashire Police",
+      "published": "2026-12-23T15:29:22.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "environment-agency",
+          "department-for-environment-food-rural-affairs"
+        ],
+        "docType": "press_release"
+      }
+    },
+    {
+      "sourceId": "govuk",
+      "sourceName": "Department for Environment, Food & Rural Affairs",
+      "title": "How subsidy control applies to agriculture: guidance for public authorities",
+      "url": "https://www.gov.uk/government/publications/how-subsidy-control-applies-to-agriculture-guidance-for-public-authorities",
+      "description": "How public authorities apply the UK subsidy control rules when they give agricultural subsidies or design agricultural subsidy schemes.",
+      "published": "2026-12-23T15:18:03.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "department-for-environment-food-rural-affairs"
+        ],
+        "docType": "guidance"
+      }
+    },
+    {
+      "sourceId": "govuk",
+      "sourceName": "Department for Environment, Food & Rural Affairs",
+      "title": "Pollinator Action Plan 2026 to 2031",
+      "url": "https://www.gov.uk/government/publications/pollinator-action-plan-2026-to-2031",
+      "description": "This action plan for 2026 to 2031 sets out how we will continue to work with valued partners to address the needs of pollinators.",
+      "published": "2026-12-23T14:49:10.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "department-for-environment-food-rural-affairs"
+        ],
+        "docType": "policy_paper"
+      }
+    },
+    {
+      "sourceId": "govuk",
+      "sourceName": "Department for Environment, Food & Rural Affairs",
+      "title": "Bird flu (avian influenza): latest situation in England",
+      "url": "https://www.gov.uk/guidance/bird-flu-avian-influenza-latest-situation-in-england",
+      "description": "Find out about the latest bird flu situation in England and guidance for bird keepers and the public.",
+      "published": "2026-12-23T14:38:30.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "department-for-environment-food-rural-affairs",
+          "animal-and-plant-health-agency"
+        ],
+        "docType": "detailed_guide"
+      }
+    },
+    {
+      "sourceId": "govuk",
+      "sourceName": "Ministry of Housing, Communities and Local Government",
+      "title": "Independent review of the building safety regulatory regime: call for evidence",
+      "url": "https://www.gov.uk/government/calls-for-evidence/independent-review-of-the-building-safety-regulatory-regime-call-for-evidence",
+      "description": "We are seeking views on and experiences of the building safety regulatory regime introduced under the Building Safety Act 2022.",
+      "published": "2026-12-23T14:37:35.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "ministry-of-housing-communities-local-government"
+        ],
+        "docType": "open_call_for_evidence"
+      }
+    },
+    {
+      "sourceId": "govuk",
+      "sourceName": "Planning Inspectorate",
+      "title": "Rights of way guidance booklet",
+      "url": "https://www.gov.uk/government/publications/rights-of-way-guidance-booklet",
+      "description": "Guidance on procedures for considering objections to definitive map and public path orders.",
+      "published": "2026-12-23T14:30:17.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "planning-inspectorate"
+        ],
+        "docType": "guidance"
+      }
+    },
+    {
+      "sourceId": "govuk",
+      "sourceName": "Environment Agency",
+      "title": "WR5 3PE, CPC Civils Limited: environmental: permit application advertisement EPR/CP3125UW/A001",
+      "url": "https://www.gov.uk/government/publications/wr5-3pe-cpc-civils-limited-environmental-permit-application-advertisement-eprcp3125uwa001",
+      "description": "View the application submitted by CPC Civils Limited: Kerswell Green, Kerswell Green Village, Worcester, WR5 3PE",
+      "published": "2026-12-23T13:41:33.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "environment-agency"
+        ],
+        "docType": "notice"
+      }
+    },
+    {
+      "sourceId": "govuk",
+      "sourceName": "Environment Agency",
+      "title": "HU17 7NG, Stuart Smith: environmental: permit application advertisement EPR/HP3728UV/A001",
+      "url": "https://www.gov.uk/government/publications/hu17-7ng-stuart-smith-environmental-permit-application-advertisement-eprhp3728uva001",
+      "description": "View the application submitted by Stuart Smith: Birch Trees, Grange Road, Beverley, HU17 7NG",
+      "published": "2026-12-23T13:41:04.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "environment-agency"
+        ],
+        "docType": "notice"
+      }
+    },
+    {
+      "sourceId": "govuk",
+      "sourceName": "Environment Agency",
+      "title": "GU10 2NA, Mr Guy Desbarats and Ms Isabel Desbarats: environmental: permit application advertisement EPR/RP3220UP/A001",
+      "url": "https://www.gov.uk/government/publications/gu10-2na-mr-guy-desbarats-and-ms-isabel-desbarats-environmental-permit-application-advertisement-eprrp3220upa001",
+      "description": "View the application submitted by Mr Guy Desbarats and Ms Isabel Desbarats: Orchard Gardens, Old Barn Lane, Farnham, GU10 2NA",
+      "published": "2026-12-23T13:40:41.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "environment-agency"
+        ],
+        "docType": "notice"
+      }
+    },
+    {
+      "sourceId": "govuk",
+      "sourceName": "Department for Environment, Food & Rural Affairs",
+      "title": "Fishing opportunities for British fishing boats: determinations published in 2026",
+      "url": "https://www.gov.uk/government/publications/fishing-opportunities-for-british-fishing-boats-determinations-published-in-2026",
+      "description": "This sets out fishing opportunities for British fishing boats for certain fish stocks and groups of fish stocks published in 2026.",
+      "published": "2026-12-23T13:00:05.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "department-for-environment-food-rural-affairs"
+        ],
+        "docType": "decision"
+      }
+    },
+    {
+      "sourceId": "govuk",
+      "sourceName": "Department for Environment, Food & Rural Affairs",
+      "title": "Fishing opportunities for British fishing boats: summary of current determinations",
+      "url": "https://www.gov.uk/government/publications/fishing-opportunities-for-british-fishing-boats-summary-of-current-determinations",
+      "description": "Summary of the determinations that set out current fishing opportunities for certain fish stocks.",
+      "published": "2026-12-23T13:00:05.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "department-for-environment-food-rural-affairs"
+        ],
+        "docType": "guidance"
+      }
+    },
     {
       "sourceId": "govuk",
       "sourceName": "Department for Environment, Food & Rural Affairs",
@@ -57,7 +448,7 @@
       "title": "Waste company director pays £80,170 for flouting regulations",
       "url": "https://www.gov.uk/government/news/waste-company-director-pays-80170-for-flouting-regulations",
       "description": "An investigation by the Environment Agency has ended in the prosecution of a director for ignoring permitting regulations in storing refrigeration units.",
-      "published": "2026-12-23T10:47:47.000Z",
+      "published": "2026-12-23T10:47:00.000Z",
       "updated": null,
       "licence": "OGL-3.0",
       "hints": {
@@ -65,22 +456,6 @@
           "environment-agency"
         ],
         "docType": "news_story"
-      }
-    },
-    {
-      "sourceId": "govuk",
-      "sourceName": "Environment Agency",
-      "title": "River Thames: current river conditions",
-      "url": "https://www.gov.uk/guidance/river-thames-current-river-conditions",
-      "description": "The current conditions affecting boaters on the River Thames and what the warnings mean.",
-      "published": "2026-12-23T10:41:20.000Z",
-      "updated": null,
-      "licence": "OGL-3.0",
-      "hints": {
-        "orgs": [
-          "environment-agency"
-        ],
-        "docType": "detailed_guide"
       }
     },
     {
@@ -170,7 +545,7 @@
       "url": "https://www.gov.uk/government/calls-for-evidence/improving-the-management-of-heavy-goods-vehicle-hgv-movements-short-straits-and-elsewhere",
       "description": "Seeks evidence on improving heavy goods vehicles (HGVs) management on the strategic road network, focusing on Short Straits journeys during disruptions and opportunities to provide benefits in Kent.",
       "published": "2026-12-23T09:30:00.000Z",
-      "updated": null,
+      "updated": "2026-12-24T10:00:06.000Z",
       "licence": "OGL-3.0",
       "hints": {
         "orgs": [
@@ -245,23 +620,6 @@
     },
     {
       "sourceId": "govuk",
-      "sourceName": "Department for Environment, Food & Rural Affairs",
-      "title": "Bird flu (avian influenza): latest situation in England",
-      "url": "https://www.gov.uk/guidance/bird-flu-avian-influenza-latest-situation-in-england",
-      "description": "Find out about the latest bird flu situation in England and guidance for bird keepers and the public.",
-      "published": "2026-12-22T18:09:07.000Z",
-      "updated": null,
-      "licence": "OGL-3.0",
-      "hints": {
-        "orgs": [
-          "department-for-environment-food-rural-affairs",
-          "animal-and-plant-health-agency"
-        ],
-        "docType": "detailed_guide"
-      }
-    },
-    {
-      "sourceId": "govuk",
       "sourceName": "Department for Energy Security and Net Zero",
       "title": "UK ETS: Activity level report template",
       "url": "https://www.gov.uk/government/publications/uk-ets-activity-level-report-template",
@@ -331,7 +689,7 @@
       "url": "https://www.gov.uk/guidance/river-thames-restrictions-and-closures",
       "description": "Navigation on the River Thames may be restricted or closed in certain areas. Find out where and when these restrictions and closures are.",
       "published": "2026-12-22T16:21:02.000Z",
-      "updated": null,
+      "updated": "2026-12-24T11:57:16.000Z",
       "licence": "OGL-3.0",
       "hints": {
         "orgs": [
@@ -444,7 +802,7 @@
       "url": "https://www.gov.uk/government/publications/ba4-4fu-mr-j-r-turner-and-mrs-j-m-turner-environmental-permit-application-advertisement-eprzp3220uka001",
       "description": "View the application submitted by Mr J R Turner and Mrs J M Turner for Mendip Lavender (Field 2947), Old Frome Road, Shepton Mallet, BA4 4FU.",
       "published": "2026-12-22T15:12:04.000Z",
-      "updated": null,
+      "updated": "2026-12-24T08:13:48.000Z",
       "licence": "OGL-3.0",
       "hints": {
         "orgs": [
@@ -476,7 +834,7 @@
       "url": "https://www.gov.uk/government/publications/co9-3au-moira-wilson-turner-environmental-permit-application-advertisement-eprkp3329uza001",
       "description": "View the application submitted by Moira Wilson-Turner: for Kings House, Audley End, Halstead, CO9 3AU",
       "published": "2026-12-22T15:10:54.000Z",
-      "updated": null,
+      "updated": "2026-12-24T08:13:48.000Z",
       "licence": "OGL-3.0",
       "hints": {
         "orgs": [
@@ -607,7 +965,7 @@
       "url": "https://www.gov.uk/government/publications/ng22-8pb-egdon-resources-uk-limited-permit-surrender-issued-eprwp3934gns005",
       "description": "View the surrender issued for Kirklington Oil Production Site, Newark under the Industrial Emissions Directive.",
       "published": "2026-12-22T11:05:56.000Z",
-      "updated": null,
+      "updated": "2026-12-23T12:47:24.000Z",
       "licence": "OGL-3.0",
       "hints": {
         "orgs": [
@@ -623,7 +981,7 @@
       "url": "https://www.gov.uk/government/publications/sl0-9jq-amazon-data-services-uk-limited-environmental-permit-issued-eprtp3621mma001",
       "description": "View the permit issued for Ridgeway Data Centre Emergency Back Up Generation Facility, Iver under the Industrial Emissions Directive.",
       "published": "2026-12-22T10:55:53.000Z",
-      "updated": null,
+      "updated": "2026-12-23T12:52:58.000Z",
       "licence": "OGL-3.0",
       "hints": {
         "orgs": [
@@ -1077,22 +1435,6 @@
           "department-for-environment-food-rural-affairs"
         ],
         "docType": "press_release"
-      }
-    },
-    {
-      "sourceId": "govuk",
-      "sourceName": "Ministry of Housing, Communities and Local Government",
-      "title": "Rough Sleeping Programme: Factsheet and Mythbuster",
-      "url": "https://www.gov.uk/government/news/rough-sleeping-programme-factsheet-and-mythbuster",
-      "description": "This factsheet clarifies misleading claims about the Government's Rough Sleeping Programme, including what constitutes an offer of a route off the streets",
-      "published": "2026-12-21T11:20:48.000Z",
-      "updated": null,
-      "licence": "OGL-3.0",
-      "hints": {
-        "orgs": [
-          "ministry-of-housing-communities-local-government"
-        ],
-        "docType": "government_response"
       }
     },
     {
@@ -2411,7 +2753,7 @@
       "url": "https://www.gov.uk/government/publications/sp3-4sp-stephen-fair-environmental-permit-application-advertisement-eprxp3120um",
       "description": "View the application submitted by Stephen Fair for Willow End Cottage, 28 New Street, Salisbury, Wiltshire, SP3 4SP",
       "published": "2026-12-18T09:53:19.000Z",
-      "updated": "2026-12-22T15:21:00.000Z",
+      "updated": "2026-12-23T13:19:30.000Z",
       "licence": "OGL-3.0",
       "hints": {
         "orgs": [
@@ -2427,7 +2769,7 @@
       "url": "https://www.gov.uk/government/publications/bb9-0he-pendle-borough-council-environmental-permit-application-advertisement-eprpp3327mx",
       "description": "View the application submitted by Pendle Borough Council for Land adjacent to Halifax Road, Nelson, BB9 0HE.",
       "published": "2026-12-18T09:52:37.000Z",
-      "updated": "2026-12-23T12:29:25.000Z",
+      "updated": "2026-12-24T08:13:48.000Z",
       "licence": "OGL-3.0",
       "hints": {
         "orgs": [
@@ -2549,22 +2891,6 @@
           "department-for-transport"
         ],
         "docType": "guidance"
-      }
-    },
-    {
-      "sourceId": "govuk",
-      "sourceName": "Environment Agency",
-      "title": "River Thames: lock keeper service",
-      "url": "https://www.gov.uk/guidance/river-thames-lock-keeper-service",
-      "description": "Information on the lock keeper service on the River Thames.",
-      "published": "2026-12-18T09:00:07.000Z",
-      "updated": "2026-12-23T10:41:22.000Z",
-      "licence": "OGL-3.0",
-      "hints": {
-        "orgs": [
-          "environment-agency"
-        ],
-        "docType": "detailed_guide"
       }
     },
     {
@@ -3919,7 +4245,7 @@
       "url": "https://www.gov.uk/government/publications/so24-9dr-mr-roy-wyeth-and-mrs-shirley-wyeth-environmental-permit-application-advertisement-eprtp3229uda001",
       "description": "View the application submitted by Mr Roy Wyeth and Mrs Shirley Wyeth for Ruxlea, Basingstoke Road, Alresford, SO24 9DR.",
       "published": "2026-12-16T15:22:42.000Z",
-      "updated": "2026-12-22T15:21:00.000Z",
+      "updated": "2026-12-23T13:19:30.000Z",
       "licence": "OGL-3.0",
       "hints": {
         "orgs": [
@@ -3935,7 +4261,7 @@
       "url": "https://www.gov.uk/government/publications/cv6-6hn-taylor-wimpey-uk-limited-environmental-permit-application-advertisement-eprhp3120uca001",
       "description": "View the application submitted by Taylor Wimpey UK Limited for Wilson's Lane, Coventry, Old Farm Lane, Coventry, CV6 6HN.",
       "published": "2026-12-16T15:22:12.000Z",
-      "updated": "2026-12-23T12:29:25.000Z",
+      "updated": "2026-12-24T08:13:48.000Z",
       "licence": "OGL-3.0",
       "hints": {
         "orgs": [
@@ -3951,7 +4277,7 @@
       "url": "https://www.gov.uk/government/publications/tn21-8ub-mr-ian-knight-environmental-permit-application-advertisement-eprnp3829usa001",
       "description": "View the application submitted by Mr Ian Knight for Broomham, Street End Lane, Heathfield, TN21 8UB.",
       "published": "2026-12-16T15:20:21.000Z",
-      "updated": "2026-12-22T15:21:00.000Z",
+      "updated": "2026-12-23T13:19:30.000Z",
       "licence": "OGL-3.0",
       "hints": {
         "orgs": [
@@ -3967,7 +4293,7 @@
       "url": "https://www.gov.uk/government/publications/ex39-3ng-kier-integrated-services-limited-environmental-permit-application-advertisement-eprep3329uga001",
       "description": "View the application submitted by Kier Integrated Services Limited for Kenwith Dam, Northern Road, Bideford, EX39 3NG.",
       "published": "2026-12-16T15:19:42.000Z",
-      "updated": "2026-12-23T12:29:24.000Z",
+      "updated": "2026-12-24T08:13:48.000Z",
       "licence": "OGL-3.0",
       "hints": {
         "orgs": [
@@ -4065,7 +4391,7 @@
       "url": "https://www.gov.uk/government/publications/ng12-2ju-moy-park-limited-environmental-permit-issued-eprdp3235qwv003",
       "description": "View the permit issued for Stack Field Farm, Nottingham under the Industrial Emissions Directive.",
       "published": "2026-12-16T13:30:42.000Z",
-      "updated": "2026-12-22T15:53:03.000Z",
+      "updated": "2026-12-23T12:47:24.000Z",
       "licence": "OGL-3.0",
       "hints": {
         "orgs": [
@@ -4097,7 +4423,7 @@
       "url": "https://www.gov.uk/government/speeches/hs2-6-monthly-report-to-parliament-december-2026",
       "description": "High Speed Two (HS2) updates on the programme reset, delivery progress, counter fraud measures, the Euston Delivery Company and expenditure.",
       "published": "2026-12-16T13:08:00.000Z",
-      "updated": null,
+      "updated": "2026-12-23T14:01:40.000Z",
       "licence": "OGL-3.0",
       "hints": {
         "orgs": [
@@ -4148,7 +4474,7 @@
       "url": "https://www.gov.uk/government/publications/access-to-information-and-individual-rights-privacy-notice",
       "description": "Find out how Defra collects, uses and protects your personal data when you make a request for information or exercise your rights under UK data protection legislation.",
       "published": "2026-12-16T12:36:00.000Z",
-      "updated": null,
+      "updated": "2026-12-23T14:12:51.000Z",
       "licence": "OGL-3.0",
       "hints": {
         "orgs": [
@@ -7825,22 +8151,6 @@
           "ministry-of-housing-communities-local-government"
         ],
         "docType": "guidance"
-      }
-    },
-    {
-      "sourceId": "govuk",
-      "sourceName": "Ministry of Housing, Communities and Local Government",
-      "title": "Independent review of the building safety regulatory regime: call for evidence",
-      "url": "https://www.gov.uk/government/calls-for-evidence/independent-review-of-the-building-safety-regulatory-regime-call-for-evidence",
-      "description": "We are seeking views on and experiences of the building safety regulatory regime introduced under the Building Safety Act 2022.",
-      "published": "2026-12-07T14:10:45.000Z",
-      "updated": "2026-12-15T23:59:07.000Z",
-      "licence": "OGL-3.0",
-      "hints": {
-        "orgs": [
-          "ministry-of-housing-communities-local-government"
-        ],
-        "docType": "open_call_for_evidence"
       }
     },
     {
@@ -15952,22 +16262,6 @@
     {
       "sourceId": "govuk",
       "sourceName": "Environment Agency",
-      "title": "Short term groundwater pump and treat schemes: RPS 381",
-      "url": "https://www.gov.uk/government/publications/short-term-groundwater-pump-and-treat-schemes-rps-381",
-      "description": "Environment Agency regulatory position on groundwater abstractions for short term groundwater pump and treat schemes.",
-      "published": "2026-11-16T17:12:59.000Z",
-      "updated": "2026-12-18T15:44:07.000Z",
-      "licence": "OGL-3.0",
-      "hints": {
-        "orgs": [
-          "environment-agency"
-        ],
-        "docType": "guidance"
-      }
-    },
-    {
-      "sourceId": "govuk",
-      "sourceName": "Environment Agency",
       "title": "Upper Mersey abstraction licensing strategy",
       "url": "https://www.gov.uk/government/publications/upper-mersey-abstraction-licensing-strategy",
       "description": "The Environment Agency's approach to managing new and existing abstraction and impoundment within the Upper Mersey catchment.",
@@ -15995,23 +16289,6 @@
           "environment-agency"
         ],
         "docType": "news_story"
-      }
-    },
-    {
-      "sourceId": "govuk",
-      "sourceName": "Department for Environment, Food & Rural Affairs",
-      "title": "Join the list of authorised distance plant sellers",
-      "url": "https://www.gov.uk/guidance/join-the-list-of-authorised-distance-plant-sellers",
-      "description": "Add your business to the Animal and Plant Health Agency list of authorised distance plant sellers.",
-      "published": "2026-11-16T14:31:14.000Z",
-      "updated": null,
-      "licence": "OGL-3.0",
-      "hints": {
-        "orgs": [
-          "department-for-environment-food-rural-affairs",
-          "animal-and-plant-health-agency"
-        ],
-        "docType": "detailed_guide"
       }
     },
     {
@@ -19441,38 +19718,6 @@
     {
       "sourceId": "govuk",
       "sourceName": "Department for Environment, Food & Rural Affairs",
-      "title": "Fishing opportunities for British fishing boats: determinations published in 2026",
-      "url": "https://www.gov.uk/government/publications/fishing-opportunities-for-british-fishing-boats-determinations-published-in-2026",
-      "description": "This sets out fishing opportunities for British fishing boats for certain fish stocks and groups of fish stocks published in 2026.",
-      "published": "2026-11-02T15:00:03.000Z",
-      "updated": "2026-12-18T15:26:51.000Z",
-      "licence": "OGL-3.0",
-      "hints": {
-        "orgs": [
-          "department-for-environment-food-rural-affairs"
-        ],
-        "docType": "decision"
-      }
-    },
-    {
-      "sourceId": "govuk",
-      "sourceName": "Department for Environment, Food & Rural Affairs",
-      "title": "Fishing opportunities for British fishing boats: summary of current determinations",
-      "url": "https://www.gov.uk/government/publications/fishing-opportunities-for-british-fishing-boats-summary-of-current-determinations",
-      "description": "Summary of the determinations that set out current fishing opportunities for certain fish stocks.",
-      "published": "2026-11-02T15:00:03.000Z",
-      "updated": "2026-12-18T15:26:51.000Z",
-      "licence": "OGL-3.0",
-      "hints": {
-        "orgs": [
-          "department-for-environment-food-rural-affairs"
-        ],
-        "docType": "guidance"
-      }
-    },
-    {
-      "sourceId": "govuk",
-      "sourceName": "Department for Environment, Food & Rural Affairs",
       "title": "River modelling: technical standards and assessment",
       "url": "https://www.gov.uk/government/publications/river-modelling-technical-standards-and-assessment",
       "description": "Standards for the flood risk management industry on how to build and review hydraulic models and provide evidence for flood risk management decisions.",
@@ -21340,22 +21585,6 @@
           "department-for-energy-security-and-net-zero"
         ],
         "docType": "open_consultation"
-      }
-    },
-    {
-      "sourceId": "govuk",
-      "sourceName": "Planning Inspectorate",
-      "title": "Rights of way guidance booklet",
-      "url": "https://www.gov.uk/government/publications/rights-of-way-guidance-booklet",
-      "description": "Guidance on procedures for considering objections to definitive map and public path orders.",
-      "published": "2026-10-22T13:02:23.000Z",
-      "updated": "2026-12-16T08:59:35.000Z",
-      "licence": "OGL-3.0",
-      "hints": {
-        "orgs": [
-          "planning-inspectorate"
-        ],
-        "docType": "guidance"
       }
     },
     {
@@ -27936,22 +28165,6 @@
           "department-for-transport"
         ],
         "docType": "press_release"
-      }
-    },
-    {
-      "sourceId": "govuk",
-      "sourceName": "Environment Agency",
-      "title": "Information to help boaters on the River Wye",
-      "url": "https://www.gov.uk/guidance/information-to-help-boaters-on-the-river-wye",
-      "description": "Details of access points, events and facilities on the River Wye.",
-      "published": "2026-09-24T17:04:24.000Z",
-      "updated": null,
-      "licence": "OGL-3.0",
-      "hints": {
-        "orgs": [
-          "environment-agency"
-        ],
-        "docType": "detailed_guide"
       }
     },
     {

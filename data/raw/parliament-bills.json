@@ -1,13 +1,45 @@
 {
-  "lastSuccess": "2026-12-23T12:30:11.812Z",
+  "lastSuccess": "2026-12-24T12:39:06.411Z",
   "items": [
+    {
+      "sourceId": "parliament-bills",
+      "sourceName": "UK Parliament",
+      "title": "Highways (Financing) Bill: 2nd reading (Lords)",
+      "url": "https://bills.parliament.uk/bills/4290",
+      "description": null,
+      "published": "2026-12-24T12:18:50.000Z",
+      "updated": null,
+      "licence": "title-only",
+      "hints": {
+        "orgs": [
+          "parliament-bills"
+        ],
+        "docType": "bill"
+      }
+    },
+    {
+      "sourceId": "parliament-bills",
+      "sourceName": "UK Parliament",
+      "title": "Financial Services and Markets Bill [HL]: Report stage (Commons)",
+      "url": "https://bills.parliament.uk/bills/4129",
+      "description": null,
+      "published": "2026-12-24T12:12:43.000Z",
+      "updated": null,
+      "licence": "title-only",
+      "hints": {
+        "orgs": [
+          "parliament-bills"
+        ],
+        "docType": "bill"
+      }
+    },
     {
       "sourceId": "parliament-bills",
       "sourceName": "UK Parliament",
       "title": "Health Bill: Report stage (Lords)",
       "url": "https://bills.parliament.uk/bills/4124",
       "description": null,
-      "published": "2026-12-22T16:26:46.000Z",
+      "published": "2026-12-23T17:29:36.000Z",
       "updated": null,
       "licence": "title-only",
       "hints": {
@@ -56,22 +88,6 @@
       "url": "https://bills.parliament.uk/bills/4158",
       "description": null,
       "published": "2026-12-22T11:10:09.000Z",
-      "updated": null,
-      "licence": "title-only",
-      "hints": {
-        "orgs": [
-          "parliament-bills"
-        ],
-        "docType": "bill"
-      }
-    },
-    {
-      "sourceId": "parliament-bills",
-      "sourceName": "UK Parliament",
-      "title": "Highways (Financing) Bill: 2nd reading (Lords)",
-      "url": "https://bills.parliament.uk/bills/4290",
-      "description": null,
-      "published": "2026-12-21T14:01:37.000Z",
       "updated": null,
       "licence": "title-only",
       "hints": {
@@ -184,22 +200,6 @@
       "url": "https://bills.parliament.uk/bills/4126",
       "description": null,
       "published": "2026-12-17T20:54:34.000Z",
-      "updated": null,
-      "licence": "title-only",
-      "hints": {
-        "orgs": [
-          "parliament-bills"
-        ],
-        "docType": "bill"
-      }
-    },
-    {
-      "sourceId": "parliament-bills",
-      "sourceName": "UK Parliament",
-      "title": "Financial Services and Markets Bill [HL]: Report stage (Commons)",
-      "url": "https://bills.parliament.uk/bills/4129",
-      "description": null,
-      "published": "2026-12-17T19:55:24.000Z",
       "updated": null,
       "licence": "title-only",
       "hints": {
