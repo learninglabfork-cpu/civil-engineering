@@ -1,6 +1,22 @@
 {
-  "lastSuccess": "2026-12-24T12:39:06.411Z",
+  "lastSuccess": "2026-12-25T12:25:37.160Z",
   "items": [
+    {
+      "sourceId": "govuk",
+      "sourceName": "Department for Environment, Food & Rural Affairs",
+      "title": "Businesses approved to export to the EU",
+      "url": "https://www.gov.uk/government/publications/businesses-approved-to-export-to-the-eu",
+      "description": "Check if your business in Great Britain or one of the Crown Dependencies is approved to export to the EU and find out what your TRACES number is.",
+      "published": "2026-12-24T14:41:33.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "department-for-environment-food-rural-affairs"
+        ],
+        "docType": "guidance"
+      }
+    },
     {
       "sourceId": "govuk",
       "sourceName": "Environment Agency",
@@ -4903,22 +4919,6 @@
           "environment-agency"
         ],
         "docType": "notice"
-      }
-    },
-    {
-      "sourceId": "govuk",
-      "sourceName": "Department for Environment, Food & Rural Affairs",
-      "title": "Businesses approved to export to the EU",
-      "url": "https://www.gov.uk/government/publications/businesses-approved-to-export-to-the-eu",
-      "description": "Check if your business in Great Britain or one of the Crown Dependencies is approved to export to the EU and find out what your TRACES number is.",
-      "published": "2026-12-15T14:20:44.000Z",
-      "updated": null,
-      "licence": "OGL-3.0",
-      "hints": {
-        "orgs": [
-          "department-for-environment-food-rural-affairs"
-        ],
-        "docType": "guidance"
       }
     },
     {

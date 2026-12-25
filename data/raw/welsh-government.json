@@ -1,6 +1,24 @@
 {
-  "lastSuccess": "2026-12-24T12:39:06.411Z",
+  "lastSuccess": "2026-12-25T12:25:37.160Z",
   "items": [
+    {
+      "sourceId": "welsh-government",
+      "sourceName": "Welsh Government",
+      "title": "First Minister's Christmas Day Message 2026",
+      "url": "https://www.gov.wales/first-ministers-christmas-day-message-2026",
+      "description": null,
+      "published": "2026-12-24T23:00:00.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "welsh-government"
+        ],
+        "nations": [
+          "wales"
+        ]
+      }
+    },
     {
       "sourceId": "welsh-government",
       "sourceName": "Welsh Government",

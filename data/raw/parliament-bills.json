@@ -1,6 +1,22 @@
 {
-  "lastSuccess": "2026-12-24T12:39:06.411Z",
+  "lastSuccess": "2026-12-25T12:25:37.160Z",
   "items": [
+    {
+      "sourceId": "parliament-bills",
+      "sourceName": "UK Parliament",
+      "title": "Health Bill: Report stage (Lords)",
+      "url": "https://bills.parliament.uk/bills/4124",
+      "description": null,
+      "published": "2026-12-24T12:33:40.000Z",
+      "updated": null,
+      "licence": "title-only",
+      "hints": {
+        "orgs": [
+          "parliament-bills"
+        ],
+        "docType": "bill"
+      }
+    },
     {
       "sourceId": "parliament-bills",
       "sourceName": "UK Parliament",
@@ -24,22 +40,6 @@
       "url": "https://bills.parliament.uk/bills/4129",
       "description": null,
       "published": "2026-12-24T12:12:43.000Z",
-      "updated": null,
-      "licence": "title-only",
-      "hints": {
-        "orgs": [
-          "parliament-bills"
-        ],
-        "docType": "bill"
-      }
-    },
-    {
-      "sourceId": "parliament-bills",
-      "sourceName": "UK Parliament",
-      "title": "Health Bill: Report stage (Lords)",
-      "url": "https://bills.parliament.uk/bills/4124",
-      "description": null,
-      "published": "2026-12-23T17:29:36.000Z",
       "updated": null,
       "licence": "title-only",
       "hints": {
