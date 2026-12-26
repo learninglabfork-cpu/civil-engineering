@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T12:25:37.160Z",
+  "generatedAt": "2026-12-26T11:48:31.451Z",
   "items": [
     {
       "id": "9bc0e12f7f3f093f",
@@ -26709,32 +26709,6 @@
         ],
         "typeRule": "policy-and-regulation (title keyword)",
         "basis": "default"
-      }
-    },
-    {
-      "id": "bf4f67d7e2a59fc1",
-      "title": "Railway byelaws",
-      "summary": "Explains what the railway byelaws are, why they have been made and how they can be enforced and interpreted.",
-      "summaryOrigin": "publisher-description",
-      "sourceId": "govuk",
-      "sourceName": "Department for Transport",
-      "url": "https://www.gov.uk/government/publications/railway-byelaws",
-      "published": "2025-12-26T09:30:00.000Z",
-      "updated": "2026-11-26T18:30:43.000Z",
-      "sectors": [
-        "rail"
-      ],
-      "contentType": "standards",
-      "nations": [
-        "uk-wide"
-      ],
-      "licence": "OGL-3.0",
-      "classification": {
-        "sectorRules": [
-          "rail: railway"
-        ],
-        "typeRule": "standards-and-guidance (document type guidance)",
-        "basis": "rule"
       }
     }
   ]

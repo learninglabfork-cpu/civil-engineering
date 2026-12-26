@@ -1,6 +1,38 @@
 {
-  "lastSuccess": "2026-12-25T12:25:37.160Z",
+  "lastSuccess": "2026-12-26T11:48:31.451Z",
   "items": [
+    {
+      "sourceId": "govuk",
+      "sourceName": "Environment Agency",
+      "title": "River Thames: current river conditions",
+      "url": "https://www.gov.uk/guidance/river-thames-current-river-conditions",
+      "description": "The current conditions affecting boaters on the River Thames and what the warnings mean.",
+      "published": "2026-12-26T11:03:43.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "environment-agency"
+        ],
+        "docType": "detailed_guide"
+      }
+    },
+    {
+      "sourceId": "govuk",
+      "sourceName": "Department for Environment, Food & Rural Affairs",
+      "title": "Millions of people set to benefit from new National River Walks",
+      "url": "https://www.gov.uk/government/news/millions-of-people-set-to-benefit-from-new-national-river-walks",
+      "description": "Improved river walking routes in London, Yorkshire, the West Midlands and the North East thanks to £4.4 million government funding",
+      "published": "2026-12-26T00:01:04.000Z",
+      "updated": null,
+      "licence": "OGL-3.0",
+      "hints": {
+        "orgs": [
+          "department-for-environment-food-rural-affairs"
+        ],
+        "docType": "press_release"
+      }
+    },
     {
       "sourceId": "govuk",
       "sourceName": "Department for Environment, Food & Rural Affairs",
@@ -24,7 +56,7 @@
       "url": "https://www.gov.uk/guidance/river-thames-lock-keeper-service",
       "description": "Information on the lock keeper service on the River Thames.",
       "published": "2026-12-24T12:00:00.000Z",
-      "updated": null,
+      "updated": "2026-12-26T11:03:44.000Z",
       "licence": "OGL-3.0",
       "hints": {
         "orgs": [
@@ -46,22 +78,6 @@
         "orgs": [
           "department-for-environment-food-rural-affairs",
           "animal-and-plant-health-agency"
-        ],
-        "docType": "detailed_guide"
-      }
-    },
-    {
-      "sourceId": "govuk",
-      "sourceName": "Environment Agency",
-      "title": "River Thames: current river conditions",
-      "url": "https://www.gov.uk/guidance/river-thames-current-river-conditions",
-      "description": "The current conditions affecting boaters on the River Thames and what the warnings mean.",
-      "published": "2026-12-24T10:40:02.000Z",
-      "updated": null,
-      "licence": "OGL-3.0",
-      "hints": {
-        "orgs": [
-          "environment-agency"
         ],
         "docType": "detailed_guide"
       }
@@ -705,7 +721,7 @@
       "url": "https://www.gov.uk/guidance/river-thames-restrictions-and-closures",
       "description": "Navigation on the River Thames may be restricted or closed in certain areas. Find out where and when these restrictions and closures are.",
       "published": "2026-12-22T16:21:02.000Z",
-      "updated": "2026-12-24T11:57:16.000Z",
+      "updated": "2026-12-26T11:03:44.000Z",
       "licence": "OGL-3.0",
       "hints": {
         "orgs": [
